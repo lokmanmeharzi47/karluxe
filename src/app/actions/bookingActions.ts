@@ -4,6 +4,7 @@ import { createAdminClient } from '@/lib/supabase/server';
 import { z } from 'zod';
 import { sendTelegramNotification } from '@/utils/telegram';
 import { appendToAgentSheet } from '@/utils/googleSheets';
+import { absoluteUrl, sendToTracker } from '@/utils/tracker';
 
 const bookingSchema = z.object({
   carId: z.string().min(1, 'Véhicule requis'),
@@ -102,6 +103,29 @@ export async function createBookingAction(input: CreateBookingInput) {
               carPhotoUrl: carPhotoUrl,
             })
           : Promise.resolve(false),
+        sendToTracker({
+          external_ref: (booking as any)?.id ?? bookingCode,
+          kind: 'reservation',
+          customer: {
+            name: validated.customerName,
+            phone: validated.customerPhone,
+            email: validated.customerEmail?.trim() || undefined,
+            city: locationCombined,
+          },
+          agency: carData?.agent_name || undefined,
+          vehicle: { ref: validated.carId, name: carTitle, photo_url: absoluteUrl(carPhotoUrl) },
+          pickup_date: validated.pickupDate,
+          return_date: validated.dropoffDate,
+          pickup_location: validated.pickupLocation,
+          amount_dzd: validated.totalAmount,
+          payment_method: validated.paymentMethod === 'cash' ? 'Espèces' : 'Chèque / Carte',
+          notes: validated.notes,
+          details: {
+            'Code réservation': bookingCode,
+            Assurance: validated.insuranceTier || null,
+            Options: validated.selectedExtras?.length ? validated.selectedExtras.join(', ') : null,
+          },
+        }),
       ]);
     } catch (notifErr) {
       console.warn('Notification dispatch non-critical error:', notifErr);

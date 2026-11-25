@@ -1,7 +1,10 @@
 'use server';
 
+import { randomUUID } from 'crypto';
+import { after } from 'next/server';
 import { z } from 'zod';
 import { sendTelegramNotification } from '@/utils/telegram';
+import { sendToTracker } from '@/utils/tracker';
 
 const contactSchema = z.object({
   name: z.string().min(2, 'Le nom doit comporter au moins 2 caractères'),
@@ -29,6 +32,18 @@ export async function sendContactMessageAction(input: ContactInput) {
     sendTelegramNotification(telegramMessage).catch((err) => {
       console.error('Contact telegram notification error:', err);
     });
+
+    // Le message est aussi enregistré dans Cars Tracker (envoyé après la réponse).
+    const externalRef = `contact-${randomUUID()}`;
+    after(() =>
+      sendToTracker({
+        external_ref: externalRef,
+        kind: 'contact',
+        customer: { name: validated.name, phone: validated.phone, email: validated.email || undefined },
+        message: validated.message,
+        details: { Sujet: validated.subject },
+      }),
+    );
 
     return { success: true };
   } catch (err: any) {
