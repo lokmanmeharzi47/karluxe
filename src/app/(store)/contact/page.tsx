@@ -111,7 +111,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h4 className="text-[15px] font-medium text-white">
-                    Horaires & Permanence
+                    Horaires
                   </h4>
                   <span className="text-[11px] text-white/60">Disponibilité continue sur réservation</span>
                 </div>
@@ -119,11 +119,11 @@ export default function ContactPage() {
 
               <ul className="space-y-3 text-xs">
                 <li className="flex justify-between items-center text-white/60">
-                  <span>Réservations & Accueil téléphonique</span>
+                  <span>Réservations et accueil téléphonique</span>
                   <span className="text-white font-semibold">24h/24 • 7j/7</span>
                 </li>
                 <li className="flex justify-between items-center text-white/60">
-                  <span>Remise de clés & Restitution VIP</span>
+                  <span>Remise et restitution des clés</span>
                   <span className="text-[#D4AF37] font-semibold">Horaires sur-mesure</span>
                 </li>
                 <li className="flex justify-between items-center text-white/60">

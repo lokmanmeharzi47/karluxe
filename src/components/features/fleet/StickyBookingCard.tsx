@@ -5,7 +5,8 @@ import Link from 'next/link';
 import { CarWithDetails } from '@/types';
 import { LuxuryButton } from '@/components/ui/LuxuryButton';
 import { Calendar, ArrowRight, Check } from 'lucide-react';
-import { useCurrencyStore } from '@/store/useCurrencyStore';
+import { useCurrencyStore, eurToExactDzd, STORED_DZD_PER_EUR } from '@/store/useCurrencyStore';
+import { SHOW_SECURITY_DEPOSIT } from '@/lib/siteFlags';
 
 interface StickyBookingCardProps {
   car: CarWithDetails;
@@ -105,7 +106,8 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
   };
 
   const days = getDaysBetween(pickupDate, dropoffDate);
-  const totalAmount = car.daily_rate * days;
+  // Total calculé en DA exacts puis ramené à l'unité stockée, pour éviter « 599 998 DA ».
+  const totalAmount = (eurToExactDzd(car.daily_rate) * days) / STORED_DZD_PER_EUR;
 
   const safeCarId = encodeURIComponent(String(car.id || ''));
   const safePickup = sanitizeDateInput(pickupDate, initialPickup);
@@ -152,7 +154,7 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
               min={initialPickup}
               value={pickupDate}
               onChange={(e) => handlePickupChange(e.target.value)}
-              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 hover:border-white/20 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white focus:outline-none transition-colors cursor-pointer"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white focus:outline-none transition-colors cursor-pointer"
             />
           </div>
 
@@ -174,7 +176,7 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
               min={pickupDate || initialPickup}
               value={dropoffDate}
               onChange={(e) => handleDropoffChange(e.target.value)}
-              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 hover:border-white/20 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white focus:outline-none transition-colors cursor-pointer"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white focus:outline-none transition-colors cursor-pointer"
             />
           </div>
 
@@ -203,7 +205,7 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
             </span>
             <span className="text-white">{formatPrice(totalAmount)}</span>
           </div>
-          <div className="flex justify-between items-center gap-2">
+          {SHOW_SECURITY_DEPOSIT && (<div className="flex justify-between items-center gap-2">
             <span className="flex items-center gap-1">
               Caution
               <span className="text-sm text-white/40">(restituée)</span>
@@ -214,6 +216,7 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
                 : 'Confirmée avant départ'}
             </span>
           </div>
+          )}
           <div className="flex justify-between pt-3 border-t border-white/[0.07] text-white">
             <span className="font-medium">Total estimé</span>
             <span className="text-lg font-semibold">{formatPrice(totalAmount)}</span>

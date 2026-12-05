@@ -3,7 +3,8 @@
 import React, { useEffect, useState, useMemo, Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { useBookingStore } from '@/store/useBookingStore';
-import { useCurrencyStore } from '@/store/useCurrencyStore';
+import { useCurrencyStore, eurToExactDzd, STORED_DZD_PER_EUR } from '@/store/useCurrencyStore';
+import { SHOW_SECURITY_DEPOSIT } from '@/lib/siteFlags';
 import { createBrowserClient } from '@/lib/supabase/client';
 import { CarWithDetails } from '@/types';
 import { CarImage } from '@/components/ui/CarImage';
@@ -152,7 +153,9 @@ function BookingPageContent() {
   };
 
   const rentalDays = calculateDays();
-  const estimatedTotal = selectedCar ? selectedCar.daily_rate * rentalDays : 0;
+  const estimatedTotal = selectedCar
+    ? (eurToExactDzd(selectedCar.daily_rate) * rentalDays) / STORED_DZD_PER_EUR
+    : 0;
 
   return (
     <div className="bg-[#0a0a0a] min-h-screen text-white pt-22 sm:pt-28 lg:pt-32 pb-16 sm:pb-24 selection:bg-[#D4AF37] selection:text-black">
@@ -242,7 +245,7 @@ function BookingPageContent() {
                       min={todayStr}
                       value={pickupDate}
                       onChange={(e) => handlePickupChange(e.target.value)}
-                      className="w-full min-h-[46px] bg-[#0a0a0a] border border-white/10 focus:border-[#D4AF37] rounded-xl py-2.5 px-3 text-base sm:text-sm font-bold text-white focus:outline-none transition-all cursor-pointer"
+                      className="w-full min-h-[46px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 focus:border-[#D4AF37] rounded-xl py-2.5 px-3 text-base sm:text-sm font-bold text-white focus:outline-none transition-all cursor-pointer"
                     />
                     <span className="text-[11px] text-[#D4AF37] block font-medium capitalize truncate">
                       {formatFrenchDate(pickupDate)}
@@ -262,7 +265,7 @@ function BookingPageContent() {
                       min={pickupDate || todayStr}
                       value={dropoffDate}
                       onChange={(e) => handleDropoffChange(e.target.value)}
-                      className="w-full min-h-[46px] bg-[#0a0a0a] border border-white/10 focus:border-[#D4AF37] rounded-xl py-2.5 px-3 text-base sm:text-sm font-bold text-white focus:outline-none transition-all cursor-pointer"
+                      className="w-full min-h-[46px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 focus:border-[#D4AF37] rounded-xl py-2.5 px-3 text-base sm:text-sm font-bold text-white focus:outline-none transition-all cursor-pointer"
                     />
                     <span className="text-[11px] text-[#D4AF37] block font-medium capitalize truncate">
                       {formatFrenchDate(dropoffDate)}
@@ -280,7 +283,7 @@ function BookingPageContent() {
                   <span className="text-white font-semibold">{formatPrice(estimatedTotal)}</span>
                 </div>
 
-                {selectedCar && selectedCar.security_deposit > 0 && (
+                {SHOW_SECURITY_DEPOSIT && selectedCar && selectedCar.security_deposit > 0 && (
                   <div className="flex justify-between items-center gap-2">
                     <span className="flex items-center gap-1">
                       Caution de garantie
@@ -351,7 +354,7 @@ function BookingPageContent() {
                 value={carSearch}
                 onChange={(e) => setCarSearch(e.target.value)}
                 placeholder="Rechercher un modèle ou une marque..."
-                className="w-full min-h-[46px] bg-[#0a0a0a] border border-white/10 rounded-xl py-2.5 pl-10 pr-4 text-base sm:text-sm text-white placeholder-white/35 focus:outline-none focus:border-[#D4AF37]"
+                className="w-full min-h-[46px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 rounded-xl py-2.5 pl-10 pr-4 text-base sm:text-sm text-white placeholder-white/35 focus:outline-none focus:border-[#D4AF37]"
               />
               <Search className="w-4 h-4 text-[#D4AF37] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             </div>

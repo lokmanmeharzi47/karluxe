@@ -104,7 +104,7 @@ export const ContactForm: React.FC = () => {
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="Ex: Karim Benali"
-              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 hover:border-white/15 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm text-white focus:outline-none transition-all placeholder:text-white/40"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm text-white focus:outline-none transition-all placeholder:text-white/40"
             />
           </div>
 
@@ -118,7 +118,7 @@ export const ContactForm: React.FC = () => {
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="Ex: 0778 61 21 90"
-              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 hover:border-white/15 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm text-white focus:outline-none transition-all placeholder:text-white/40"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm text-white focus:outline-none transition-all placeholder:text-white/40"
             />
           </div>
         </div>
@@ -134,7 +134,7 @@ export const ContactForm: React.FC = () => {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="contact@exemple.com"
-              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 hover:border-white/15 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm text-white focus:outline-none transition-all placeholder:text-white/40"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm text-white focus:outline-none transition-all placeholder:text-white/40"
             />
           </div>
 
@@ -145,7 +145,7 @@ export const ContactForm: React.FC = () => {
             <select
               value={subject}
               onChange={(e) => setSubject(e.target.value)}
-              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 hover:border-white/15 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm text-white focus:outline-none transition-all cursor-pointer"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm text-white focus:outline-none transition-all cursor-pointer"
             >
               <option value="Location Véhicule de Prestige">Location de véhicule</option>
               <option value="Service Chauffeur Privé VIP">Chauffeur privé</option>
@@ -168,7 +168,7 @@ export const ContactForm: React.FC = () => {
             value={message}
             onChange={(e) => setMessage(e.target.value)}
             placeholder="Précisez le véhicule souhaité, les dates de votre séjour ou toute demande particulière..."
-            className="w-full bg-[#0a0a0a] border border-white/10 hover:border-white/15 focus:border-[#D4AF37] rounded-xl p-4 text-base sm:text-sm text-white focus:outline-none transition-all resize-none placeholder:text-white/40 leading-relaxed"
+            className="w-full bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 focus:border-[#D4AF37] rounded-xl p-4 text-base sm:text-sm text-white focus:outline-none transition-all resize-none placeholder:text-white/40 leading-relaxed"
           />
         </div>
 

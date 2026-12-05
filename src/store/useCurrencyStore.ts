@@ -61,6 +61,12 @@ export function formatDzdInMillions(amountInDzd: number): string {
   return `${formatted} ${unit}`;
 }
 
+/** Montant complet en DA, espaces insécables : 200000 -> « 200 000 DA ». */
+export function formatDzdFull(amountInDzd: number): string {
+  const n = dzdToCurrency(amountInDzd, 'DZD');
+  return `${n.toLocaleString('fr-FR').replace(/\s/g, ' ')} DA`;
+}
+
 function formatIn(amountInDzd: number, currency: Currency): string {
   switch (currency) {
     case 'USD':
@@ -69,7 +75,8 @@ function formatIn(amountInDzd: number, currency: Currency): string {
       return `€${dzdToCurrency(amountInDzd, 'EUR').toLocaleString('de-DE')}`;
     case 'DZD':
     default:
-      return formatDzdInMillions(amountInDzd);
+      // Site client : montant complet en DA (ex. « 200 000 DA »), pas en millions de centimes.
+      return formatDzdFull(amountInDzd);
   }
 }
 

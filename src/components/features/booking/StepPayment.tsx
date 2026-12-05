@@ -158,7 +158,7 @@ export const StepPayment: React.FC = () => {
             value={customerName}
             onChange={(e) => setCustomerInfo(e.target.value, customerEmail, customerPhone)}
             placeholder="Ex : Karim Benali"
-            className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white placeholder-white/35 focus:outline-none focus:border-[#D4AF37]"
+            className="w-full min-h-[48px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white placeholder-white/35 focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 
@@ -178,7 +178,7 @@ export const StepPayment: React.FC = () => {
             value={customerPhone}
             onChange={(e) => setCustomerInfo(customerName, customerEmail, e.target.value)}
             placeholder="0555 00 00 00"
-            className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white placeholder-white/35 focus:outline-none focus:border-[#D4AF37]"
+            className="w-full min-h-[48px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white placeholder-white/35 focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 
@@ -197,7 +197,7 @@ export const StepPayment: React.FC = () => {
             value={customerEmail}
             onChange={(e) => setCustomerInfo(customerName, e.target.value, customerPhone)}
             placeholder="contact@exemple.com"
-            className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white placeholder-white/35 focus:outline-none focus:border-[#D4AF37]"
+            className="w-full min-h-[48px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white placeholder-white/35 focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 
@@ -214,7 +214,7 @@ export const StepPayment: React.FC = () => {
               id="booking-wilaya"
               value={selectedWilaya}
               onChange={(e) => setSelectedWilaya(e.target.value)}
-              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white focus:outline-none focus:border-[#D4AF37]"
             >
               {wilayaKeys.map((w) => (
                 <option key={w} value={w}>
@@ -235,7 +235,7 @@ export const StepPayment: React.FC = () => {
               id="booking-commune"
               value={selectedCommune}
               onChange={(e) => setSelectedCommune(e.target.value)}
-              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white focus:outline-none focus:border-[#D4AF37]"
             >
               {communesList.map((c) => (
                 <option key={c} value={c}>
@@ -260,7 +260,7 @@ export const StepPayment: React.FC = () => {
             value={notes}
             onChange={(e) => setNotes(e.target.value)}
             placeholder="Numéro de vol, heure souhaitée ou adresse de livraison..."
-            className="w-full bg-[#0a0a0a] border border-white/10 rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white placeholder-white/35 focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[#D4AF37]/50 hover:border-[#D4AF37]/80 rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white placeholder-white/35 focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 
