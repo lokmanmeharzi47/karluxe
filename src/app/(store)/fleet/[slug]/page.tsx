@@ -9,7 +9,6 @@ import { VehicleGallery } from '@/components/features/fleet/VehicleGallery';
 import { VehicleSpecs } from '@/components/features/fleet/VehicleSpecs';
 import { StickyBookingCard } from '@/components/features/fleet/StickyBookingCard';
 import { VehicleReviews } from '@/components/features/fleet/VehicleReviews';
-import { GoldBadge } from '@/components/ui/GoldBadge';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -39,7 +38,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!car) return {};
 
   const brandName = (car.brands as any)?.name;
-  const title = brandName ? `Location ${car.title} — ${brandName}` : `Location ${car.title}`;
+  const title = brandName ? `Location ${car.title} · ${brandName}` : `Location ${car.title}`;
   const description =
     car.description ||
     `Louez ${car.title} en Algérie avec KarLuxe. Remise à l'aéroport ou livraison à Alger, Oran et partout en Algérie.`;
@@ -77,45 +76,39 @@ export default async function VehicleDetailPage({ params }: PageProps) {
   const displayCategory = categoryLabelsFr[rawCategoryName] || rawCategoryName;
 
   return (
-    <div className="bg-[#050505] min-h-screen text-white pt-20 sm:pt-28 lg:pt-32 pb-28 lg:pb-24 selection:bg-[#D4AF37] selection:text-black">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="bg-[#0a0a0a] min-h-screen text-white pt-20 sm:pt-28 pb-28 lg:pb-24 selection:bg-[#D4AF37] selection:text-black">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8">
         {/* Breadcrumbs */}
         <nav
           aria-label="Fil d'Ariane"
-          className="flex flex-wrap items-center gap-1.5 text-xs text-[#B6B6B6] mb-4 sm:mb-6"
+          className="flex flex-wrap items-center gap-1.5 text-sm text-white/45 mb-4 sm:mb-6"
         >
-          <Link href="/" className="py-1 hover:text-[#D4AF37] transition-colors">
+          <Link href="/" className="py-1 hover:text-white transition-colors">
             Accueil
           </Link>
           <ChevronRight className="w-3.5 h-3.5 text-white/30 shrink-0" />
-          <Link href="/fleet" className="py-1 hover:text-[#D4AF37] transition-colors">
+          <Link href="/fleet" className="py-1 hover:text-white transition-colors">
             Voitures
           </Link>
           <ChevronRight className="w-3.5 h-3.5 text-white/30 shrink-0" />
-          <span className="text-white font-semibold truncate max-w-[200px] sm:max-w-none">
+          <span className="text-white/80 truncate max-w-[200px] sm:max-w-none">
             {car.title}
           </span>
         </nav>
 
         {/* Vehicle Header Info */}
-        <div className="mb-6 sm:mb-8 space-y-2.5 sm:space-y-3">
-          <div className="flex flex-wrap items-center gap-2 sm:gap-3">
-            <GoldBadge>{car.brands?.name || 'KarLuxe'}</GoldBadge>
-            <GoldBadge className="bg-white/5 border-white/10 text-white/80">
-              {displayCategory}
-            </GoldBadge>
-          </div>
-          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold font-heading uppercase text-white tracking-tight leading-tight">
+        <div className="mb-5 sm:mb-8">
+          <p className="text-sm text-white/50">
+            {car.brands?.name || 'KarLuxe'}, {displayCategory}
+          </p>
+          <h1 className="mt-1 text-[30px] sm:text-5xl font-semibold tracking-[-0.035em] text-white leading-[1.05]">
             {car.title}
           </h1>
-          <p className="text-sm sm:text-base text-[#B6B6B6] max-w-3xl leading-relaxed whitespace-pre-line">
-            {car.description}
-          </p>
         </div>
 
         {/* Main Grid: Gallery/Specs vs Sticky Booking Card */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 items-start">
-          <div className="lg:col-span-2 space-y-6 sm:space-y-8 min-w-0">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12 items-start">
+          <div className="lg:col-span-2 space-y-10 min-w-0">
             <VehicleGallery
               images={
                 car.vehicle_images?.map((img) => ({
@@ -126,6 +119,14 @@ export default async function VehicleDetailPage({ params }: PageProps) {
               featuredImage={car.featured_image}
               title={car.title}
             />
+            {car.description && (
+              <section>
+                <h2 className="text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-white mb-3">Présentation</h2>
+                <p className="text-[15px] sm:text-base text-white/65 max-w-[65ch] leading-relaxed whitespace-pre-line">
+                  {car.description.replace(/\s*[—–]\s*/g, ', ')}
+                </p>
+              </section>
+            )}
             <VehicleSpecs car={car} />
             <VehicleReviews reviews={car.reviews || []} />
           </div>

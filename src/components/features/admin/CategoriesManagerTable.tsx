@@ -130,7 +130,7 @@ export const CategoriesManagerTable: React.FC<CategoriesManagerTableProps> = ({ 
                     <input
                       value={editName}
                       onChange={(e) => setEditName(e.target.value)}
-                      className="bg-[#050505] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
+                      className="bg-[#0a0a0a] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
                       autoFocus
                     />
                   ) : (
@@ -149,7 +149,7 @@ export const CategoriesManagerTable: React.FC<CategoriesManagerTableProps> = ({ 
                     <input
                       value={editDesc}
                       onChange={(e) => setEditDesc(e.target.value)}
-                      className="bg-[#050505] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
+                      className="bg-[#0a0a0a] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
                     />
                   ) : (
                     <span className="truncate block">{cat.description || 'Collection exclusive'}</span>

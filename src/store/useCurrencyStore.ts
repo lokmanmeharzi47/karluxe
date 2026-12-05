@@ -6,16 +6,33 @@ import { persist } from 'zustand/middleware';
 export type Currency = 'EUR' | 'DZD' | 'USD';
 
 /**
- * Converts a stored EUR rate (1 EUR = 240 DZD, stored as NUMERIC(10,2)) back to an exact DZD integer,
- * snapping 2-decimal storage rounding (e.g. 35.42 * 240 = 8500.8 -> 8500, 833.33 * 240 = 199999.2 -> 200000).
+ * Facteur de STOCKAGE des prix en base : les tarifs sont saisis en DA et enregistrés en
+ * "EUR" = DA / 240 (NUMERIC(10,2)). Ne pas changer : ce n'est pas le taux de change.
  */
-export function eurToExactDzd(amountInEur: number, dzdRate = 240): number {
+export const STORED_DZD_PER_EUR = 240;
+
+/** Taux de change réels utilisés pour l'affichage en devise étrangère. */
+export const DZD_PER_EUR = 280;
+export const DZD_PER_USD = 255;
+
+/**
+ * Convertit un prix stocké (DA / 240) en DA exacts, en corrigeant l'arrondi à 2 décimales
+ * (ex. 35.42 * 240 = 8500.8 -> 8500, 833.33 * 240 = 199999.2 -> 200000).
+ */
+export function eurToExactDzd(amountInEur: number, dzdRate = STORED_DZD_PER_EUR): number {
   const raw = amountInEur * dzdRate;
   const snapped50 = Math.round(raw / 50) * 50;
   if (Math.abs(raw - snapped50) <= 2) {
     return snapped50;
   }
   return Math.round(raw);
+}
+
+/** Montant en DA converti dans la devise demandée (arrondi à l'unité). */
+export function dzdToCurrency(amountInDzd: number, currency: Currency): number {
+  if (currency === 'EUR') return Math.round(amountInDzd / DZD_PER_EUR);
+  if (currency === 'USD') return Math.round(amountInDzd / DZD_PER_USD);
+  return Math.round(amountInDzd);
 }
 
 /**
@@ -44,12 +61,26 @@ export function formatDzdInMillions(amountInDzd: number): string {
   return `${formatted} ${unit}`;
 }
 
+function formatIn(amountInDzd: number, currency: Currency): string {
+  switch (currency) {
+    case 'USD':
+      return `$${dzdToCurrency(amountInDzd, 'USD').toLocaleString('en-US')}`;
+    case 'EUR':
+      return `€${dzdToCurrency(amountInDzd, 'EUR').toLocaleString('de-DE')}`;
+    case 'DZD':
+    default:
+      return formatDzdInMillions(amountInDzd);
+  }
+}
+
 interface CurrencyStore {
   currency: Currency;
-  rates: Record<Currency, number>;
   setCurrency: (currency: Currency) => void;
+  /** Formate un prix stocké en base (DA / 240) dans la devise choisie. */
   formatPrice: (amountInEur: number) => string;
+  /** Formate un montant en DA dans la devise choisie. */
   formatDzdPrice: (amountInDzd: number) => string;
+  /** Convertit un prix stocké en base (DA / 240) dans la devise choisie. */
   convertPrice: (amountInEur: number, targetCurrency?: Currency) => number;
 }
 
@@ -57,62 +88,23 @@ export const useCurrencyStore = create<CurrencyStore>()(
   persist(
     (set, get) => ({
       currency: 'DZD',
-      // Conversion rates relative to 1 EUR
-      rates: {
-        EUR: 1,
-        DZD: 240, // 1 EUR = 240 DZD (DA)
-        USD: 1.08, // 1 EUR = 1.08 USD ($)
-      },
 
       setCurrency: (currency) => set({ currency }),
 
-      convertPrice: (amountInEur, targetCurrency) => {
-        const curr = targetCurrency || get().currency;
-        const rate = get().rates[curr] || 1;
-        if (curr === 'DZD') {
-          return eurToExactDzd(amountInEur, rate);
-        }
-        return Math.round(amountInEur * rate);
-      },
+      convertPrice: (amountInEur, targetCurrency) =>
+        dzdToCurrency(eurToExactDzd(amountInEur), targetCurrency || get().currency),
 
-      formatPrice: (amountInEur) => {
-        const curr = get().currency;
-        const rate = get().rates[curr] || 1;
+      formatPrice: (amountInEur) => formatIn(eurToExactDzd(amountInEur), get().currency),
 
-        switch (curr) {
-          case 'DZD': {
-            const dzd = eurToExactDzd(amountInEur, rate);
-            return formatDzdInMillions(dzd);
-          }
-          case 'USD': {
-            const usd = Math.round(amountInEur * rate);
-            return `$${usd.toLocaleString('en-US')}`;
-          }
-          case 'EUR':
-          default: {
-            const eur = Math.round(amountInEur * rate);
-            return `€${eur.toLocaleString('de-DE')}`;
-          }
-        }
-      },
-
-      formatDzdPrice: (amountInDzd) => {
-        const curr = get().currency;
-        if (curr === 'DZD') {
-          return formatDzdInMillions(amountInDzd);
-        }
-        const amountInEur = amountInDzd / (get().rates['DZD'] || 240);
-        const rate = get().rates[curr] || 1;
-        const converted = Math.round(amountInEur * rate);
-
-        if (curr === 'USD') {
-          return `$${converted.toLocaleString('en-US')}`;
-        }
-        return `€${converted.toLocaleString('de-DE')}`;
-      },
+      formatDzdPrice: (amountInDzd) => formatIn(amountInDzd, get().currency),
     }),
     {
       name: 'karluxe-currency-storage',
+      // Seule la devise choisie est gardée dans le navigateur (avant : les taux aussi,
+      // qui restaient figés chez les visiteurs après un changement).
+      version: 2,
+      partialize: (state) => ({ currency: state.currency }),
+      migrate: (persisted) => ({ currency: (persisted as { currency?: Currency })?.currency ?? 'DZD' }) as CurrencyStore,
     }
   )
 );

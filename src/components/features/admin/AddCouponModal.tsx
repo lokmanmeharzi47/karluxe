@@ -65,7 +65,7 @@ export const AddCouponModal: React.FC<AddCouponModalProps> = ({
               placeholder="e.g. VIP2026"
               value={code}
               onChange={(e) => setCode(e.target.value)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37] uppercase font-bold"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37] uppercase font-bold"
             />
           </div>
 
@@ -81,7 +81,7 @@ export const AddCouponModal: React.FC<AddCouponModalProps> = ({
                 required
                 value={discountPercent}
                 onChange={(e) => setDiscountPercent(Number(e.target.value))}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               />
             </div>
 
@@ -95,7 +95,7 @@ export const AddCouponModal: React.FC<AddCouponModalProps> = ({
                 required
                 value={maxUses}
                 onChange={(e) => setMaxUses(Number(e.target.value))}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               />
             </div>
           </div>
@@ -109,7 +109,7 @@ export const AddCouponModal: React.FC<AddCouponModalProps> = ({
               required
               value={validUntil}
               onChange={(e) => setValidUntil(e.target.value)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
             />
           </div>
         </div>

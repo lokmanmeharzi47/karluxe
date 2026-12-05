@@ -48,7 +48,7 @@ export default function AdminLoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#050505] text-white flex items-center justify-center p-4 selection:bg-[#D4AF37] selection:text-black relative overflow-hidden font-sans">
+    <div className="min-h-screen bg-[#0a0a0a] text-white flex items-center justify-center p-4 selection:bg-[#D4AF37] selection:text-black relative overflow-hidden font-sans">
       {/* Background Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#D4AF37]/5 blur-[140px] pointer-events-none rounded-full" />
 
@@ -93,7 +93,7 @@ export default function AdminLoginPage() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="admin@karluxe.com"
-                  className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 pl-10 pr-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
+                  className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 pl-10 pr-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
                 />
                 <Mail className="w-4 h-4 text-[#D4AF37] absolute left-3.5 top-3.5" />
               </div>
@@ -110,7 +110,7 @@ export default function AdminLoginPage() {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 pl-10 pr-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
+                  className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 pl-10 pr-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
                 />
                 <Lock className="w-4 h-4 text-[#D4AF37] absolute left-3.5 top-3.5" />
               </div>

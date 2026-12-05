@@ -4,7 +4,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { CarWithDetails } from '@/types';
 import { LuxuryButton } from '@/components/ui/LuxuryButton';
-import { Calendar, ArrowRight, Check, Clock } from 'lucide-react';
+import { Calendar, ArrowRight, Check } from 'lucide-react';
 import { useCurrencyStore } from '@/store/useCurrencyStore';
 
 interface StickyBookingCardProps {
@@ -117,28 +117,19 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
       <div
         id="booking-card"
         ref={cardRef}
-        className="glass-panel rounded-2xl sm:rounded-3xl p-5 sm:p-6 border border-[rgba(212,175,55,0.3)] bg-[#111111]/95 space-y-5 sm:space-y-6 shadow-[0_0_50px_rgba(0,0,0,0.8)] lg:sticky lg:top-24 scroll-mt-20"
+        className="rounded-2xl border border-white/[0.08] bg-[#111111] p-5 sm:p-6 space-y-6 lg:sticky lg:top-24 scroll-mt-20"
       >
         {/* Price Header */}
-        <div className="pb-4 border-b border-white/10 flex items-end justify-between gap-2">
-          <div>
-            <span className="text-[11px] uppercase tracking-wider text-[#B6B6B6] font-semibold block">
-              Tarif Journalier
+        <div className="flex items-end justify-between gap-2">
+          <p className="flex items-baseline gap-1.5 flex-wrap">
+            <span className="text-[28px] font-semibold tracking-[-0.02em] text-white" suppressHydrationWarning>
+              {formatPrice(car.daily_rate)}
             </span>
-            <div className="flex items-baseline gap-1.5 flex-wrap">
-              <span className="text-2xl sm:text-3xl font-extrabold font-heading text-white">
-                {formatPrice(car.daily_rate)}
-              </span>
-              <span className="text-xs text-[#B6B6B6]">/ jour</span>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#D4AF37]/10 border border-[#D4AF37]/30 text-xs font-bold text-[#D4AF37] shrink-0">
-            <Clock className="w-3.5 h-3.5" />
-            <span>
-              {days} {days === 1 ? 'Jour' : 'Jours'}
-            </span>
-          </div>
+            <span className="text-sm text-white/50">/ jour</span>
+          </p>
+          <span className="text-sm text-white/50 shrink-0">
+            {days} {days === 1 ? 'jour' : 'jours'}
+          </span>
         </div>
 
         {/* Date Pickers Section */}
@@ -147,11 +138,11 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
             <div className="flex items-center justify-between text-xs">
               <label
                 htmlFor="sticky-pickup-date"
-                className="uppercase tracking-wider text-[#B6B6B6] font-semibold flex items-center gap-1.5"
+                className="text-sm font-medium text-white/70 flex items-center gap-1.5"
               >
-                <Calendar className="w-3.5 h-3.5 text-[#D4AF37]" /> Date de Début
+                <Calendar className="w-4 h-4 text-[#D4AF37]" /> Début
               </label>
-              <span className="text-[11px] text-[#D4AF37] font-medium capitalize">
+              <span className="text-sm text-white/50 capitalize">
                 {formatFrenchDate(pickupDate)}
               </span>
             </div>
@@ -161,7 +152,7 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
               min={initialPickup}
               value={pickupDate}
               onChange={(e) => handlePickupChange(e.target.value)}
-              className="w-full min-h-[48px] bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-xs font-bold text-white focus:outline-none transition-all cursor-pointer"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 hover:border-white/20 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white focus:outline-none transition-colors cursor-pointer"
             />
           </div>
 
@@ -169,11 +160,11 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
             <div className="flex items-center justify-between text-xs">
               <label
                 htmlFor="sticky-dropoff-date"
-                className="uppercase tracking-wider text-[#B6B6B6] font-semibold flex items-center gap-1.5"
+                className="text-sm font-medium text-white/70 flex items-center gap-1.5"
               >
-                <Calendar className="w-3.5 h-3.5 text-[#D4AF37]" /> Date de Fin
+                <Calendar className="w-4 h-4 text-[#D4AF37]" /> Fin
               </label>
-              <span className="text-[11px] text-[#D4AF37] font-medium capitalize">
+              <span className="text-sm text-white/50 capitalize">
                 {formatFrenchDate(dropoffDate)}
               </span>
             </div>
@@ -183,64 +174,62 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
               min={pickupDate || initialPickup}
               value={dropoffDate}
               onChange={(e) => handleDropoffChange(e.target.value)}
-              className="w-full min-h-[48px] bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-xs font-bold text-white focus:outline-none transition-all cursor-pointer"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 hover:border-white/20 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm font-medium text-white focus:outline-none transition-colors cursor-pointer"
             />
           </div>
 
           {/* Quick Duration Buttons */}
-          <div className="grid grid-cols-3 gap-2 pt-0.5">
+          <div className="grid grid-cols-3 gap-1 p-1 rounded-xl bg-[#0a0a0a] border border-white/10">
             {[3, 7, 14].map((preset) => (
               <button
                 key={preset}
                 type="button"
                 onClick={() => applyPresetDays(preset)}
-                className={`min-h-[40px] py-2 px-2 rounded-xl text-xs font-semibold transition-all border cursor-pointer ${
-                  days === preset
-                    ? 'bg-[#D4AF37]/20 border-[#D4AF37] text-[#D4AF37]'
-                    : 'bg-white/5 border-white/10 text-[#B6B6B6] hover:text-white hover:border-white/20'
+                className={`min-h-[40px] rounded-lg text-sm font-semibold transition-colors cursor-pointer ${
+                  days === preset ? 'bg-[#D4AF37] text-[#0a0a0a]' : 'text-white/60 hover:text-white'
                 }`}
               >
-                {preset} Jours
+                {preset} jours
               </button>
             ))}
           </div>
         </div>
 
         {/* Itemized Price Summary */}
-        <div className="space-y-2.5 pt-4 border-t border-white/10 text-xs text-[#B6B6B6]">
+        <div className="space-y-2.5 pt-5 border-t border-white/[0.07] text-[15px] text-white/60" suppressHydrationWarning>
           <div className="flex justify-between gap-2">
             <span>
               Location ({days} {days === 1 ? 'jour' : 'jours'})
             </span>
-            <span className="text-white font-semibold">{formatPrice(totalAmount)}</span>
+            <span className="text-white">{formatPrice(totalAmount)}</span>
           </div>
           <div className="flex justify-between items-center gap-2">
             <span className="flex items-center gap-1">
               Caution
-              <span className="text-[10px] text-[#B6B6B6]/70">(restituable)</span>
+              <span className="text-sm text-white/40">(restituée)</span>
             </span>
-            <span className="text-white font-semibold">
+            <span className="text-white">
               {car.security_deposit > 0
                 ? formatPrice(car.security_deposit)
                 : 'Confirmée avant départ'}
             </span>
           </div>
-          <div className="flex justify-between pt-2.5 border-t border-white/10 text-sm font-bold text-[#D4AF37]">
-            <span>Total Estimé</span>
-            <span className="text-base font-extrabold">{formatPrice(totalAmount)}</span>
+          <div className="flex justify-between pt-3 border-t border-white/[0.07] text-white">
+            <span className="font-medium">Total estimé</span>
+            <span className="text-lg font-semibold">{formatPrice(totalAmount)}</span>
           </div>
         </div>
 
         {/* Features Bullet list */}
-        <ul className="space-y-2 text-xs text-[#B6B6B6]">
+        <ul className="space-y-2 text-sm text-white/60">
           <li className="flex items-center gap-2">
             <Check className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" /> Kilométrage illimité dès 3 jours
           </li>
           <li className="flex items-center gap-2">
-            <Check className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" /> Remise Aéroport, Hôtel ou Agence
+            <Check className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" /> Remise à l&apos;aéroport, à l&apos;hôtel ou en agence
           </li>
           <li className="flex items-center gap-2">
-            <Check className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" /> Assistance &amp; Support 7j/7
+            <Check className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" /> Assistance 7 jours sur 7
           </li>
         </ul>
 
@@ -249,35 +238,33 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
           href={bookingHref}
           variant="gold"
           size="lg"
-          className="w-full uppercase font-bold tracking-wider"
-          icon={<ArrowRight className="w-5 h-5" />}
+          className="w-full"
+          icon={<ArrowRight className="w-4 h-4" />}
         >
-          Réserver ce Véhicule
+          Réserver cette voiture
         </LuxuryButton>
       </div>
 
       {/* Mobile Sticky Bottom Bar (inspired by Karroussa's .kr-book-bar, auto-hides when inline card is visible) */}
       <div
-        className={`lg:hidden fixed bottom-0 left-0 right-0 z-40 border-t border-[rgba(212,175,55,0.3)] bg-[#080808]/95 backdrop-blur-xl px-4 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] shadow-[0_-10px_30px_rgba(0,0,0,0.85)] transition-transform duration-300 ${
+        className={`lg:hidden fixed bottom-0 left-0 right-0 z-40 border-t border-white/[0.08] bg-[#0a0a0a]/95 backdrop-blur-md px-5 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] transition-transform duration-300 ${
           isCardVisible ? 'translate-y-[120%] pointer-events-none' : 'translate-y-0'
         }`}
       >
         <div className="max-w-xl mx-auto flex items-center justify-between gap-3">
           <div className="min-w-0">
             <div className="flex items-baseline gap-1">
-              <span className="text-lg font-extrabold font-heading text-white whitespace-nowrap">
+              <span className="text-lg font-semibold text-white whitespace-nowrap" suppressHydrationWarning>
                 {formatPrice(car.daily_rate)}
               </span>
-              <span className="text-xs text-[#B6B6B6]">/ jour</span>
+              <span className="text-sm text-white/50">/ jour</span>
             </div>
-            <span className="text-[11px] text-[#D4AF37] block truncate">
-              Sans paiement en ligne · Réponse rapide
-            </span>
+            <span className="text-[13px] text-white/50 block truncate">Rien à payer en ligne</span>
           </div>
 
           <Link
             href={bookingHref}
-            className="shrink-0 inline-flex items-center justify-center gap-1.5 min-h-[46px] px-5 py-2.5 rounded-full bg-gradient-to-r from-[#D4AF37] via-[#E8C65A] to-[#D4AF37] text-black text-xs font-extrabold uppercase tracking-wider shadow-[0_0_20px_rgba(212,175,55,0.35)] active:scale-95 transition-transform"
+            className="shrink-0 inline-flex items-center justify-center gap-1.5 min-h-[48px] px-6 rounded-full bg-[#D4AF37] text-[#0a0a0a] text-[15px] font-semibold active:scale-[0.97] transition-transform"
           >
             <span>Réserver</span>
             <ArrowRight className="w-4 h-4 shrink-0" />

@@ -134,7 +134,7 @@ export const StepDates: React.FC = () => {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-4 border-b border-white/10">
         <div>
           <div className="flex items-center gap-2 mb-1">
-            <span className="text-[10px] uppercase font-bold tracking-widest text-[#D4AF37] px-2.5 py-0.5 rounded-full bg-[#D4AF37]/10 border border-[#D4AF37]/30">
+            <span className="text-[10px] uppercase font-bold tracking-widest text-[#D4AF37]">
               Étape 2 sur 3 • Calendrier VIP
             </span>
           </div>
@@ -178,7 +178,7 @@ export const StepDates: React.FC = () => {
                 className={`p-3 rounded-xl border text-left transition-all cursor-pointer ${
                   isActive
                     ? 'bg-[#D4AF37]/15 border-[#D4AF37] shadow-[0_0_20px_rgba(212,175,55,0.25)]'
-                    : 'bg-[#050505] border-white/10 hover:border-white/25 text-[#B6B6B6]'
+                    : 'bg-[#0a0a0a] border-white/10 hover:border-white/25 text-[#B6B6B6]'
                 }`}
               >
                 <span
@@ -213,7 +213,7 @@ export const StepDates: React.FC = () => {
                 <span className="text-[10px] text-[#B6B6B6]">Début de la location</span>
               </div>
             </div>
-            <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
+            <span className="text-[10px] uppercase font-bold tracking-wider text-emerald-400">
               Départ
             </span>
           </div>
@@ -227,7 +227,7 @@ export const StepDates: React.FC = () => {
               min={todayStr}
               value={pickupDate}
               onChange={(e) => handlePickupChange(e.target.value)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.3)] hover:border-[#D4AF37] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-sm font-bold text-white focus:outline-none transition-all cursor-pointer"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.3)] hover:border-[#D4AF37] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-sm font-bold text-white focus:outline-none transition-all cursor-pointer"
             />
             {/* Formatted Date Preview */}
             <div className="pt-1">
@@ -245,7 +245,7 @@ export const StepDates: React.FC = () => {
             <select
               value={pickupTime}
               onChange={(e) => setPickupTime(e.target.value)}
-              className="w-full bg-[#050505] border border-white/15 focus:border-[#D4AF37] rounded-xl py-2.5 px-3.5 text-xs font-semibold text-white focus:outline-none transition-all"
+              className="w-full bg-[#0a0a0a] border border-white/15 focus:border-[#D4AF37] rounded-xl py-2.5 px-3.5 text-xs font-semibold text-white focus:outline-none transition-all"
             >
               {TIME_OPTIONS.map((time) => (
                 <option key={time} value={time}>
@@ -270,7 +270,7 @@ export const StepDates: React.FC = () => {
                 <span className="text-[10px] text-[#B6B6B6]">Fin de la location</span>
               </div>
             </div>
-            <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/30">
+            <span className="text-[10px] uppercase font-bold tracking-wider text-amber-400">
               Retour
             </span>
           </div>
@@ -284,7 +284,7 @@ export const StepDates: React.FC = () => {
               min={pickupDate || todayStr}
               value={dropoffDate}
               onChange={(e) => handleDropoffChange(e.target.value)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.3)] hover:border-[#D4AF37] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-sm font-bold text-white focus:outline-none transition-all cursor-pointer"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.3)] hover:border-[#D4AF37] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-sm font-bold text-white focus:outline-none transition-all cursor-pointer"
             />
             {/* Formatted Date Preview */}
             <div className="pt-1">
@@ -302,7 +302,7 @@ export const StepDates: React.FC = () => {
             <select
               value={dropoffTime}
               onChange={(e) => setDropoffTime(e.target.value)}
-              className="w-full bg-[#050505] border border-white/15 focus:border-[#D4AF37] rounded-xl py-2.5 px-3.5 text-xs font-semibold text-white focus:outline-none transition-all"
+              className="w-full bg-[#0a0a0a] border border-white/15 focus:border-[#D4AF37] rounded-xl py-2.5 px-3.5 text-xs font-semibold text-white focus:outline-none transition-all"
             >
               {TIME_OPTIONS.map((time) => (
                 <option key={time} value={time}>
@@ -330,7 +330,7 @@ export const StepDates: React.FC = () => {
                 className={`p-4 rounded-2xl border cursor-pointer transition-all ${
                   isSelected
                     ? 'bg-[#D4AF37]/15 border-[#D4AF37] shadow-[0_0_20px_rgba(212,175,55,0.2)]'
-                    : 'bg-[#050505]/70 border-white/10 hover:border-white/20'
+                    : 'bg-[#0a0a0a]/70 border-white/10 hover:border-white/20'
                 }`}
               >
                 <div className="flex items-center gap-3 mb-2">

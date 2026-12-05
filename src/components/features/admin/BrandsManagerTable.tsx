@@ -158,7 +158,7 @@ export const BrandsManagerTable: React.FC<BrandsManagerTableProps> = ({
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           placeholder="Rechercher une marque (ex: Ferrari, Porsche, Royaume-Uni...)"
-          className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 pl-10 pr-4 text-xs font-medium text-white placeholder-[#666] focus:outline-none focus:border-[#D4AF37] transition-colors"
+          className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 pl-10 pr-4 text-xs font-medium text-white placeholder-[#666] focus:outline-none focus:border-[#D4AF37] transition-colors"
         />
         {searchQuery && (
           <button
@@ -217,14 +217,14 @@ export const BrandsManagerTable: React.FC<BrandsManagerTableProps> = ({
                           <input
                             value={editName}
                             onChange={(e) => setEditName(e.target.value)}
-                            className="bg-[#050505] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
+                            className="bg-[#0a0a0a] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
                             placeholder="Nom"
                             autoFocus
                           />
                           <input
                             value={editLogoUrl}
                             onChange={(e) => setEditLogoUrl(e.target.value)}
-                            className="bg-[#050505] border border-[#D4AF37]/20 rounded-lg px-2 py-0.5 text-[#B6B6B6] text-[10px] focus:outline-none focus:border-[#D4AF37] w-full"
+                            className="bg-[#0a0a0a] border border-[#D4AF37]/20 rounded-lg px-2 py-0.5 text-[#B6B6B6] text-[10px] focus:outline-none focus:border-[#D4AF37] w-full"
                             placeholder="URL du logo ImageKit"
                           />
                         </div>
@@ -247,7 +247,7 @@ export const BrandsManagerTable: React.FC<BrandsManagerTableProps> = ({
                       <input
                         value={editCountry}
                         onChange={(e) => setEditCountry(e.target.value)}
-                        className="bg-[#050505] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-28"
+                        className="bg-[#0a0a0a] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-28"
                         placeholder="Pays"
                       />
                     ) : (
@@ -267,7 +267,7 @@ export const BrandsManagerTable: React.FC<BrandsManagerTableProps> = ({
                       <input
                         value={editDesc}
                         onChange={(e) => setEditDesc(e.target.value)}
-                        className="bg-[#050505] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
+                        className="bg-[#0a0a0a] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
                         placeholder="Description"
                       />
                     ) : (

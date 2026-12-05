@@ -2,7 +2,6 @@ import React, { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { createStaticClient } from '@/lib/supabase/server';
 import { CarWithDetails, Brand, Category } from '@/types';
-import { SectionHeading } from '@/components/ui/SectionHeading';
 import { FleetFilters } from '@/components/features/fleet/FleetFilters';
 import { FleetGrid } from '@/components/features/fleet/FleetGrid';
 
@@ -35,19 +34,17 @@ export default async function FleetPage() {
   const categoryList = (categories as unknown as Category[]) || [];
 
   return (
-    <div className="bg-[#050505] min-h-screen text-white pt-22 sm:pt-28 lg:pt-32 pb-16 sm:pb-24 selection:bg-[#D4AF37] selection:text-black">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeading
-          badge="Catalogue Complet"
-          title="Notre Flotte de Véhicules"
-          subtitle="Comparez nos citadines, berlines, SUV et voitures de prestige avec remise à l'aéroport ou en ville à Alger, Oran, Constantine, Sétif et partout en Algérie."
-        />
+    <div className="bg-[#0a0a0a] min-h-screen text-white pt-22 sm:pt-28 pb-16 sm:pb-24 selection:bg-[#D4AF37] selection:text-black">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8">
+        <h1 className="text-[30px] sm:text-5xl font-semibold tracking-[-0.035em] text-white leading-[1.05] mb-5 sm:mb-8">
+          Notre flotte de véhicules
+        </h1>
 
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-5 sm:gap-7 lg:gap-8 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 items-start">
           <div className="lg:col-span-1 lg:sticky lg:top-24 z-20">
             <Suspense
               fallback={
-                <div className="glass-panel rounded-2xl sm:rounded-3xl p-4 sm:p-6 border border-[rgba(212,175,55,0.2)] bg-[#111111]/90 h-28 animate-pulse" />
+                <div className="rounded-xl border border-white/10 bg-[#0d0d0d] h-[46px] lg:h-80 animate-pulse" />
               }
             >
               <FleetFilters brands={brandList} categories={categoryList} />
@@ -55,7 +52,7 @@ export default async function FleetPage() {
           </div>
 
           <div className="lg:col-span-3 min-w-0">
-            <FleetGrid cars={carList} categories={categoryList} />
+            <FleetGrid cars={carList} categories={categoryList} brands={brandList} />
           </div>
         </div>
       </div>

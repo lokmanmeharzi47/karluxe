@@ -1,24 +1,19 @@
 import type { Metadata } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Geist } from "next/font/google";
 import "./globals.css";
 import { ImageKitProviderWrapper } from "@/components/providers/ImageKitProviderWrapper";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
-const inter = Inter({
+const geist = Geist({
   subsets: ["latin"],
-  variable: "--font-inter",
-});
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space-grotesk",
+  variable: "--font-geist",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.karluxlocation.com"),
   title: {
-    default: "KarLuxe — Location de Voitures de Luxe en Algérie",
+    default: "KarLuxe | Location de Voitures de Luxe en Algérie",
     template: "%s | KarLuxe",
   },
   description: "La référence de la location de voitures de luxe en Algérie. Louez Porsche, Ferrari, Rolls-Royce, Lamborghini et Bentley à Alger, Oran et partout en Algérie.",
@@ -28,7 +23,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: "KarLuxe — Location de Voitures de Luxe en Algérie",
+    title: "KarLuxe | Location de Voitures de Luxe en Algérie",
     description: "Louez des supercars d'exception et des berlines de prestige avec chauffeur privé partout en Algérie.",
     url: "https://www.karluxlocation.com",
     siteName: "KarLuxe",
@@ -45,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "KarLuxe — Location de Voitures de Luxe en Algérie",
+    title: "KarLuxe | Location de Voitures de Luxe en Algérie",
     description: "Louez des supercars d'exception et des berlines de prestige en Algérie.",
     images: ["https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=1200&q=80"],
   },
@@ -60,7 +55,7 @@ export default function RootLayout({
     <html
       lang="fr"
       suppressHydrationWarning
-      className={`${inter.variable} ${spaceGrotesk.variable} dark scroll-smooth`}
+      className={`${geist.variable} dark scroll-smooth`}
     >
       <head>
         {/* Marks that scripting is available before first paint, which gates the
@@ -72,7 +67,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="bg-[#050505] text-white min-h-screen flex flex-col font-sans antialiased">
+      <body className="bg-[#0a0a0a] text-[#ededed] min-h-screen flex flex-col font-sans antialiased">
         <ImageKitProviderWrapper>
           {children}
         </ImageKitProviderWrapper>

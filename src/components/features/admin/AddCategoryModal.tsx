@@ -100,7 +100,7 @@ export const AddCategoryModal: React.FC<AddCategoryModalProps> = ({ isOpen, onCl
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="ex: SUV de Luxe, Supercars Sportives, Cabriolets..."
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 
@@ -113,7 +113,7 @@ export const AddCategoryModal: React.FC<AddCategoryModalProps> = ({ isOpen, onCl
             value={description}
             onChange={(e) => setDescription(e.target.value)}
             placeholder="Description de la catégorie..."
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 
@@ -143,7 +143,7 @@ export const AddCategoryModal: React.FC<AddCategoryModalProps> = ({ isOpen, onCl
           ) : (
             <label
               htmlFor="category-image-upload"
-              className="flex flex-col items-center justify-center w-full h-28 border-2 border-dashed border-[rgba(212,175,55,0.3)] hover:border-[#D4AF37] rounded-xl cursor-pointer bg-[#050505] hover:bg-[#0a0a0a] transition-all group"
+              className="flex flex-col items-center justify-center w-full h-28 border-2 border-dashed border-[rgba(212,175,55,0.3)] hover:border-[#D4AF37] rounded-xl cursor-pointer bg-[#0a0a0a] hover:bg-[#0a0a0a] transition-all group"
             >
               <ImagePlus className="w-6 h-6 text-[#D4AF37]/50 group-hover:text-[#D4AF37] transition-colors mb-2" />
               <span className="text-xs text-[#B6B6B6] group-hover:text-[#D4AF37] transition-colors font-semibold">

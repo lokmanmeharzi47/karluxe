@@ -4,7 +4,7 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Menu, X, Shield, Phone } from 'lucide-react';
+import { Menu, X, Phone, ArrowRight } from 'lucide-react';
 import { LuxuryButton } from '../ui/LuxuryButton';
 import { CurrencySwitcher } from './CurrencySwitcher';
 
@@ -20,6 +20,8 @@ export const Navbar: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const pathname = usePathname();
   const isHome = pathname === '/';
+  // "Réserver" mène à la flotte : inutile quand on y est déjà, ou en pleine réservation.
+  const showBookCta = !pathname.startsWith('/fleet') && !pathname.startsWith('/booking');
 
   useEffect(() => {
     const handleScroll = () => {
@@ -55,12 +57,12 @@ export const Navbar: React.FC = () => {
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           showSolidBar
-            ? 'bg-[#050505]/92 backdrop-blur-xl border-b border-[rgba(212,175,55,0.22)] shadow-[0_8px_28px_rgba(0,0,0,0.75)]'
-            : 'bg-gradient-to-b from-black/75 to-transparent'
+            ? 'bg-[#0a0a0a]/90 backdrop-blur-md border-b border-white/[0.07]'
+            : 'bg-[#0a0a0a] border-b border-transparent'
         }`}
       >
         <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-16 sm:h-20 gap-2">
+          <div className="flex items-center justify-between h-16 sm:h-[72px] gap-2">
             {/* Logo */}
             <Link href="/" className="flex items-center shrink-0 group py-1">
               <Image
@@ -69,12 +71,12 @@ export const Navbar: React.FC = () => {
                 width={400}
                 height={281}
                 priority
-                className="w-13 sm:w-16 h-auto object-contain group-hover:scale-105 transition-transform drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]"
+                className="w-12 sm:w-14 h-auto object-contain"
               />
             </Link>
 
             {/* Desktop Nav Links (lg and up so 768px tablet never collides with mobile actions) */}
-            <nav className="hidden lg:flex items-center gap-7 glass-panel px-7 py-2.5 rounded-full border border-[rgba(212,175,55,0.2)]">
+            <nav className="hidden lg:flex items-center gap-8">
               {navLinks.map((link) => {
                 const isActive =
                   link.href === '/'
@@ -86,14 +88,11 @@ export const Navbar: React.FC = () => {
                   <Link
                     key={link.name}
                     href={link.href}
-                    className={`text-xs font-semibold tracking-widest uppercase transition-colors relative py-1 ${
-                      isActive ? 'text-[#D4AF37]' : 'text-white/80 hover:text-[#D4AF37]'
+                    className={`text-[15px] font-medium transition-colors py-2 ${
+                      isActive ? 'text-[#D4AF37]' : 'text-white/65 hover:text-white'
                     }`}
                   >
                     {link.name}
-                    {isActive && (
-                      <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#D4AF37] rounded-full" />
-                    )}
                   </Link>
                 );
               })}
@@ -102,34 +101,32 @@ export const Navbar: React.FC = () => {
             {/* Desktop Right Action Controls */}
             <div className="hidden lg:flex items-center gap-3.5">
               <CurrencySwitcher />
-              <LuxuryButton
-                href="/fleet"
-                variant="gold"
-                size="sm"
-                icon={<Shield className="w-4 h-4" />}
-              >
-                Réserver
-              </LuxuryButton>
+              {showBookCta && (
+                <LuxuryButton href="/fleet" variant="gold" size="sm">
+                  Réserver
+                </LuxuryButton>
+              )}
             </div>
 
             {/* Mobile & Tablet Action Controls */}
             <div className="flex lg:hidden items-center gap-1.5 sm:gap-2.5">
               <CurrencySwitcher />
 
-              <Link
-                href="/fleet"
-                className="inline-flex items-center justify-center gap-1.5 min-h-[40px] px-3 sm:px-4 py-2 rounded-full bg-gradient-to-r from-[#D4AF37] via-[#E8C65A] to-[#D4AF37] text-black text-[11px] sm:text-xs font-bold uppercase tracking-wider shadow-[0_0_15px_rgba(212,175,55,0.25)] active:scale-95 transition-transform"
-              >
-                <Shield className="w-3.5 h-3.5 shrink-0 hidden min-[380px]:inline" />
-                <span>Réserver</span>
-              </Link>
+              {showBookCta && (
+                <Link
+                  href="/fleet"
+                  className="inline-flex items-center justify-center min-h-[40px] px-4 rounded-full bg-[#D4AF37] text-[#0a0a0a] text-sm font-semibold active:scale-[0.97] transition-transform"
+                >
+                  Réserver
+                </Link>
+              )}
 
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen((prev) => !prev)}
                 aria-label={mobileMenuOpen ? 'Fermer le menu' : 'Ouvrir le menu'}
                 aria-expanded={mobileMenuOpen}
-                className="w-11 h-11 rounded-xl glass-panel border border-[rgba(212,175,55,0.25)] flex items-center justify-center text-white hover:text-[#D4AF37] cursor-pointer shrink-0 active:scale-95 transition-all"
+                className="w-10 h-10 rounded-full border border-white/15 flex items-center justify-center text-white hover:border-white/30 cursor-pointer shrink-0 active:scale-[0.97] transition-[transform,border-color]"
               >
                 {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
               </button>
@@ -146,9 +143,9 @@ export const Navbar: React.FC = () => {
           <div className="overflow-hidden">
             <nav
               aria-label="Navigation mobile"
-              className="border-t border-b border-[rgba(212,175,55,0.25)] px-5 py-5 bg-[#070707]/98 backdrop-blur-2xl max-h-[calc(100dvh-4rem)] overflow-y-auto"
+              className="border-t border-white/[0.07] px-5 py-4 bg-[#0a0a0a] max-h-[calc(100dvh-4rem)] overflow-y-auto"
             >
-              <div className="flex flex-col divide-y divide-white/10">
+              <div className="flex flex-col divide-y divide-white/[0.07]">
                 {navLinks.map((link) => {
                   const isActive =
                     link.href === '/'
@@ -161,12 +158,11 @@ export const Navbar: React.FC = () => {
                       key={link.name}
                       href={link.href}
                       onClick={() => setMobileMenuOpen(false)}
-                      className={`min-h-[52px] flex items-center justify-between text-sm font-semibold tracking-wider uppercase transition-colors ${
-                        isActive ? 'text-[#D4AF37]' : 'text-white/90 hover:text-[#D4AF37]'
+                      className={`min-h-[54px] flex items-center text-[17px] font-medium transition-colors ${
+                        isActive ? 'text-[#D4AF37]' : 'text-white hover:text-white/70'
                       }`}
                     >
-                      <span>{link.name}</span>
-                      {isActive && <span className="w-2 h-2 rounded-full bg-[#D4AF37]" />}
+                      {link.name}
                     </Link>
                   );
                 })}
@@ -179,17 +175,17 @@ export const Navbar: React.FC = () => {
                   variant="gold"
                   size="md"
                   className="w-full"
-                  icon={<Shield className="w-4 h-4" />}
+                  icon={<ArrowRight className="w-4 h-4" />}
                 >
-                  Voir les 75 Véhicules
+                  Voir les voitures
                 </LuxuryButton>
 
                 <a
                   href="tel:+213778612190"
-                  className="min-h-[46px] w-full rounded-full border border-white/15 bg-white/5 flex items-center justify-center gap-2 text-xs font-semibold text-white/90 hover:border-[#D4AF37]/50 transition-colors"
+                  className="min-h-[48px] w-full rounded-full border border-white/15 flex items-center justify-center gap-2 text-[15px] font-medium text-white hover:border-white/30 transition-colors"
                 >
-                  <Phone className="w-3.5 h-3.5 text-[#D4AF37]" />
-                  <span>Conciergerie 24/7 : 0778 61 21 90</span>
+                  <Phone className="w-4 h-4 text-[#D4AF37]" />
+                  <span>0778 61 21 90</span>
                 </a>
               </div>
             </nav>
@@ -202,7 +198,7 @@ export const Navbar: React.FC = () => {
         <div
           aria-hidden="true"
           onClick={() => setMobileMenuOpen(false)}
-          className="fixed inset-0 z-40 bg-black/70 backdrop-blur-xs lg:hidden"
+          className="fixed inset-0 z-40 bg-black/60 lg:hidden"
         />
       )}
     </>

@@ -67,7 +67,7 @@ export const AddLocationModal: React.FC<AddLocationModalProps> = ({
               placeholder="e.g. Monaco VIP Heliport Hub"
               value={name}
               onChange={(e) => setName(e.target.value)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
             />
           </div>
 
@@ -82,7 +82,7 @@ export const AddLocationModal: React.FC<AddLocationModalProps> = ({
                 placeholder="Monaco"
                 value={city}
                 onChange={(e) => setCity(e.target.value)}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               />
             </div>
 
@@ -96,7 +96,7 @@ export const AddLocationModal: React.FC<AddLocationModalProps> = ({
                 placeholder="Monaco"
                 value={country}
                 onChange={(e) => setCountry(e.target.value)}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               />
             </div>
           </div>
@@ -111,7 +111,7 @@ export const AddLocationModal: React.FC<AddLocationModalProps> = ({
               placeholder="Avenue des Ligures, 98000 Monaco"
               value={address}
               onChange={(e) => setAddress(e.target.value)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
             />
           </div>
 

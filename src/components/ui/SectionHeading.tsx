@@ -1,6 +1,5 @@
 import React from 'react';
 import { Reveal } from './Reveal';
-import { GoldBadge } from './GoldBadge';
 
 interface SectionHeadingProps {
   title: string;
@@ -14,7 +13,7 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
   title,
   subtitle,
   badge,
-  align = 'center',
+  align = 'left',
   className = '',
 }) => {
   const alignStyles = {
@@ -24,22 +23,17 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
   };
 
   return (
-    <div className={`flex flex-col mb-8 sm:mb-12 md:mb-16 ${alignStyles[align]} ${className}`}>
-      {badge && (
-        <Reveal className="mb-3 sm:mb-4">
-          <GoldBadge>{badge}</GoldBadge>
-        </Reveal>
-      )}
-
-      <Reveal delay={100}>
-        <h2 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-bold uppercase tracking-tight font-heading gold-gradient-text leading-[1.12]">
+    // Refonte : plus de sur-titre au-dessus de chaque section (`badge` gardé pour compatibilité, non affiché).
+    <div data-badge={badge || undefined} className={`flex flex-col mb-7 sm:mb-10 ${alignStyles[align]} ${className}`}>
+      <Reveal>
+        <h2 className="text-[28px] sm:text-4xl font-semibold tracking-[-0.03em] text-white leading-tight">
           {title}
         </h2>
       </Reveal>
 
       {subtitle && (
-        <Reveal delay={200}>
-          <p className="mt-3 sm:mt-4 text-sm sm:text-base md:text-lg text-[#B6B6B6] max-w-2xl font-normal leading-relaxed">
+        <Reveal delay={80}>
+          <p className="mt-3 text-base text-white/60 max-w-[60ch] leading-relaxed">
             {subtitle}
           </p>
         </Reveal>

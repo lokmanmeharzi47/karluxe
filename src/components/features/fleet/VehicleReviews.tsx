@@ -2,43 +2,42 @@
 
 import React from 'react';
 import { Review } from '@/types';
-import { Star, ShieldCheck } from 'lucide-react';
+import { Star } from 'lucide-react';
 
 interface VehicleReviewsProps {
   reviews: Review[];
 }
 
+/** Avis clients du véhicule. Masqué tant qu'il n'y a aucun avis (pas de note inventée). */
 export const VehicleReviews: React.FC<VehicleReviewsProps> = ({ reviews }) => {
-  return (
-    <div className="glass-panel rounded-3xl p-8 border border-[rgba(212,175,55,0.2)] bg-[#111111]/90 space-y-6">
-      <div className="flex items-center justify-between">
-        <h3 className="text-xl font-bold font-heading uppercase text-white">
-          Client Feedback & Reviews
-        </h3>
-        <div className="flex items-center gap-1.5 text-[#D4AF37] font-bold text-sm">
-          <Star className="w-4 h-4 fill-[#D4AF37]" /> 5.0 / 5.0 Verified Score
-        </div>
-      </div>
+  if (reviews.length === 0) return null;
+  const average = reviews.reduce((sum, r) => sum + (r.rating || 0), 0) / reviews.length;
 
-      {reviews.length === 0 ? (
-        <p className="text-xs text-[#B6B6B6]">No reviews written for this supercar yet.</p>
-      ) : (
-        <div className="space-y-4">
-          {reviews.map((rev) => (
-            <div key={rev.id} className="p-4 rounded-2xl bg-white/5 border border-white/5 space-y-2">
-              <div className="flex items-center justify-between">
-                <span className="text-sm font-bold text-white font-heading">{rev.author_name}</span>
-                <div className="flex items-center gap-1 text-[#D4AF37]">
-                  {[...Array(rev.rating)].map((_, i) => (
-                    <Star key={i} className="w-3.5 h-3.5 fill-[#D4AF37]" />
-                  ))}
-                </div>
-              </div>
-              <p className="text-xs text-[#B6B6B6] italic">"{rev.comment}"</p>
+  return (
+    <section className="space-y-5">
+      <div className="flex items-baseline justify-between gap-4">
+        <h2 className="text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-white">Avis clients</h2>
+        <p className="inline-flex items-center gap-1.5 text-sm text-white/60">
+          <Star className="w-4 h-4 fill-[#D4AF37] text-[#D4AF37]" />
+          <span className="font-semibold text-white">{average.toFixed(1).replace('.', ',')}</span>
+          <span>({reviews.length} avis)</span>
+        </p>
+      </div>
+      <ul className="divide-y divide-white/[0.07] border-y border-white/[0.07]">
+        {reviews.map((rev) => (
+          <li key={rev.id} className="py-4 space-y-1.5">
+            <div className="flex items-center justify-between gap-4">
+              <span className="text-[15px] font-medium text-white">{rev.author_name}</span>
+              <span className="flex items-center gap-0.5" aria-label={`${rev.rating} sur 5`}>
+                {[...Array(rev.rating)].map((_, i) => (
+                  <Star key={i} className="w-3.5 h-3.5 fill-[#D4AF37] text-[#D4AF37]" />
+                ))}
+              </span>
             </div>
-          ))}
-        </div>
-      )}
-    </div>
+            <p className="text-[15px] text-white/60 leading-relaxed line-clamp-3">« {rev.comment} »</p>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 };

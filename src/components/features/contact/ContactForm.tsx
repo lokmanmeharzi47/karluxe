@@ -40,22 +40,22 @@ export const ContactForm: React.FC = () => {
 
   if (submitted) {
     return (
-      <div className="glass-panel rounded-3xl p-8 sm:p-12 border border-[rgba(212,175,55,0.4)] bg-[#111111]/95 text-center space-y-6 shadow-[0_0_50px_rgba(212,175,55,0.15)]">
+      <div className="rounded-3xl p-8 sm:p-12 border border-white/15 bg-[#111111] text-center space-y-6">
         <div className="w-16 h-16 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center mx-auto text-emerald-400">
           <CheckCircle2 className="w-8 h-8" />
         </div>
 
         <div className="space-y-2">
-          <h3 className="text-2xl font-bold font-heading uppercase text-white tracking-wide">
-            Message Envoyé avec Succès !
+          <h3 className="text-2xl font-semibold tracking-[-0.02em] text-white">
+            Message envoyé
           </h3>
-          <p className="text-sm text-[#B6B6B6] max-w-md mx-auto leading-relaxed">
+          <p className="text-sm text-white/60 max-w-md mx-auto leading-relaxed">
             Merci <span className="text-white font-semibold">{name}</span>. Notre conciergerie VIP a bien reçu votre demande et vous contactera dans les plus brefs délais.
           </p>
         </div>
 
-        <div className="p-4 rounded-2xl bg-white/5 border border-white/10 max-w-sm mx-auto text-xs text-[#B6B6B6] space-y-1">
-          <span className="block text-[#D4AF37] font-semibold uppercase tracking-wider">Assistance Immédiate</span>
+        <div className="p-4 rounded-2xl bg-white/5 border border-white/10 max-w-sm mx-auto text-xs text-white/60 space-y-1">
+          <span className="block text-white font-medium">Assistance immédiate</span>
           <span>Pour toute urgence, joignez-nous directement au <a href="https://wa.me/213778612190" target="_blank" rel="noopener noreferrer" className="text-white font-bold underline hover:text-[#25D366]">0778 61 21 90</a>.</span>
         </div>
 
@@ -65,7 +65,7 @@ export const ContactForm: React.FC = () => {
             setSubmitted(false);
             setMessage('');
           }}
-          className="text-xs text-[#D4AF37] font-bold uppercase tracking-wider hover:underline pt-2 cursor-pointer"
+          className="text-sm text-[#D4AF37] font-medium hover:underline pt-2 cursor-pointer"
         >
           Envoyer un autre message
         </button>
@@ -74,18 +74,13 @@ export const ContactForm: React.FC = () => {
   }
 
   return (
-    <div className="glass-panel rounded-2xl sm:rounded-3xl p-5 sm:p-10 border border-[rgba(212,175,55,0.25)] bg-[#111111]/95 shadow-[0_20px_50px_rgba(0,0,0,0.8)] space-y-5 sm:space-y-6">
+    <div className="rounded-2xl p-5 sm:p-10 border border-white/10 bg-[#111111] space-y-5 sm:space-y-6">
       {/* Header */}
       <div className="space-y-1.5 pb-4 border-b border-white/10">
-        <div className="flex items-center gap-2">
-          <span className="text-[10px] uppercase font-bold tracking-widest text-[#D4AF37] px-2.5 py-0.5 rounded-full bg-[#D4AF37]/10 border border-[#D4AF37]/30">
-            Formulaire Conciergerie
-          </span>
-        </div>
-        <h3 className="text-xl sm:text-2xl font-bold font-heading uppercase text-white tracking-wide">
-          Envoyez-nous Votre Demande
+        <h3 className="text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-white">
+          Envoyez-nous votre demande
         </h3>
-        <p className="text-xs text-[#B6B6B6]">
+        <p className="text-xs text-white/60">
           Remplissez les champs ci-dessous. Notre équipe vous répondra sous 1 heure.
         </p>
       </div>
@@ -100,7 +95,7 @@ export const ContactForm: React.FC = () => {
         {/* Nom & Téléphone */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div className="space-y-1.5">
-            <label className="text-xs uppercase tracking-wider text-[#B6B6B6] font-semibold flex items-center gap-1.5">
+            <label className="text-sm font-medium text-white/70 flex items-center gap-1.5">
               <User className="w-3.5 h-3.5 text-[#D4AF37]" /> Nom complet *
             </label>
             <input
@@ -109,12 +104,12 @@ export const ContactForm: React.FC = () => {
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="Ex: Karim Benali"
-              className="w-full min-h-[48px] bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-xs font-semibold text-white focus:outline-none transition-all placeholder:text-[#B6B6B6]/50"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 hover:border-white/15 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm text-white focus:outline-none transition-all placeholder:text-white/40"
             />
           </div>
 
           <div className="space-y-1.5">
-            <label className="text-xs uppercase tracking-wider text-[#B6B6B6] font-semibold flex items-center gap-1.5">
+            <label className="text-sm font-medium text-white/70 flex items-center gap-1.5">
               <Phone className="w-3.5 h-3.5 text-[#D4AF37]" /> Téléphone *
             </label>
             <input
@@ -123,7 +118,7 @@ export const ContactForm: React.FC = () => {
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="Ex: 0778 61 21 90"
-              className="w-full min-h-[48px] bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-xs font-semibold text-white focus:outline-none transition-all placeholder:text-[#B6B6B6]/50"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 hover:border-white/15 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm text-white focus:outline-none transition-all placeholder:text-white/40"
             />
           </div>
         </div>
@@ -131,41 +126,41 @@ export const ContactForm: React.FC = () => {
         {/* Email & Sujet */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div className="space-y-1.5">
-            <label className="text-xs uppercase tracking-wider text-[#B6B6B6] font-semibold flex items-center gap-1.5">
-              <Mail className="w-3.5 h-3.5 text-[#D4AF37]" /> Adresse Email (Optionnel)
+            <label className="text-sm font-medium text-white/70 flex items-center gap-1.5">
+              <Mail className="w-3.5 h-3.5 text-[#D4AF37]" /> Email (facultatif)
             </label>
             <input
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="contact@exemple.com"
-              className="w-full min-h-[48px] bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-xs font-semibold text-white focus:outline-none transition-all placeholder:text-[#B6B6B6]/50"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 hover:border-white/15 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm text-white focus:outline-none transition-all placeholder:text-white/40"
             />
           </div>
 
           <div className="space-y-1.5">
-            <label className="text-xs uppercase tracking-wider text-[#B6B6B6] font-semibold flex items-center gap-1.5">
-              <Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" /> Prestation Souhaitée *
+            <label className="text-sm font-medium text-white/70 flex items-center gap-1.5">
+              <Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" /> Prestation souhaitée *
             </label>
             <select
               value={subject}
               onChange={(e) => setSubject(e.target.value)}
-              className="w-full min-h-[48px] bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-xs font-semibold text-white focus:outline-none transition-all cursor-pointer"
+              className="w-full min-h-[48px] bg-[#0a0a0a] border border-white/10 hover:border-white/15 focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-sm text-white focus:outline-none transition-all cursor-pointer"
             >
-              <option value="Location Véhicule de Prestige">Location Véhicule de Prestige</option>
-              <option value="Service Chauffeur Privé VIP">Service Chauffeur Privé VIP</option>
-              <option value="Cortège de Mariage & Événement">Cortège de Mariage & Événement</option>
-              <option value="Transfert Aéroport VIP Houari Boumediene">Transfert Aéroport VIP Houari Boumediene</option>
-              <option value="Location Longue Durée Corporate">Location Longue Durée Corporate</option>
-              <option value="Autre Demande Spécifique">Autre Demande Spécifique</option>
+              <option value="Location Véhicule de Prestige">Location de véhicule</option>
+              <option value="Service Chauffeur Privé VIP">Chauffeur privé</option>
+              <option value="Cortège de Mariage & Événement">Cortège de mariage et événement</option>
+              <option value="Transfert Aéroport VIP Houari Boumediene">Transfert aéroport Houari Boumediene</option>
+              <option value="Location Longue Durée Corporate">Location longue durée entreprise</option>
+              <option value="Autre Demande Spécifique">Autre demande</option>
             </select>
           </div>
         </div>
 
         {/* Message */}
         <div className="space-y-1.5">
-          <label className="text-xs uppercase tracking-wider text-[#B6B6B6] font-semibold flex items-center gap-1.5">
-            <MessageSquare className="w-3.5 h-3.5 text-[#D4AF37]" /> Votre Message ou Dates Souhaitées *
+          <label className="text-sm font-medium text-white/70 flex items-center gap-1.5">
+            <MessageSquare className="w-3.5 h-3.5 text-[#D4AF37]" /> Votre message ou vos dates *
           </label>
           <textarea
             required
@@ -173,7 +168,7 @@ export const ContactForm: React.FC = () => {
             value={message}
             onChange={(e) => setMessage(e.target.value)}
             placeholder="Précisez le véhicule souhaité, les dates de votre séjour ou toute demande particulière..."
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl p-4 text-base sm:text-xs font-semibold text-white focus:outline-none transition-all resize-none placeholder:text-[#B6B6B6]/50 leading-relaxed"
+            className="w-full bg-[#0a0a0a] border border-white/10 hover:border-white/15 focus:border-[#D4AF37] rounded-xl p-4 text-base sm:text-sm text-white focus:outline-none transition-all resize-none placeholder:text-white/40 leading-relaxed"
           />
         </div>
 
@@ -182,11 +177,11 @@ export const ContactForm: React.FC = () => {
           type="submit"
           variant="gold"
           size="lg"
-          className="w-full uppercase font-bold tracking-wider py-4 mt-2"
+          className="w-full mt-2"
           disabled={loading}
           icon={loading ? <Loader2 className="w-5 h-5 animate-spin" /> : <Send className="w-5 h-5" />}
         >
-          {loading ? 'Envoi en cours...' : 'Envoyer ma Demande Concierge'}
+          {loading ? 'Envoi en cours...' : 'Envoyer ma demande'}
         </LuxuryButton>
       </form>
     </div>

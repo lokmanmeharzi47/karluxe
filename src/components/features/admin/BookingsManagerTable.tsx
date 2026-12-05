@@ -69,7 +69,7 @@ export const BookingsManagerTable: React.FC<BookingsManagerTableProps> = ({ book
                   <select
                     value={b.status}
                     onChange={(e) => handleStatusChange(b.id, e.target.value)}
-                    className="bg-[#050505] border border-white/10 rounded-lg py-1.5 px-2 text-xs font-bold text-white focus:outline-none focus:border-[#D4AF37]"
+                    className="bg-[#0a0a0a] border border-white/10 rounded-lg py-1.5 px-2 text-xs font-bold text-white focus:outline-none focus:border-[#D4AF37]"
                   >
                     <option value="pending">En attente</option>
                     <option value="confirmed">Confirmé</option>
@@ -87,7 +87,7 @@ export const BookingsManagerTable: React.FC<BookingsManagerTableProps> = ({ book
                       placeholder="Nom de l'agent (ex: Agent Karim)"
                       value={agentAssignments[b.id] || 'Agent Concierge'}
                       onChange={(e) => handleAgentChange(b.id, e.target.value)}
-                      className="bg-[#050505] border border-emerald-500/30 rounded-lg py-1 px-2 text-xs font-semibold text-emerald-300 focus:outline-none focus:border-emerald-400 w-44"
+                      className="bg-[#0a0a0a] border border-emerald-500/30 rounded-lg py-1 px-2 text-xs font-semibold text-emerald-300 focus:outline-none focus:border-emerald-400 w-44"
                     />
                   </div>
                 </td>

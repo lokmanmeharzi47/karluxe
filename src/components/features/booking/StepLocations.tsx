@@ -29,7 +29,7 @@ export const StepLocations: React.FC = () => {
           <select
             value={pickupLocation}
             onChange={(e) => setLocations(e.target.value, dropoffLocation)}
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
           >
             {locations.map((loc) => (
               <option key={loc} value={loc}>
@@ -46,7 +46,7 @@ export const StepLocations: React.FC = () => {
           <select
             value={dropoffLocation}
             onChange={(e) => setLocations(pickupLocation, e.target.value)}
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
           >
             {locations.map((loc) => (
               <option key={loc} value={loc}>

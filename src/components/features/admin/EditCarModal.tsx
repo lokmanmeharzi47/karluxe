@@ -7,7 +7,7 @@ import { updateCarAction } from '@/app/actions/adminActions';
 import { LuxuryModal } from '@/components/ui/LuxuryModal';
 import { LuxuryButton } from '@/components/ui/LuxuryButton';
 import { Loader2, Coins, ImagePlus, X, Gauge, Zap, CheckCircle2, XCircle, Star } from 'lucide-react';
-import { formatDzdInMillions } from '@/store/useCurrencyStore';
+import { dzdToCurrency, formatDzdInMillions } from '@/store/useCurrencyStore';
 
 interface EditCarModalProps {
   isOpen: boolean;
@@ -106,7 +106,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
 
   // Live currency conversion
   const dailyRateDzd = Math.round(dailyRateEur * 240);
-  const dailyRateUsd = Math.round(dailyRateEur * 1.08);
+  const dailyRateUsd = dzdToCurrency(dailyRateDzd, 'USD');
 
   const totalImageCount = existingImages.length + newImageFiles.length;
 
@@ -263,7 +263,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 placeholder="ex: Porsche 911 GT3 RS"
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               />
             </div>
 
@@ -279,7 +279,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
                 max={2030}
                 value={year}
                 onChange={(e) => setYear(Number(e.target.value))}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               />
             </div>
 
@@ -291,7 +291,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
               <select
                 value={brandId}
                 onChange={(e) => setBrandId(e.target.value)}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               >
                 {brands.map((b) => (
                   <option key={b.id} value={b.id}>
@@ -309,7 +309,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
               <select
                 value={categoryId}
                 onChange={(e) => setCategoryId(e.target.value)}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               >
                 {categories.map((c) => (
                   <option key={c.id} value={c.id}>
@@ -331,7 +331,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
                   setAgentName(e.target.value);
                   setLocation(e.target.value);
                 }}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               >
                 {locations.map((loc) => (
                   <option key={loc.id} value={loc.name}>
@@ -366,7 +366,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
                 required
                 value={dailyRateDzd}
                 onChange={(e) => setDailyRateEur(Number(e.target.value) / 240)}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs font-bold text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs font-bold text-white focus:outline-none focus:border-[#D4AF37]"
               />
               <div className="flex items-center justify-between px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 text-[11px]">
                 <span className="text-[#D4AF37] font-bold">
@@ -396,7 +396,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
                 required
                 value={Math.round(depositEur * 240)}
                 onChange={(e) => setDepositEur(Number(e.target.value) / 240)}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               />
               <div className="flex items-center justify-between px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 text-[11px] text-[#B6B6B6]">
                 <span className="text-[#D4AF37] font-bold">
@@ -470,7 +470,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
               <select
                 value={transmission}
                 onChange={(e) => setTransmission(e.target.value as any)}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               >
                 <option value="Automatic">Automatique</option>
                 <option value="Dual-Clutch">Double Embrayage</option>
@@ -490,7 +490,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
                 max={9}
                 value={seats}
                 onChange={(e) => setSeats(Number(e.target.value))}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               />
             </div>
 
@@ -502,7 +502,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
               <select
                 value={fuelType}
                 onChange={(e) => setFuelType(e.target.value)}
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               >
                 <option value="Gasoline">Essence (Gasoline)</option>
                 <option value="Hybrid">Hybride</option>
@@ -522,7 +522,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
                 value={horsepower}
                 onChange={(e) => setHorsepower(Number(e.target.value))}
                 placeholder="ex: 720"
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               />
             </div>
 
@@ -536,7 +536,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
                 value={acceleration}
                 onChange={(e) => setAcceleration(e.target.value)}
                 placeholder="ex: 2.8s"
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               />
             </div>
 
@@ -550,7 +550,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
                 value={topSpeed}
                 onChange={(e) => setTopSpeed(e.target.value)}
                 placeholder="ex: 340 km/h"
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               />
             </div>
 
@@ -564,7 +564,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
                 value={engine}
                 onChange={(e) => setEngine(e.target.value)}
                 placeholder="ex: V8 4.0L Bi-Turbo ou Flat-6 4.0L Atmosphérique"
-                className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+                className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
               />
             </div>
           </div>
@@ -665,7 +665,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
               {totalImageCount < 5 && (
                 <label
                   htmlFor="edit-car-images-upload"
-                  className="w-24 h-20 rounded-xl border-2 border-dashed border-[rgba(212,175,55,0.3)] hover:border-[#D4AF37] flex flex-col items-center justify-center cursor-pointer transition-colors bg-[#050505] hover:bg-white/5"
+                  className="w-24 h-20 rounded-xl border-2 border-dashed border-[rgba(212,175,55,0.3)] hover:border-[#D4AF37] flex flex-col items-center justify-center cursor-pointer transition-colors bg-[#0a0a0a] hover:bg-white/5"
                 >
                   <ImagePlus className="w-5 h-5 text-[#D4AF37]/60 mb-1" />
                   <span className="text-[10px] text-[#B6B6B6] font-medium">+ Photo</span>
@@ -696,7 +696,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
             value={description}
             onChange={(e) => setDescription(e.target.value)}
             placeholder="Présentation des options, finitions intérieures, mode de conduite..."
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 

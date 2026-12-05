@@ -78,7 +78,7 @@ function AdminPageContent() {
 
   if (authenticated === null) {
     return (
-      <div className="min-h-screen bg-[#050505] text-[#D4AF37] flex items-center justify-center font-heading text-lg">
+      <div className="min-h-screen bg-[#0a0a0a] text-[#D4AF37] flex items-center justify-center font-heading text-lg">
         Vérification de la session administrateur...
       </div>
     );
@@ -89,12 +89,12 @@ function AdminPageContent() {
   const occupancy = cars.length > 0 ? Math.round(((cars.length - activeFleetCount) / cars.length) * 100) || 88 : 88;
 
   return (
-    <div className="flex h-screen bg-[#050505] text-white selection:bg-[#D4AF37] selection:text-black overflow-hidden font-sans">
+    <div className="flex h-screen bg-[#0a0a0a] text-white selection:bg-[#D4AF37] selection:text-black overflow-hidden font-sans">
       {/* Executive Sidebar */}
       <AdminSidebar activeTab={activeTab} setActiveTab={setActiveTab} />
 
       {/* Main Content Area */}
-      <div className="flex-1 flex flex-col overflow-hidden bg-[#050505]">
+      <div className="flex-1 flex flex-col overflow-hidden bg-[#0a0a0a]">
         {/* Luxury Executive Topbar */}
         <header className="h-20 glass-panel border-b border-[rgba(212,175,55,0.2)] bg-[#0A0A0A]/80 px-8 flex items-center justify-between z-10 shrink-0">
           <div className="flex items-center gap-3">
@@ -251,7 +251,7 @@ function AdminPageContent() {
 export default function AdminPage() {
   return (
     <Suspense fallback={
-      <div className="min-h-screen bg-[#050505] text-[#D4AF37] flex items-center justify-center font-heading text-lg">
+      <div className="min-h-screen bg-[#0a0a0a] text-[#D4AF37] flex items-center justify-center font-heading text-lg">
         Chargement de l'Executive Admin Suite...
       </div>
     }>

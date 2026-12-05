@@ -1,17 +1,26 @@
 'use client';
 
 import React, { useMemo } from 'react';
-import { CarWithDetails, Category } from '@/types';
-import { useFilterStore } from '@/store/useFilterStore';
+import { Brand, CarWithDetails, Category, FilterState } from '@/types';
+import { useFilterStore, MAX_DAILY_RATE } from '@/store/useFilterStore';
+import { useCurrencyStore } from '@/store/useCurrencyStore';
 import { FleetCard } from '../home/FleetCard';
-import { Car, RotateCcw } from 'lucide-react';
+import { ArrowUpDown, Car, ChevronDown, RotateCcw, X } from 'lucide-react';
+
+const SORT_LABELS: Record<FilterState['sortBy'], string> = {
+  popular: 'Sélection',
+  'price-asc': 'Prix croissant',
+  'price-desc': 'Prix décroissant',
+  newest: 'Plus récents',
+};
 
 interface FleetGridProps {
   cars: CarWithDetails[];
   categories?: Category[];
+  brands?: Brand[];
 }
 
-export const FleetGrid: React.FC<FleetGridProps> = ({ cars, categories = [] }) => {
+export const FleetGrid: React.FC<FleetGridProps> = ({ cars, categories = [], brands = [] }) => {
   const {
     searchQuery,
     brandId,
@@ -19,11 +28,15 @@ export const FleetGrid: React.FC<FleetGridProps> = ({ cars, categories = [] }) =
     maxPrice,
     transmission,
     sortBy,
+    setSearchQuery,
+    setBrandId,
     setCategoryId,
+    setPriceRange,
     setTransmission,
     setSortBy,
     resetFilters,
   } = useFilterStore();
+  const { formatPrice } = useCurrencyStore();
 
   const luxuryCat = useMemo(
     () => categories.find((c) => /luxury/i.test(c.name)),
@@ -51,7 +64,7 @@ export const FleetGrid: React.FC<FleetGridProps> = ({ cars, categories = [] }) =
         if (categoryId && car.category_id !== categoryId) {
           return false;
         }
-        if (car.daily_rate > maxPrice) {
+        if (maxPrice < MAX_DAILY_RATE && car.daily_rate > maxPrice) {
           return false;
         }
         if (transmission) {
@@ -78,132 +91,119 @@ export const FleetGrid: React.FC<FleetGridProps> = ({ cars, categories = [] }) =
       });
   }, [cars, searchQuery, brandId, categoryId, maxPrice, transmission, sortBy]);
 
-  const isAllActive = !categoryId && !transmission && !brandId && !searchQuery.trim() && maxPrice >= 1000;
+  const segments = [
+    { id: null as string | null, label: 'Tout', short: 'Tout', count: cars.length },
+    ...(luxuryCat ? [{ id: luxuryCat.id, label: 'Prestige', short: 'Prestige', count: cars.filter((c) => c.category_id === luxuryCat.id).length }] : []),
+    ...(economyCat ? [{ id: economyCat.id, label: 'Citadines & SUV', short: 'Citadines', count: cars.filter((c) => c.category_id === economyCat.id).length }] : []),
+  ];
+
+  // Filtres actifs hors gamme, affichés en étiquettes supprimables.
+  const activeChips: { key: string; label: string; clear: () => void }[] = [];
+  if (searchQuery.trim()) activeChips.push({ key: 'q', label: `« ${searchQuery.trim()} »`, clear: () => setSearchQuery('') });
+  if (brandId) {
+    const name = brands.find((b) => b.id === brandId)?.name;
+    if (name) activeChips.push({ key: 'brand', label: name, clear: () => setBrandId(null) });
+  }
+  if (transmission) {
+    activeChips.push({ key: 'tr', label: transmission === 'Manual' ? 'Manuelle' : 'Automatique', clear: () => setTransmission(null) });
+  }
+  if (maxPrice < MAX_DAILY_RATE) {
+    activeChips.push({ key: 'price', label: `≤ ${formatPrice(maxPrice)} / j`, clear: () => setPriceRange(0, MAX_DAILY_RATE) });
+  }
 
   return (
-    <div className="space-y-5">
-      {/* One-Tap Quick Filter Pills (inspired by Karroussa mobile usability, styled in KarLuxe black & gold) */}
-      <div className="flex flex-wrap items-center gap-2">
-        <button
-          type="button"
-          onClick={resetFilters}
-          className={`min-h-[38px] px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer border ${
-            isAllActive
-              ? 'bg-[#D4AF37] text-black border-[#D4AF37] shadow-[0_0_15px_rgba(212,175,55,0.25)]'
-              : 'bg-[#111111] text-white/85 border-white/15 hover:border-[#D4AF37]/50'
-          }`}
-        >
-          Toutes ({cars.length})
-        </button>
-
-        {luxuryCat && (
-          <button
-            type="button"
-            onClick={() => setCategoryId(categoryId === luxuryCat.id ? null : luxuryCat.id)}
-            className={`min-h-[38px] px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer border ${
-              categoryId === luxuryCat.id
-                ? 'bg-[#D4AF37] text-black border-[#D4AF37]'
-                : 'bg-[#111111] text-white/85 border-white/15 hover:border-[#D4AF37]/50'
-            }`}
-          >
-            Prestige &amp; Luxe
-          </button>
-        )}
-
-        {economyCat && (
-          <button
-            type="button"
-            onClick={() => setCategoryId(categoryId === economyCat.id ? null : economyCat.id)}
-            className={`min-h-[38px] px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer border ${
-              categoryId === economyCat.id
-                ? 'bg-[#D4AF37] text-black border-[#D4AF37]'
-                : 'bg-[#111111] text-white/85 border-white/15 hover:border-[#D4AF37]/50'
-            }`}
-          >
-            Citadines &amp; SUV
-          </button>
-        )}
-
-        <button
-          type="button"
-          onClick={() => setTransmission(transmission === 'Automatic' ? null : 'Automatic')}
-          className={`min-h-[38px] px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer border ${
-            transmission === 'Automatic'
-              ? 'bg-[#D4AF37] text-black border-[#D4AF37]'
-              : 'bg-[#111111] text-white/85 border-white/15 hover:border-[#D4AF37]/50'
-          }`}
-        >
-          Automatiques
-        </button>
-
-        <button
-          type="button"
-          onClick={() => setTransmission(transmission === 'Manual' ? null : 'Manual')}
-          className={`min-h-[38px] px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer border ${
-            transmission === 'Manual'
-              ? 'bg-[#D4AF37] text-black border-[#D4AF37]'
-              : 'bg-[#111111] text-white/85 border-white/15 hover:border-[#D4AF37]/50'
-          }`}
-        >
-          Manuelles
-        </button>
+    <div className="space-y-4">
+      {/* Gamme : sélecteur segmenté */}
+      <div role="radiogroup" aria-label="Gamme de véhicules" className="flex p-1 rounded-xl bg-[#0d0d0d] border border-white/10">
+        {segments.map((seg) => {
+          const active = categoryId === seg.id;
+          return (
+            <button
+              key={seg.label}
+              type="button"
+              role="radio"
+              aria-checked={active}
+              onClick={() => setCategoryId(seg.id)}
+              className={`flex-auto min-w-0 min-h-[42px] px-2.5 rounded-lg text-[13px] sm:text-sm font-semibold transition-colors cursor-pointer flex items-center justify-center gap-1.5 ${
+                active ? 'bg-[#D4AF37] text-black' : 'text-[#B6B6B6] hover:text-white'
+              }`}
+            >
+              <span className="truncate min-[400px]:hidden">{seg.short}</span>
+              <span className="truncate hidden min-[400px]:inline">{seg.label}</span>
+              <span className={`text-[11px] tabular-nums ${active ? 'text-black/60' : 'text-white/35'}`}>{seg.count}</span>
+            </button>
+          );
+        })}
       </div>
 
-      {/* Results Count + Quick Sort Toggle */}
-      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#B6B6B6]">
-        <span className="uppercase tracking-wider font-semibold">
-          {filteredCars.length}{' '}
-          {filteredCars.length <= 1 ? 'véhicule disponible' : 'véhicules disponibles'}
+      {/* Résultats + tri */}
+      <div className="flex items-center justify-between gap-3">
+        <span className="text-sm text-[#B6B6B6]">
+          <span className="font-semibold text-white tabular-nums">{filteredCars.length}</span>{' '}
+          {filteredCars.length <= 1 ? 'véhicule' : 'véhicules'}
         </span>
-
-        <div className="flex items-center gap-1.5">
-          <button
-            type="button"
-            onClick={() => setSortBy(sortBy === 'price-asc' ? 'popular' : 'price-asc')}
-            className={`min-h-[34px] px-3 py-1 rounded-lg text-[11px] font-semibold border transition-colors cursor-pointer ${
-              sortBy === 'price-asc'
-                ? 'border-[#D4AF37] bg-[#D4AF37]/15 text-[#D4AF37]'
-                : 'border-white/10 bg-white/5 text-[#B6B6B6] hover:text-white'
-            }`}
+        {/* Libellé compact visible ; le vrai <select> natif est posé dessus, invisible. */}
+        <div className="relative flex items-center gap-1.5 min-h-[40px] text-sm font-semibold text-white">
+          <ArrowUpDown className="w-3.5 h-3.5 text-[#D4AF37]" />
+          <span>{SORT_LABELS[sortBy]}</span>
+          <ChevronDown className="w-3.5 h-3.5 text-[#B6B6B6]" />
+          <select
+            aria-label="Trier par"
+            value={sortBy}
+            onChange={(e) => setSortBy(e.target.value as FilterState['sortBy'])}
+            className="absolute inset-0 w-full opacity-0 cursor-pointer text-base"
           >
-            Prix croissant
-          </button>
-          <button
-            type="button"
-            onClick={() => setSortBy(sortBy === 'price-desc' ? 'popular' : 'price-desc')}
-            className={`min-h-[34px] px-3 py-1 rounded-lg text-[11px] font-semibold border transition-colors cursor-pointer ${
-              sortBy === 'price-desc'
-                ? 'border-[#D4AF37] bg-[#D4AF37]/15 text-[#D4AF37]'
-                : 'border-white/10 bg-white/5 text-[#B6B6B6] hover:text-white'
-            }`}
-          >
-            Prix décroissant
-          </button>
+            {(Object.keys(SORT_LABELS) as FilterState['sortBy'][]).map((key) => (
+              <option key={key} value={key}>
+                {SORT_LABELS[key]}
+              </option>
+            ))}
+          </select>
         </div>
       </div>
 
+      {activeChips.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2 -mt-1">
+          {activeChips.map((chip) => (
+            <button
+              key={chip.key}
+              type="button"
+              onClick={chip.clear}
+              aria-label={`Retirer le filtre ${chip.label}`}
+              className="inline-flex items-center gap-1.5 min-h-[32px] pl-3 pr-2 rounded-lg bg-white/[0.06] text-xs font-medium text-white/85 hover:bg-white/10 cursor-pointer transition-colors"
+            >
+              {chip.label}
+              <X className="w-3.5 h-3.5 text-white/50" />
+            </button>
+          ))}
+          <button
+            type="button"
+            onClick={resetFilters}
+            className="min-h-[32px] px-2 text-xs font-medium text-[#D4AF37] hover:underline cursor-pointer"
+          >
+            Tout effacer
+          </button>
+        </div>
+      )}
+
       {filteredCars.length === 0 ? (
-        <div className="glass-panel rounded-2xl sm:rounded-3xl p-8 sm:p-12 text-center border border-[rgba(212,175,55,0.2)] space-y-4">
-          <div className="w-14 h-14 rounded-full bg-[#D4AF37]/10 flex items-center justify-center mx-auto text-[#D4AF37]">
-            <Car className="w-7 h-7" />
-          </div>
-          <h3 className="text-lg sm:text-xl font-bold font-heading text-white uppercase">
-            Aucun véhicule ne correspond à vos filtres
-          </h3>
-          <p className="text-xs sm:text-sm text-[#B6B6B6] max-w-md mx-auto">
-            Réinitialisez vos critères de recherche pour afficher l&apos;ensemble de nos véhicules disponibles.
+        <div className="rounded-2xl border border-white/[0.08] px-6 py-12 sm:py-16 text-center space-y-4">
+          <Car className="w-8 h-8 mx-auto text-[#D4AF37]" strokeWidth={1.5} />
+          <h3 className="text-lg sm:text-xl font-semibold text-white">Aucun véhicule ne correspond à vos filtres</h3>
+          <p className="text-[15px] text-white/55 max-w-md mx-auto">
+            Retirez un filtre ou réinitialisez la recherche pour revoir toute la flotte.
           </p>
           <button
             type="button"
             onClick={resetFilters}
-            className="inline-flex items-center gap-2 min-h-[44px] px-6 py-2.5 rounded-full bg-[#D4AF37] text-black text-xs font-bold uppercase tracking-wider hover:bg-[#E8C65A] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 min-h-[46px] px-6 rounded-full bg-[#D4AF37] text-[#0a0a0a] text-[15px] font-semibold hover:bg-[#e2bf4a] active:scale-[0.98] transition-[transform,background-color] cursor-pointer"
           >
             <RotateCcw className="w-4 h-4" />
             <span>Réinitialiser les filtres</span>
           </button>
         </div>
       ) : (
-        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5 sm:gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-5 gap-y-7 sm:gap-y-9">
           {filteredCars.map((car) => (
             <FleetCard key={car.id} car={car} />
           ))}

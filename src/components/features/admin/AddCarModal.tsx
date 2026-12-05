@@ -7,7 +7,7 @@ import { addCarAction } from '@/app/actions/adminActions';
 import { LuxuryModal } from '@/components/ui/LuxuryModal';
 import { LuxuryButton } from '@/components/ui/LuxuryButton';
 import { Loader2, Coins, ImagePlus, X } from 'lucide-react';
-import { formatDzdInMillions } from '@/store/useCurrencyStore';
+import { dzdToCurrency, formatDzdInMillions } from '@/store/useCurrencyStore';
 
 interface AddCarModalProps {
   isOpen: boolean;
@@ -46,7 +46,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
 
   // Live currency conversion
   const dailyRateDzd = Math.round(dailyRateEur * 240);
-  const dailyRateUsd = Math.round(dailyRateEur * 1.08);
+  const dailyRateUsd = dzdToCurrency(dailyRateDzd, 'USD');
   const ALLOWED_IMAGE_MIME_TYPES = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/gif']);
   const ALLOWED_IMAGE_EXTENSIONS = new Set(['jpg', 'jpeg', 'png', 'webp', 'gif']);
 
@@ -190,7 +190,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
               placeholder="ex: McLaren 750S Spider"
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
             />
           </div>
 
@@ -200,7 +200,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
             <select
               value={brandId}
               onChange={(e) => setBrandId(e.target.value)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
             >
               {brands.map((b) => <option key={b.id} value={b.id}>{b.name}</option>)}
             </select>
@@ -212,7 +212,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
             <select
               value={categoryId}
               onChange={(e) => setCategoryId(e.target.value)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
             >
               {categories.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
             </select>
@@ -234,7 +234,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
               required
               value={dailyRateDzd}
               onChange={(e) => setDailyRateEur(Number(e.target.value) / 240)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs font-bold text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs font-bold text-white focus:outline-none focus:border-[#D4AF37]"
             />
             <div className="flex items-center justify-between px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 text-[11px]">
               <span className="text-[#D4AF37] font-bold">{formatDzdInMillions(dailyRateDzd)}</span>
@@ -258,7 +258,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
               required
               value={deposit * 240}
               onChange={(e) => setDeposit(Number(e.target.value) / 240)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
             />
             <div className="flex items-center justify-between px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 text-[11px] text-[#B6B6B6]">
               <span className="text-[#D4AF37] font-bold">{formatDzdInMillions(deposit * 240)}</span>
@@ -274,7 +274,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
               required
               value={year}
               onChange={(e) => setYear(Number(e.target.value))}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
             />
           </div>
 
@@ -284,7 +284,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
             <select
               value={transmission}
               onChange={(e) => setTransmission(e.target.value as any)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
             >
               <option value="Automatic">Automatique</option>
               <option value="Dual-Clutch">Double Embrayage</option>
@@ -302,7 +302,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
               max={9}
               value={seats}
               onChange={(e) => setSeats(Number(e.target.value))}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
             />
           </div>
 
@@ -315,7 +315,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
               required
               value={agentName}
               onChange={(e) => { setAgentName(e.target.value); setLocation(e.target.value); }}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
             >
               <option value="" disabled>Sélectionner une agence...</option>
               {locations.map((loc) => (
@@ -368,7 +368,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
                     })}
                     
                     {imagePreviews.length < 5 && (
-                      <label htmlFor="car-images-upload" className="w-20 h-16 rounded-lg border-2 border-dashed border-[rgba(212,175,55,0.3)] hover:border-[#D4AF37] flex items-center justify-center cursor-pointer transition-colors bg-[#050505]">
+                      <label htmlFor="car-images-upload" className="w-20 h-16 rounded-lg border-2 border-dashed border-[rgba(212,175,55,0.3)] hover:border-[#D4AF37] flex items-center justify-center cursor-pointer transition-colors bg-[#0a0a0a]">
                         <ImagePlus className="w-5 h-5 text-[#D4AF37]/50 hover:text-[#D4AF37]" />
                       </label>
                     )}
@@ -378,7 +378,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
             ) : (
               <label
                 htmlFor="car-images-upload"
-                className="flex flex-col items-center justify-center w-full h-24 border-2 border-dashed border-[rgba(212,175,55,0.3)] hover:border-[#D4AF37] rounded-xl cursor-pointer bg-[#050505] hover:bg-[#0a0a0a] transition-all group"
+                className="flex flex-col items-center justify-center w-full h-24 border-2 border-dashed border-[rgba(212,175,55,0.3)] hover:border-[#D4AF37] rounded-xl cursor-pointer bg-[#0a0a0a] hover:bg-[#0a0a0a] transition-all group"
               >
                 <ImagePlus className="w-6 h-6 text-[#D4AF37]/50 group-hover:text-[#D4AF37] transition-colors mb-1" />
                 <span className="text-xs text-[#B6B6B6] group-hover:text-[#D4AF37] transition-colors font-semibold">Cliquer pour ajouter des photos</span>
@@ -406,7 +406,7 @@ export const AddCarModal: React.FC<AddCarModalProps> = ({
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               placeholder="Décrivez le véhicule, ses équipements, ses caractéristiques..."
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+              className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2.5 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
             />
           </div>
         </div>

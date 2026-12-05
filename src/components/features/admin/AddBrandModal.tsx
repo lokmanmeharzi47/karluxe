@@ -80,7 +80,7 @@ export const AddBrandModal: React.FC<AddBrandModalProps> = ({ isOpen, onClose, o
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="ex: Porsche, Ferrari, Lamborghini, Rolls-Royce..."
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 
@@ -93,7 +93,7 @@ export const AddBrandModal: React.FC<AddBrandModalProps> = ({ isOpen, onClose, o
             value={country}
             onChange={(e) => setCountry(e.target.value)}
             placeholder="ex: Italie, Allemagne, Royaume-Uni..."
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 
@@ -109,7 +109,7 @@ export const AddBrandModal: React.FC<AddBrandModalProps> = ({ isOpen, onClose, o
                 setImageFile(e.target.files[0]);
               }
             }}
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-2 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-2 px-3 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 

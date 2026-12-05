@@ -114,7 +114,7 @@ export const AgenciesManagerTable: React.FC<AgenciesManagerTableProps> = ({ agen
                     <input
                       value={editName}
                       onChange={(e) => setEditName(e.target.value)}
-                      className="bg-[#050505] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
+                      className="bg-[#0a0a0a] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
                       autoFocus
                     />
                   ) : (
@@ -130,7 +130,7 @@ export const AgenciesManagerTable: React.FC<AgenciesManagerTableProps> = ({ agen
                     <input
                       value={editCity}
                       onChange={(e) => setEditCity(e.target.value)}
-                      className="bg-[#050505] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
+                      className="bg-[#0a0a0a] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
                     />
                   ) : (
                     ag.city
@@ -143,7 +143,7 @@ export const AgenciesManagerTable: React.FC<AgenciesManagerTableProps> = ({ agen
                     <input
                       value={editAddress}
                       onChange={(e) => setEditAddress(e.target.value)}
-                      className="bg-[#050505] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
+                      className="bg-[#0a0a0a] border border-[#D4AF37]/40 rounded-lg px-2 py-1 text-white text-xs focus:outline-none focus:border-[#D4AF37] w-full"
                     />
                   ) : (
                     <span className="truncate block">{ag.address}</span>

@@ -14,12 +14,15 @@ interface FilterStore extends FilterState {
   resetFilters: () => void;
 }
 
+/** Plafond du curseur de budget (prix stocké) : au maximum = « Tous tarifs », sans filtre. */
+export const MAX_DAILY_RATE = 1000;
+
 const initialFilterState: FilterState = {
   searchQuery: '',
   brandId: null,
   categoryId: null,
   minPrice: 0,
-  maxPrice: 1000,
+  maxPrice: MAX_DAILY_RATE,
   transmission: null,
   fuelType: null,
   seats: null,

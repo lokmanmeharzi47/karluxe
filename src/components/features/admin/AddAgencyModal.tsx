@@ -59,7 +59,7 @@ export const AddAgencyModal: React.FC<AddAgencyModalProps> = ({ isOpen, onClose,
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="ex: Agence Alger Centre, Agence Oran Aéroport..."
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 
@@ -73,7 +73,7 @@ export const AddAgencyModal: React.FC<AddAgencyModalProps> = ({ isOpen, onClose,
             value={city}
             onChange={(e) => setCity(e.target.value)}
             placeholder="ex: 16 - Alger, 31 - Oran, 25 - Constantine..."
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 
@@ -87,7 +87,7 @@ export const AddAgencyModal: React.FC<AddAgencyModalProps> = ({ isOpen, onClose,
             value={address}
             onChange={(e) => setAddress(e.target.value)}
             placeholder="ex: Boulevard Mohamed V, Alger..."
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 
@@ -100,7 +100,7 @@ export const AddAgencyModal: React.FC<AddAgencyModalProps> = ({ isOpen, onClose,
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="0555555555"
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
+            className="w-full bg-[#0a0a0a] border border-[rgba(212,175,55,0.2)] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none focus:border-[#D4AF37]"
           />
         </div>
 
