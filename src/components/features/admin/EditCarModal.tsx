@@ -32,13 +32,13 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
   const [title, setTitle] = useState(car.title || '');
   const [brandId, setBrandId] = useState(car.brand_id || brands[0]?.id || '');
   const [categoryId, setCategoryId] = useState(car.category_id || categories[0]?.id || '');
-  const [year, setYear] = useState(car.year || 2025);
+  const [year, setYear] = useState(car.year || 0);
   const [agentName, setAgentName] = useState(car.agent_name || locations?.[0]?.name || 'Alger');
   const [location, setLocation] = useState(car.location || locations?.[0]?.name || 'Alger');
 
   // Pricing & Terms (Stored in EUR in DB, displayed in DZD)
   const [dailyRateEur, setDailyRateEur] = useState(car.daily_rate || 100);
-  const [depositEur, setDepositEur] = useState(car.security_deposit || 2000);
+  const [depositEur, setDepositEur] = useState(car.security_deposit ?? 0);
 
   // Status
   const [isAvailable, setIsAvailable] = useState<boolean>(car.is_available ?? true);
@@ -83,11 +83,11 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
     setTitle(car.title || '');
     setBrandId(car.brand_id || brands[0]?.id || '');
     setCategoryId(car.category_id || categories[0]?.id || '');
-    setYear(car.year || 2025);
+    setYear(car.year || 0);
     setAgentName(car.agent_name || locations?.[0]?.name || 'Alger');
     setLocation(car.location || locations?.[0]?.name || 'Alger');
     setDailyRateEur(car.daily_rate || 100);
-    setDepositEur(car.security_deposit || 2000);
+    setDepositEur(car.security_deposit ?? 0);
     setIsAvailable(car.is_available ?? true);
     setIsFeatured(car.is_featured ?? false);
     setTransmission((car.transmission as any) || 'Dual-Clutch');
@@ -275,7 +275,7 @@ export const EditCarModal: React.FC<EditCarModalProps> = ({
               <input
                 type="number"
                 required
-                min={1990}
+                min={0}
                 max={2030}
                 value={year}
                 onChange={(e) => setYear(Number(e.target.value))}

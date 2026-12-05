@@ -1,15 +1,31 @@
 'use client';
 
 import React from 'react';
+import { usePathname } from 'next/navigation';
 
 export const FloatingWhatsApp: React.FC = () => {
+  const pathname = usePathname();
   const phoneNumber = '213778612190';
-  const message = encodeURIComponent('Bonjour KarLuxe, je souhaite avoir des informations pour une réservation.');
+  const message = encodeURIComponent(
+    'Bonjour KarLuxe, je souhaite avoir des informations pour une réservation.'
+  );
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
 
+  // Avoid covering checkout form buttons on mobile (/booking) and clear the mobile sticky booking bar on vehicle detail pages (/fleet/[slug])
+  const isBookingPage = pathname?.startsWith('/booking');
+  const isVehicleDetailPage = Boolean(pathname && /^\/fleet\/[^/]+/.test(pathname));
+
+  const positionClasses = isBookingPage
+    ? 'hidden lg:flex bottom-6 right-6'
+    : isVehicleDetailPage
+    ? 'bottom-24 lg:bottom-6 right-4 sm:right-6 flex'
+    : 'bottom-4 sm:bottom-6 right-4 sm:right-6 flex';
+
   return (
-    <aside aria-label="Support WhatsApp" className="fixed bottom-6 right-6 z-50 flex items-center group">
-      {/* Tooltip Label */}
+    <aside
+      aria-label="Support WhatsApp"
+      className={`fixed z-40 items-center group ${positionClasses}`}
+    >
       <a
         href={whatsappUrl}
         target="_blank"
@@ -17,20 +33,16 @@ export const FloatingWhatsApp: React.FC = () => {
         aria-label="Contactez-nous sur WhatsApp au 0778 61 21 90"
         className="flex items-center gap-3 relative"
       >
-        <span className="hidden sm:flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#111111]/95 border border-[rgba(212,175,55,0.3)] shadow-[0_4px_20px_rgba(0,0,0,0.8)] text-xs font-semibold text-white group-hover:border-[#25D366] transition-all transform -translate-x-2 group-hover:translate-x-0 opacity-90 group-hover:opacity-100">
+        <span className="hidden lg:flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#111111]/95 border border-[rgba(212,175,55,0.3)] shadow-[0_4px_20px_rgba(0,0,0,0.8)] text-xs font-semibold text-white group-hover:border-[#25D366] transition-all">
           <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse" />
           <span>Discutez avec nous</span>
           <span className="text-[#D4AF37] font-bold text-[11px]">0778 61 21 90</span>
         </span>
 
         {/* Floating Action Button */}
-        <div className="relative w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#22bf5b] text-white flex items-center justify-center shadow-[0_4px_25px_rgba(37,211,102,0.45)] hover:shadow-[0_4px_35px_rgba(37,211,102,0.75)] hover:scale-110 active:scale-95 transition-all duration-300">
-          {/* Subtle Radar Pulse */}
-          <span className="absolute -inset-1 rounded-full bg-[#25D366]/40 animate-ping pointer-events-none" />
-
-          {/* Official WhatsApp SVG Icon */}
+        <div className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#25D366] hover:bg-[#22bf5b] text-white flex items-center justify-center shadow-[0_4px_20px_rgba(37,211,102,0.4)] hover:scale-105 active:scale-95 transition-all duration-300">
           <svg
-            className="w-7 h-7 fill-white relative z-10"
+            className="w-6 h-6 sm:w-7 sm:h-7 fill-white relative z-10"
             viewBox="0 0 24 24"
             xmlns="http://www.w3.org/2000/svg"
           >

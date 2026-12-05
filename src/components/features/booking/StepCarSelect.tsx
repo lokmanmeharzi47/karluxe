@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { Image } from '@imagekit/next';
+import { CarImage } from '@/components/ui/CarImage';
 import { useBookingStore } from '@/store/useBookingStore';
 import { useCurrencyStore } from '@/store/useCurrencyStore';
 import { CarWithDetails } from '@/types';
@@ -37,7 +37,7 @@ export const StepCarSelect: React.FC<StepCarSelectProps> = ({ cars }) => {
               }`}
             >
               <div className="relative w-24 h-20 rounded-2xl overflow-hidden shrink-0">
-                <Image
+                <CarImage
                   src={car.featured_image}
                   alt={car.title}
                   fill

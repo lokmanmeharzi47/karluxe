@@ -74,7 +74,7 @@ export const ContactForm: React.FC = () => {
   }
 
   return (
-    <div className="glass-panel rounded-3xl p-6 sm:p-10 border border-[rgba(212,175,55,0.25)] bg-[#111111]/95 shadow-[0_20px_50px_rgba(0,0,0,0.8)] space-y-6">
+    <div className="glass-panel rounded-2xl sm:rounded-3xl p-5 sm:p-10 border border-[rgba(212,175,55,0.25)] bg-[#111111]/95 shadow-[0_20px_50px_rgba(0,0,0,0.8)] space-y-5 sm:space-y-6">
       {/* Header */}
       <div className="space-y-1.5 pb-4 border-b border-white/10">
         <div className="flex items-center gap-2">
@@ -109,7 +109,7 @@ export const ContactForm: React.FC = () => {
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="Ex: Karim Benali"
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none transition-all placeholder:text-[#B6B6B6]/50"
+              className="w-full min-h-[48px] bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-xs font-semibold text-white focus:outline-none transition-all placeholder:text-[#B6B6B6]/50"
             />
           </div>
 
@@ -123,7 +123,7 @@ export const ContactForm: React.FC = () => {
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="Ex: 0778 61 21 90"
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none transition-all placeholder:text-[#B6B6B6]/50"
+              className="w-full min-h-[48px] bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-xs font-semibold text-white focus:outline-none transition-all placeholder:text-[#B6B6B6]/50"
             />
           </div>
         </div>
@@ -139,7 +139,7 @@ export const ContactForm: React.FC = () => {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="contact@exemple.com"
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none transition-all placeholder:text-[#B6B6B6]/50"
+              className="w-full min-h-[48px] bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-xs font-semibold text-white focus:outline-none transition-all placeholder:text-[#B6B6B6]/50"
             />
           </div>
 
@@ -150,7 +150,7 @@ export const ContactForm: React.FC = () => {
             <select
               value={subject}
               onChange={(e) => setSubject(e.target.value)}
-              className="w-full bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-xs font-semibold text-white focus:outline-none transition-all cursor-pointer"
+              className="w-full min-h-[48px] bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl py-3 px-4 text-base sm:text-xs font-semibold text-white focus:outline-none transition-all cursor-pointer"
             >
               <option value="Location Véhicule de Prestige">Location Véhicule de Prestige</option>
               <option value="Service Chauffeur Privé VIP">Service Chauffeur Privé VIP</option>
@@ -173,7 +173,7 @@ export const ContactForm: React.FC = () => {
             value={message}
             onChange={(e) => setMessage(e.target.value)}
             placeholder="Précisez le véhicule souhaité, les dates de votre séjour ou toute demande particulière..."
-            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl p-4 text-xs font-semibold text-white focus:outline-none transition-all resize-none placeholder:text-[#B6B6B6]/50 leading-relaxed"
+            className="w-full bg-[#050505] border border-[rgba(212,175,55,0.25)] hover:border-[rgba(212,175,55,0.45)] focus:border-[#D4AF37] rounded-xl p-4 text-base sm:text-xs font-semibold text-white focus:outline-none transition-all resize-none placeholder:text-[#B6B6B6]/50 leading-relaxed"
           />
         </div>
 

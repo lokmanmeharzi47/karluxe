@@ -19,7 +19,7 @@ const initialFilterState: FilterState = {
   brandId: null,
   categoryId: null,
   minPrice: 0,
-  maxPrice: 10000,
+  maxPrice: 1000,
   transmission: null,
   fuelType: null,
   seats: null,

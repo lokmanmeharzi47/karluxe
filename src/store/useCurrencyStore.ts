@@ -6,18 +6,32 @@ import { persist } from 'zustand/middleware';
 export type Currency = 'EUR' | 'DZD' | 'USD';
 
 /**
- * Formats a DZD amount into Algerian millions notation.
- * 1 DA = 100 centimes => 10,000 DA = 1,000,000 centimes = 1 million.
- * E.g.:
- * - 19,000 DA (1,900,000 cts) => "1,9 million"
- * - 20,000 DA (2,000,000 cts) => "2 millions"
- * - 14,000 DA (1,400,000 cts) => "1,4 million"
+ * Converts a stored EUR rate (1 EUR = 240 DZD, stored as NUMERIC(10,2)) back to an exact DZD integer,
+ * snapping 2-decimal storage rounding (e.g. 35.42 * 240 = 8500.8 -> 8500, 833.33 * 240 = 199999.2 -> 200000).
+ */
+export function eurToExactDzd(amountInEur: number, dzdRate = 240): number {
+  const raw = amountInEur * dzdRate;
+  const snapped50 = Math.round(raw / 50) * 50;
+  if (Math.abs(raw - snapped50) <= 2) {
+    return snapped50;
+  }
+  return Math.round(raw);
+}
+
+/**
+ * Formats a DZD amount using standard Algerian pricing conventions:
+ * - Below 10,000 DA (< 1 million centimes): displayed in DA, e.g. 7,500 DA => "7 500 DA"
+ * - From 10,000 DA upwards (1 DA = 100 centimes => 10,000 DA = 1,000,000 centimes = 1 million):
+ *   - 10,000 DA => "1 million"
+ *   - 19,000 DA => "1,9 million"
+ *   - 20,000 DA => "2 millions"
  */
 export function formatDzdInMillions(amountInDzd: number): string {
+  if (amountInDzd <= 0) return '0 DA';
+
   const millions = amountInDzd / 10000;
 
-  if (millions < 0.1) {
-    if (millions <= 0) return '0 DA';
+  if (millions < 1) {
     return `${Math.round(amountInDzd).toLocaleString('fr-DZ')} DA`;
   }
 
@@ -55,22 +69,30 @@ export const useCurrencyStore = create<CurrencyStore>()(
       convertPrice: (amountInEur, targetCurrency) => {
         const curr = targetCurrency || get().currency;
         const rate = get().rates[curr] || 1;
+        if (curr === 'DZD') {
+          return eurToExactDzd(amountInEur, rate);
+        }
         return Math.round(amountInEur * rate);
       },
 
       formatPrice: (amountInEur) => {
         const curr = get().currency;
         const rate = get().rates[curr] || 1;
-        const converted = Math.round(amountInEur * rate);
 
         switch (curr) {
-          case 'DZD':
-            return formatDzdInMillions(converted);
-          case 'USD':
-            return `$${converted.toLocaleString('en-US')}`;
+          case 'DZD': {
+            const dzd = eurToExactDzd(amountInEur, rate);
+            return formatDzdInMillions(dzd);
+          }
+          case 'USD': {
+            const usd = Math.round(amountInEur * rate);
+            return `$${usd.toLocaleString('en-US')}`;
+          }
           case 'EUR':
-          default:
-            return `€${converted.toLocaleString('de-DE')}`;
+          default: {
+            const eur = Math.round(amountInEur * rate);
+            return `€${eur.toLocaleString('de-DE')}`;
+          }
         }
       },
 

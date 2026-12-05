@@ -25,8 +25,10 @@ export default async function HomePage() {
     // car with full brand/category joins and throw all but six away.
     supabase
       .from('cars')
-      .select('id, slug, title, description, daily_rate, featured_image, brands(name)')
-      .order('created_at', { ascending: false })
+      .select('id, slug, title, description, daily_rate, featured_image, transmission, seats, engine, brands(name)')
+      .neq('is_available', false)
+      .order('is_featured', { ascending: false })
+      .order('daily_rate', { ascending: false })
       .limit(6),
     supabase.from('brands').select('id, name, logo_url').order('name'),
     supabase.from('categories').select('id, name, description, image_url').order('name'),

@@ -23,11 +23,16 @@
     --border-gold: rgba(212, 175, 55, 0.2);
   }
 
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
   body {
     background-color: var(--background);
     color: var(--text-white);
     font-family: var(--font-sans);
-    overflow-x: hidden;
     scroll-behavior: smooth;
   }
 
@@ -148,13 +153,20 @@
 }
 
 .brand-logo {
-  height: 88px;
+  height: 52px;
   width: auto;
-  max-width: 175px;
+  max-width: 120px;
   object-fit: contain;
   filter: invert(1) brightness(1.8);
   opacity: 0.65;
   transition: opacity 0.4s ease-out, filter 0.4s ease-out, transform 0.4s ease-out;
+}
+
+@media (min-width: 640px) {
+  .brand-logo {
+    height: 80px;
+    max-width: 165px;
+  }
 }
 
 .brand-logo:hover,

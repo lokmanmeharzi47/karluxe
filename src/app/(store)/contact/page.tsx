@@ -54,7 +54,7 @@ export default function ContactPage() {
   ];
 
   return (
-    <div className="bg-[#050505] min-h-screen text-white pt-32 pb-24 selection:bg-[#D4AF37] selection:text-black relative overflow-hidden">
+    <div className="bg-[#050505] min-h-screen text-white pt-22 sm:pt-28 lg:pt-32 pb-16 sm:pb-24 selection:bg-[#D4AF37] selection:text-black relative overflow-hidden">
       {/* Background Radial Glow */}
       <div className="absolute top-20 left-1/2 -translate-x-1/2 w-[900px] h-[400px] bg-[#D4AF37]/5 blur-[140px] pointer-events-none" />
 
@@ -102,7 +102,7 @@ export default function ContactPage() {
         {/* Main 2-Column Grid: Concierge Info vs Interactive Contact Form */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Column: Informations Pratiques & Salons VIP */}
-          <div className="lg:col-span-5 space-y-6">
+          <div className="order-2 lg:order-1 lg:col-span-5 space-y-5 sm:space-y-6">
             {/* Disponibilités 24/7 */}
             <div className="glass-panel rounded-3xl p-6 sm:p-7 border border-[rgba(212,175,55,0.25)] bg-[#111111]/90 space-y-4">
               <div className="flex items-center gap-2.5 pb-3 border-b border-white/10">
@@ -202,7 +202,7 @@ export default function ContactPage() {
           </div>
 
           {/* Right Column: Interactive Luxury Contact Form */}
-          <div className="lg:col-span-7">
+          <div className="order-1 lg:order-2 lg:col-span-7">
             <ContactForm />
           </div>
         </div>

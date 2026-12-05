@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Image } from '@imagekit/next';
+import { CarImage } from '@/components/ui/CarImage';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { LuxuryButton } from '@/components/ui/LuxuryButton';
 import { Heart, Sparkles, Shield, ArrowRight } from 'lucide-react';
@@ -59,7 +59,7 @@ export const WeddingSection: React.FC<WeddingSectionProps> = ({ data }) => {
 
             {data.image_url && (
               <div className="relative h-96 rounded-2xl overflow-hidden">
-                <Image
+                <CarImage
                   src={data.image_url}
                   alt={data.title}
                   fill

@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import dynamic from 'next/dynamic';
-import { Image } from '@imagekit/next';
+import { CarImage } from '@/components/ui/CarImage';
 import { CarWithDetails, Brand, Category } from '@/types';
 import { toggleCarAvailabilityAction, deleteCarAction } from '@/app/actions/adminActions';
 import { ConfirmDeleteModal } from './ConfirmDeleteModal';
@@ -100,7 +100,7 @@ export const FleetManagerTable: React.FC<FleetManagerTableProps> = ({
             {carList.map((car) => (
               <tr key={car.id} className="hover:bg-white/5 transition-colors group">
                 <td className="py-4 px-4 font-bold text-white flex items-center gap-3">
-                  <Image src={car.featured_image} alt={car.title} width={96} height={72} className="w-12 h-9 rounded-lg object-cover" />
+                  <CarImage src={car.featured_image} alt={car.title} width={96} height={64} className="w-12 h-8 rounded-lg object-cover shrink-0" />
                   {car.title}
                 </td>
                 <td className="py-4 px-4 text-[#D4AF37] font-semibold">{car.brands?.name || 'Supercar'}</td>

@@ -1,0 +1,3263 @@
+{
+  "generatedAt": "2026-12-05",
+  "brands": [
+    {
+      "id": "0e310ec3-4a99-465f-8294-ececb844ece5",
+      "name": "Livan",
+      "slug": "livan",
+      "country": "Chine",
+      "description": "SUV urbains modernes, compacts et accessibles.",
+      "logo_url": null
+    },
+    {
+      "id": "0b9ba488-9dd9-401e-83e9-e42e822b2c40",
+      "name": "Geely",
+      "slug": "geely",
+      "country": "Chine",
+      "description": "Technologie automobile moderne, confort et design dynamique.",
+      "logo_url": null
+    },
+    {
+      "id": "d5ed3c9f-cc7c-4f22-a165-5e32a6215546",
+      "name": "Jetta",
+      "slug": "jetta",
+      "country": "Allemagne / Chine",
+      "description": "Ingénierie fiable et SUV familiaux polyvalents.",
+      "logo_url": null
+    },
+    {
+      "id": "37feab88-1f5c-449f-834d-e52cfa424d5a",
+      "name": "Opel",
+      "slug": "opel",
+      "country": "Allemagne",
+      "description": "Précision allemande, design affirmé et confort routier.",
+      "logo_url": null
+    },
+    {
+      "id": "19dd3470-e0a3-42a1-a6dc-a4cf1f7d5519",
+      "name": "Jetour",
+      "slug": "jetour",
+      "country": "Chine",
+      "description": "SUV spacieux au style baroudeur et équipements modernes.",
+      "logo_url": null
+    },
+    {
+      "id": "f615afb3-8ada-4656-a0b6-bb77a0d5e449",
+      "name": "Dodge",
+      "slug": "dodge",
+      "country": "États-Unis",
+      "description": "Muscle cars américaines iconiques, puissance et caractère.",
+      "logo_url": null
+    },
+    {
+      "id": "cc0e538d-fe56-46ce-a991-bd09bfb2dad8",
+      "name": "Range Rover",
+      "slug": "range-rover",
+      "country": "Royaume-Uni",
+      "description": "Le summum du SUV de luxe britannique sur route et tout-terrain.",
+      "logo_url": null
+    }
+  ],
+  "cars": [
+    {
+      "id": "e76c0c64-7b4c-47a8-8dd9-a65bb2e4e133",
+      "title": "Hyundai i20",
+      "slug": "hyundai-i20",
+      "brand_id": "714fb4a3-8cd8-40bb-8812-14cd3558a2a0",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 31.25,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger, Oran, Constantine, Béjaïa, Tlemcen, Annaba, Sétif",
+      "description": "Citadine moderne en boîte automatique : la Hyundai i20 est la voiture automatique la moins chère de la flotte, idéale pour circuler sans fatigue dans les embouteillages.\n\nLa i20 est la citadine automatique de la flotte, et l’automatique la moins chère. Dans les embouteillages d’Alger, sur la rocade ou aux heures de pointe, la boîte automatique évite de jouer de l’embrayage pendant des heures. C’est aussi la voiture à choisir si vous conduisez habituellement en automatique, comme beaucoup de membres de la diaspora. Avec ses 4,04 m, elle reste facile à garer, tout en offrant plus d’espace qu’une Kia Picanto à l’arrière comme dans le coffre.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/hyundai-i20.webp",
+      "agent_name": null
+    },
+    {
+      "id": "3605a3c1-8dbd-4529-8809-a3ba3d86f0ea",
+      "title": "Seat Ibiza",
+      "slug": "seat-ibiza",
+      "brand_id": "cf004a3b-9874-4b5b-a608-f22ae3e97799",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 35.42,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger, Oran",
+      "description": "Citadine polyvalente au grand coffre, la Seat Ibiza convient aussi bien à la ville qu’aux trajets entre wilayas.\n\nL’Ibiza est une citadine polyvalente : assez compacte pour Alger ou Oran, assez stable et spacieuse pour un trajet Alger–Béjaïa ou Oran–Tlemcen. Son coffre est l’un des plus grands de sa catégorie, ce qui en fait un bon choix pour une petite famille ou pour quatre adultes avec des bagages raisonnables.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/seat-ibiza.webp",
+      "agent_name": null
+    },
+    {
+      "id": "be17afcc-f4ed-4423-83dc-98867700a89a",
+      "title": "Citroën C3",
+      "slug": "citroen-c3",
+      "brand_id": "29e6a736-fdfd-4edb-93e5-fa5575ed1e16",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 35.42,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Oran",
+      "description": "Citadine confortable et facile à conduire, la Citroën C3 en boîte automatique convient à la ville comme aux trajets entre wilayas.\n\nLa C3 est une citadine confortable, pensée pour la ville : suspension souple sur les routes dégradées, conduite facile dans la circulation d’Oran et sièges accueillants. Elle convient à un couple, à une petite famille ou à un déplacement professionnel en centre-ville. Sur autoroute, elle reste stable pour un trajet Oran–Alger ou Oran–Tlemcen, avec quatre adultes et des bagages raisonnables.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/citroen-c3.webp",
+      "agent_name": null
+    },
+    {
+      "id": "8722cd4b-d3df-41f8-9dc7-c53ecd652e55",
+      "title": "Seat Arona",
+      "slug": "seat-arona",
+      "brand_id": "cf004a3b-9874-4b5b-a608-f22ae3e97799",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 35.42,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Oran",
+      "description": "Petit SUV urbain à la position de conduite haute et au coffre généreux, la Seat Arona convient à la ville comme aux trajets en famille.\n\nL’Arona est un petit SUV urbain : position de conduite haute, bonne visibilité et gabarit compact pour se garer à Oran. Elle convient aux couples, aux petites familles et à ceux qui veulent un peu plus de garde au sol sur les routes secondaires. Sur l’autoroute Est-Ouest, elle est stable et son coffre reçoit les bagages de quatre personnes pour un week-end.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/seat-arona.webp",
+      "agent_name": null
+    },
+    {
+      "id": "3a8b6da5-b70e-4a9f-86c3-a1593713273b",
+      "title": "Volkswagen Polo",
+      "slug": "volkswagen-polo",
+      "brand_id": "76e39a6e-4440-4ae5-8c93-8a4a93cb31aa",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 39.58,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Manual",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger, Oran, Sétif",
+      "description": "Citadine sérieuse et stable, la Volkswagen Polo convient aux familles et aux déplacements professionnels, en ville comme sur autoroute.\n\nLa Polo est la citadine de référence pour qui veut une voiture sérieuse et bien assemblée : stable sur autoroute, confortable et facile à conduire en ville. Elle convient aux familles, aux professionnels et aux trajets entre wilayas, par exemple Alger–Sétif ou Oran–Tlemcen. Elle est proposée à Alger, Oran et Sétif, en boîte automatique ou manuelle.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/volkswagen-polo.webp",
+      "agent_name": null
+    },
+    {
+      "id": "c89dfba3-9de4-433e-8f7e-1870f5dffcf9",
+      "title": "Livan X3 Pro",
+      "slug": "livan-x3-pro",
+      "brand_id": "0e310ec3-4a99-465f-8294-ececb844ece5",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 39.58,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger, Oran",
+      "description": "Petit SUV compact d’origine chinoise à la position de conduite haute, le Livan X3 Pro convient à la ville et aux sorties en famille.\n\nLe Livan X3 Pro est un petit SUV d’origine chinoise, au gabarit compact et à la position de conduite haute. Il convient aux couples, aux petites familles et à ceux qui veulent le confort d’un SUV pour la ville à Alger ou Oran. Il s’adapte aussi aux sorties de week-end sur routes variées, avec cinq places.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/livan-x3-pro.webp",
+      "agent_name": null
+    },
+    {
+      "id": "f9337803-0415-4eb4-8bf4-d12ca01b376c",
+      "title": "Suzuki Swift",
+      "slug": "suzuki-swift",
+      "brand_id": "976fe254-e80a-47c0-9e44-bcec55fbd1d6",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 39.58,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Oran",
+      "description": "Citadine légère et agréable à conduire, la Suzuki Swift est une valeur sûre pour circuler à Oran ou partir en week-end à deux.\n\nLa Swift est une citadine légère et vive, agréable à conduire en ville comme sur route. Compacte, elle se gare facilement à Oran, et sa consommation modérée plaît à ceux qui font beaucoup de kilomètres. Elle convient à un couple ou à deux adultes avec des enfants pour des trajets raisonnables. Le coffre reste modeste : voyagez léger.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/suzuki-swift.webp",
+      "agent_name": null
+    },
+    {
+      "id": "4295a05b-7af5-4b74-9f05-15524c8aeed2",
+      "title": "Kia Picanto",
+      "slug": "kia-picanto",
+      "brand_id": "64f4897f-28da-451b-99c0-7fad6a8982f4",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 41.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger",
+      "description": "Petite citadine légère et facile à garer, la Kia Picanto est idéale pour circuler en ville à Alger à un coût contenu.\n\nLa Picanto est une petite citadine sans prétention, légère et maniable : elle se faufile dans la circulation d’Alger, se gare facilement et consomme peu. Elle convient à une ou deux personnes, ou à un usage urbain. Pour un trajet avec des bagages ou à quatre adultes, une citadine plus grande (Ibiza, Clio) sera plus confortable.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/kia-picanto.webp",
+      "agent_name": null
+    },
+    {
+      "id": "e864ea1a-0733-40b4-8684-f400f92c7d14",
+      "title": "Chevrolet Spark",
+      "slug": "chevrolet-spark",
+      "brand_id": "15c29f95-5136-442a-9883-bee104870629",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 41.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger",
+      "description": "Petite citadine maniable et économique, la Chevrolet Spark est faite pour la ville et les courts déplacements à Alger.\n\nLa Spark est une toute petite citadine pensée pour la ville : très maniable, facile à garer dans le centre d’Alger et peu gourmande. Elle convient à une personne seule, à un couple ou à un usage urbain quotidien. Pour les longs trajets ou avec beaucoup de bagages, une Ibiza ou une Clio sera plus à l’aise.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/chevrolet-spark.webp",
+      "agent_name": null
+    },
+    {
+      "id": "f10c32eb-4bc7-4397-a3d2-be8009dbb904",
+      "title": "Peugeot 208",
+      "slug": "peugeot-208",
+      "brand_id": "e540b177-7ce2-4ab0-b680-2fdc97fc65a3",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 41.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger, Oran",
+      "description": "Citadine au style moderne et au poste de conduite soigné, la Peugeot 208 convient à la ville comme aux trajets entre Alger et Oran.\n\nLa 208 est une citadine au design affirmé et au poste de conduite soigné. Elle est agréable en ville et assez stable pour un trajet Alger–Oran. Elle convient aux couples, aux jeunes actifs et aux petites familles. Elle est proposée à Alger et à Oran, en boîte automatique ou manuelle.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/peugeot-208.webp",
+      "agent_name": null
+    },
+    {
+      "id": "72299aa5-6aa6-4ffa-bf94-e51ee7cb1ce4",
+      "title": "Seat Leon",
+      "slug": "seat-leon",
+      "brand_id": "cf004a3b-9874-4b5b-a608-f22ae3e97799",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 41.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Compacte dynamique au coffre généreux, la Seat Leon convient aux trajets professionnels et aux longs trajets sur autoroute.\n\nLa Leon est une compacte dynamique : bonne tenue de route, confort correct et habitacle moderne. Elle convient aux déplacements professionnels, aux familles de quatre et aux trajets sur autoroute, par exemple Alger–Constantine. Selon disponibilité, une finition sportive FR existe. Elle est proposée à Alger, en boîte automatique.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/seat-leon.webp",
+      "agent_name": null
+    },
+    {
+      "id": "039c1fd4-153d-470e-bfab-a1481a32c7d3",
+      "title": "Renault Megane",
+      "slug": "renault-megane",
+      "brand_id": "8e0fbd3c-749d-41a4-91d4-400a9a9a1153",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 50,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger",
+      "description": "Berline compacte stable et confortable, la Renault Megane convient aux trajets professionnels et aux longs trajets en famille.\n\nLa Megane est une berline compacte familiale, confortable et stable. Elle convient aux déplacements professionnels, aux familles et aux longs trajets sur l’autoroute Est-Ouest, avec un habitacle bien insonorisé. Elle est proposée à Alger en boîte automatique.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/renault-megane.webp",
+      "agent_name": null
+    },
+    {
+      "id": "a2351e75-cbc4-4923-b006-9fb87db72bce",
+      "title": "Kia KX1",
+      "slug": "kia-kx1",
+      "brand_id": "64f4897f-28da-451b-99c0-7fad6a8982f4",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 50,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Oran",
+      "description": "Petit SUV urbain à la position haute et aux dimensions compactes, le Kia KX1 convient à la ville et aux sorties à Oran.\n\nLe KX1 est un petit SUV urbain à la position de conduite haute, bien adapté à la circulation d’Oran. Il convient aux couples, aux petites familles et aux jeunes conducteurs qui veulent un véhicule surélevé et facile à manœuvrer. Il reste d’un gabarit compact : à quatre adultes, voyagez avec des bagages souples.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/kia-kx1.webp",
+      "agent_name": null
+    },
+    {
+      "id": "90e88d55-982c-48fb-b8ac-c348ea79398f",
+      "title": "Geely Coolray",
+      "slug": "geely-coolray",
+      "brand_id": "0b9ba488-9dd9-401e-83e9-e42e822b2c40",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 52.08,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Oran",
+      "description": "SUV compact d’origine chinoise, moderne et bien équipé, le Geely Coolray convient aux familles et aux trajets entre wilayas depuis Oran.\n\nLe Coolray est un SUV compact d’origine chinoise, au style moderne et à l’équipement généreux. Il convient aux couples et aux familles à Oran qui cherchent un véhicule surélevé et bien équipé. Selon disponibilité, deux niveaux d’équipement existent, dont une version complète. Il se prête bien aux trajets entre wilayas et à la ville.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/geely-coolray.webp",
+      "agent_name": null
+    },
+    {
+      "id": "b1700f66-7142-424b-98d1-5e48a4c64c23",
+      "title": "Peugeot Partner Tepee",
+      "slug": "peugeot-partner-tepee",
+      "brand_id": "e540b177-7ce2-4ab0-b680-2fdc97fc65a3",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 54.17,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Sétif",
+      "description": "Monospace très spacieux et modulable, le Peugeot Partner Tepee convient aux familles nombreuses et aux transports de bagages à Sétif.\n\nLe Partner Tepee est un petit monospace dérivé de l’utilitaire, aménagé pour les passagers, très spacieux et modulable. Il convient aux familles nombreuses, aux petits groupes et à ceux qui transportent beaucoup de bagages ou de matériel. Il est proposé à Sétif. Ce n’est pas une voiture de prestige : c’est un outil pratique et résistant.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/peugeot-partner-tepee.webp",
+      "agent_name": null
+    },
+    {
+      "id": "697fb742-72fb-4a3f-9057-84df8bc1c118",
+      "title": "Volkswagen Bora",
+      "slug": "volkswagen-bora",
+      "brand_id": "76e39a6e-4440-4ae5-8c93-8a4a93cb31aa",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 58.33,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger",
+      "description": "Berline sobre au coffre spacieux et au confort adapté aux longs trajets, la Volkswagen Bora convient aux déplacements professionnels.\n\nLa Bora est une berline à malle séparée, au style sobre et au coffre spacieux. Elle convient aux déplacements professionnels, aux familles et aux trajets sur route et autoroute, avec un bon niveau de confort pour quatre adultes. Elle est proposée à Alger en boîte automatique. Selon disponibilité, la voiture remise peut être un modèle similaire de la même catégorie.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/volkswagen-bora.webp",
+      "agent_name": null
+    },
+    {
+      "id": "f6b630c7-9d0c-4b3a-9af0-7563e4b3a056",
+      "title": "Fiat Doblo",
+      "slug": "fiat-doblo",
+      "brand_id": "4e63a325-ca30-491f-92e5-421fd1b23320",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 62.5,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Manual",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Sétif",
+      "description": "Véhicule spacieux pensé pour les familles nombreuses et les chargements volumineux, le Fiat Doblo se loue à Sétif en boîte manuelle.\n\nLe Doblo est un véhicule spacieux dérivé de l’utilitaire, aménagé pour les passagers et les bagages. Il convient aux familles nombreuses, aux petits groupes et aux professionnels qui transportent du matériel. Il est proposé à Sétif, en boîte manuelle. Sa hauteur sous plafond et sa porte latérale coulissante facilitent le chargement.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/fiat-doblo.webp",
+      "agent_name": null
+    },
+    {
+      "id": "1bd9d305-199f-4a8c-94f9-c5357accb03b",
+      "title": "Fiat Tipo",
+      "slug": "fiat-tipo",
+      "brand_id": "4e63a325-ca30-491f-92e5-421fd1b23320",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 62.5,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Berline familiale simple et spacieuse, la Fiat Tipo convient aux familles et aux trajets sur autoroute à un tarif raisonnable.\n\nLa Tipo est une berline familiale simple et spacieuse, avec un bon rapport espace-confort. Elle convient aux familles, aux voyageurs avec bagages et aux trajets sur autoroute comme Alger–Constantine. Elle est proposée à Alger, en boîte automatique. Sa conduite est facile et tolérante, adaptée aux conducteurs peu habitués aux grosses voitures.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/fiat-tipo.webp",
+      "agent_name": null
+    },
+    {
+      "id": "039617d9-71f3-4cca-bb47-02f29f8f626d",
+      "title": "Kia Sportage",
+      "slug": "kia-sportage",
+      "brand_id": "64f4897f-28da-451b-99c0-7fad6a8982f4",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 62.5,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Sétif",
+      "description": "SUV familial spacieux et bien équipé, le Kia Sportage convient aux voyages en famille et aux longs trajets entre wilayas depuis Sétif.\n\nLe Sportage est un SUV familial spacieux et bien équipé, adapté aux longs trajets en famille. Il convient aux groupes de quatre à cinq personnes avec bagages, aux voyages entre wilayas et aux routes variées. Il est proposé à Sétif. Son habitacle moderne et sa garde au sol rassurent sur les routes moins bien entretenues.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/kia-sportage.webp",
+      "agent_name": null
+    },
+    {
+      "id": "5c28c9c6-5f05-483e-a9cc-565c6fbb38ef",
+      "title": "Skoda Kamiq",
+      "slug": "skoda-kamiq",
+      "brand_id": "ba7d74b0-20ff-4a4c-8c4e-56a53d5617d4",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 62.5,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Manual",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "SUV compact au coffre généreux et à la conduite simple, le Skoda Kamiq convient aux familles et aux trajets professionnels à Alger.\n\nLe Kamiq est un SUV compact au coffre généreux et à l’habitacle bien conçu. Il convient aux familles, aux couples et aux déplacements professionnels à Alger, avec une conduite simple et rassurante sur autoroute. Selon disponibilité, des millésimes récents existent. Il est proposé en boîte automatique ou manuelle.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/skoda-kamiq.webp",
+      "agent_name": null
+    },
+    {
+      "id": "6370b5f6-b55b-48df-9f0d-cb667d137a4e",
+      "title": "Volkswagen Taigo",
+      "slug": "volkswagen-taigo",
+      "brand_id": "76e39a6e-4440-4ae5-8c93-8a4a93cb31aa",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 62.5,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Manual",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Sétif",
+      "description": "SUV coupé compact au style dynamique et au grand coffre, le Volkswagen Taigo convient aux couples et aux petites familles à Sétif.\n\nLe Taigo est un SUV coupé compact, au style plus dynamique qu’un SUV classique, avec un grand coffre pour sa taille. Il convient aux couples, aux petites familles et à ceux qui veulent un look affirmé sans taille excessive. Il est proposé à Sétif, en boîte manuelle. Il reste stable et confortable sur route pour des trajets entre wilayas.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/volkswagen-taigo.webp",
+      "agent_name": null
+    },
+    {
+      "id": "bed12fc9-33e0-494f-b3f9-8a47ae4851a7",
+      "title": "Jetta VS5",
+      "slug": "jetta-vs5",
+      "brand_id": "d5ed3c9f-cc7c-4f22-a165-5e32a6215546",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 64.58,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Oran",
+      "description": "SUV compact moderne et bien équipé, le Jetta VS5 convient aux familles et aux trajets entre wilayas depuis Oran.\n\nLe Jetta VS5 est un SUV compact d’origine chinoise, bien équipé et à la position de conduite haute. Il convient aux familles et aux couples à Oran qui souhaitent un SUV moderne. Selon disponibilité, une version complète est proposée. Il se prête aux trajets entre wilayas comme à la ville.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/jetta-vs5.webp",
+      "agent_name": null
+    },
+    {
+      "id": "51329868-0752-407a-89f0-d9fe20ff7a4f",
+      "title": "Opel Grandland",
+      "slug": "opel-grandland",
+      "brand_id": "37feab88-1f5c-449f-834d-e52cfa424d5a",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 75,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "SUV familial spacieux et confortable, l’Opel Grandland convient aux familles et aux longs trajets sur autoroute au départ d’Alger.\n\nLe Grandland est un SUV familial spacieux, bien équipé et confortable en voyage. Il convient aux familles de cinq, aux trajets sur autoroute comme Alger–Constantine et aux déplacements professionnels à Alger. Il est proposé en boîte automatique. Son habitacle moderne et son coffre généreux conviennent aux longs trajets avec bagages.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/opel-grandland.webp",
+      "agent_name": null
+    },
+    {
+      "id": "6a23b34e-ab43-44f7-94fc-f2c6c57cd8af",
+      "title": "Peugeot 3008",
+      "slug": "peugeot-3008",
+      "brand_id": "e540b177-7ce2-4ab0-b680-2fdc97fc65a3",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 75,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "SUV familial moderne et spacieux, le Peugeot 3008 convient aux familles et aux longs trajets entre wilayas au départ d’Alger.\n\nLe 3008 est un SUV familial au design marqué et à l’habitacle moderne. Il convient aux familles, aux voyages entre wilayas et aux professionnels à Alger qui veulent du confort et de l’espace. Selon disponibilité, des versions françaises sont proposées. Son confort de roulage est adapté à l’autoroute Est-Ouest.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/peugeot-3008.webp",
+      "agent_name": null
+    },
+    {
+      "id": "5b667287-5ec0-4a02-a20c-da00420baaf0",
+      "title": "Opel Mokka",
+      "slug": "opel-mokka",
+      "brand_id": "37feab88-1f5c-449f-834d-e52cfa424d5a",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 79.17,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Petit SUV au style audacieux et à la conduite agréable, l’Opel Mokka convient aux couples et aux jeunes actifs à Alger.\n\nLe Mokka est un petit SUV au style audacieux, compact et agréable en ville. Il convient aux couples, aux jeunes actifs et aux petites familles à Alger. Selon disponibilité, des millésimes récents existent. Il est proposé en boîte automatique.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/opel-mokka.webp",
+      "agent_name": null
+    },
+    {
+      "id": "6f6c80ec-9d8a-4527-b301-6a94128d2604",
+      "title": "Audi A1",
+      "slug": "audi-a1",
+      "brand_id": "c510b2d9-a04a-4211-8b9d-bee5f5b8924c",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 83.33,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Citadine premium compacte à la finition soignée, l’Audi A1 convient aux couples et aux jeunes actifs qui circulent à Alger.\n\nL’A1 est une citadine premium compacte, à la finition soignée et au style affirmé. Elle convient aux couples, aux jeunes actifs et à ceux qui veulent une citadine haut de gamme à Alger. Elle reste facile à garer et agréable à conduire. Elle est proposée en boîte automatique.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/audi-a1.webp",
+      "agent_name": null
+    },
+    {
+      "id": "9a1a7522-53f4-4173-949c-d41856f62d84",
+      "title": "Volkswagen Passat",
+      "slug": "volkswagen-passat",
+      "brand_id": "76e39a6e-4440-4ae5-8c93-8a4a93cb31aa",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 104.17,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Grande berline confortable et sobre, la Volkswagen Passat convient aux déplacements d’affaires et aux longs trajets d’autoroute.\n\nLa Passat est une grande berline à l’allure sobre et au confort remarquable. Elle convient aux déplacements d’affaires, aux familles et aux longs trajets d’autoroute comme Alger–Oran. Elle est proposée à Alger. Elle peut aussi servir pour un transfert : voir la location avec chauffeur , ou pour un événement la location pour mariage .",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/volkswagen-passat.webp",
+      "agent_name": null
+    },
+    {
+      "id": "cb14d21d-f5f4-425d-81fd-7a35be2ca8ea",
+      "title": "Volkswagen T-Cross",
+      "slug": "volkswagen-t-cross",
+      "brand_id": "76e39a6e-4440-4ae5-8c93-8a4a93cb31aa",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 104.17,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Petit SUV automatique, le Volkswagen T-Cross se faufile en ville et reste à l’aise sur autoroute, avec une position de conduite haute et un coffre modulable.\n\nLe T-Cross est un SUV urbain compact, plus haut qu’une citadine et plus facile à garer qu’un grand SUV. Il convient aux séjours à Alger, aux couples et aux petites familles qui veulent une position de conduite surélevée sans gabarit encombrant. Sur la rocade d’Alger comme sur l’autoroute Est-Ouest, sa boîte automatique rend la conduite reposante dans les embouteillages.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/volkswagen-t-cross.webp",
+      "agent_name": null
+    },
+    {
+      "id": "238903ed-6737-4da4-b2f1-1e8d25c6ac82",
+      "title": "Volkswagen T-Roc",
+      "slug": "volkswagen-t-roc",
+      "brand_id": "76e39a6e-4440-4ae5-8c93-8a4a93cb31aa",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 104.17,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Le Volkswagen T-Roc est un SUV compact automatique à l’allure dynamique, adapté à la ville comme aux trajets sur autoroute, en couple ou en petite famille.\n\nLe T-Roc est un SUV compact à la silhouette sportive. Il se place entre la citadine et le grand SUV : assez court pour la ville, assez stable pour l’autoroute Est-Ouest. Il convient aux couples, aux petites familles et aux déplacements professionnels à Alger. Les finitions disponibles, dont la R-Line selon disponibilité, varient d’une voiture à l’autre.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/volkswagen-t-roc.webp",
+      "agent_name": null
+    },
+    {
+      "id": "a443555a-4427-4150-b1d4-d96792353437",
+      "title": "Volkswagen Taos",
+      "slug": "volkswagen-taos",
+      "brand_id": "76e39a6e-4440-4ae5-8c93-8a4a93cb31aa",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 104.17,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger",
+      "description": "Le Volkswagen Taos est un SUV compact essence et automatique, plus grand que le T-Roc, qui offre un bon espace aux jambes pour une famille de cinq personnes.\n\nLe Taos est un SUV compact de gabarit plus généreux que le T-Roc ou le T-Cross, surtout pour les passagers arrière. Il convient aux familles de quatre ou cinq personnes et aux déplacements à Alger comme sur autoroute. Sa boîte automatique et sa position de conduite haute facilitent les trajets quotidiens et les sorties du week-end vers la côte.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/volkswagen-taos.webp",
+      "agent_name": null
+    },
+    {
+      "id": "6ca2a95e-332c-4363-82f5-7a5bd60e78aa",
+      "title": "Skoda Octavia",
+      "slug": "skoda-octavia",
+      "brand_id": "ba7d74b0-20ff-4a4c-8c4e-56a53d5617d4",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 116.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "L’Octavia est une berline automatique au coffre immense et à l’espace arrière généreux, idéale pour les familles et les longs trajets entre villes.\n\nL’Octavia est une berline à hayon de 4,70 m environ, réputée pour son espace intérieur et son coffre. Elle convient aux familles qui voyagent avec beaucoup de bagages, aux déplacements professionnels et aux longs trajets sur l’autoroute Est-Ouest. Plus compacte que la Superb, elle reste facile à manœuvrer à Alger.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/skoda-octavia.webp",
+      "agent_name": null
+    },
+    {
+      "id": "5b349811-566d-41f0-a9ee-a8e31dbe8fe1",
+      "title": "Audi A3",
+      "slug": "audi-a3",
+      "brand_id": "c510b2d9-a04a-4211-8b9d-bee5f5b8924c",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 125,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "L’Audi A3 est une compacte premium automatique, à l’intérieur soigné et à la conduite agréable, pour la ville, les affaires ou un week-end en couple.\n\nL’A3 est la compacte premium d’Audi. Elle séduit par la qualité de son habitacle et sa conduite précise, pour les déplacements professionnels, les séjours à deux ou les week-ends hors d’Alger. Format compact, elle se gare facilement ; les places arrière conviennent surtout aux enfants ou aux trajets courts.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/audi-a3.webp",
+      "agent_name": null
+    },
+    {
+      "id": "fdc90efe-2bd7-4947-9f3e-5cd101bd8508",
+      "title": "Audi Q2",
+      "slug": "audi-q2",
+      "brand_id": "c510b2d9-a04a-4211-8b9d-bee5f5b8924c",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 125,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "L’Audi Q2 est un petit SUV premium automatique, au format urbain et à l’allure marquée, adapté à la ville et aux trajets à deux ou trois personnes.\n\nLe Q2 est le plus petit SUV d’Audi. Son gabarit compact le rend facile à garer à Alger, tandis que la finition de l’habitacle reste dans l’esprit premium de la marque. Il convient aux couples, aux déplacements professionnels et aux courts séjours. À l’arrière, l’espace est limité pour les adultes sur longue distance.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/audi-q2.webp",
+      "agent_name": null
+    },
+    {
+      "id": "b915940b-dfdc-4e94-b032-056ad97fd96b",
+      "title": "Jetour T2",
+      "slug": "jetour-t2",
+      "brand_id": "19dd3470-e0a3-42a1-a6dc-a4cf1f7d5519",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 145.83,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger",
+      "description": "Le Jetour T2 est un SUV automatique à essence, à la carrosserie carrée et au grand espace intérieur, pour les familles et les trajets sur route ou piste.\n\nLe T2 est un SUV de la marque chinoise Jetour, à la silhouette carrée inspirée des 4×4. Il convient aux familles de cinq personnes, aux trajets sur autoroute et aux sorties hors des grandes villes. Sa position de conduite haute et son habitacle spacieux le placent dans la catégorie des SUV familiaux. Les versions disponibles peuvent varier d’une voiture à l’autre.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/jetour-t2.webp",
+      "agent_name": null
+    },
+    {
+      "id": "32b7c5ff-ddb8-4cc7-b8d2-a3ea994b063e",
+      "title": "BMW Série 2",
+      "slug": "bmw-serie-2",
+      "brand_id": "9fbcadac-bfcd-46f0-98e3-eb16498cb066",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 166.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Diesel",
+      "location": "Alger",
+      "description": "La BMW Série 2 en diesel automatique est une compacte premium à l’habitacle soigné, pour les déplacements d’affaires et les trajets confortables à deux ou en famille.\n\nLa Série 2 proposée est une 220d, un diesel économe pour les longs trajets. Elle convient aux déplacements professionnels, aux séjours à deux et aux petites familles. Compacte et agile, elle reste facile à conduire en ville à Alger et à l’aise sur l’autoroute Est-Ouest.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/bmw-serie-2.webp",
+      "agent_name": null
+    },
+    {
+      "id": "dd8db979-8436-4429-b301-2dfe093830c3",
+      "title": "Porsche Macan",
+      "slug": "porsche-macan",
+      "brand_id": "11111111-1111-1111-1111-111111111111",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 166.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger",
+      "description": "Le Porsche Macan est un SUV sportif essence et automatique, apprécié pour sa tenue de route et son confort, pour les affaires ou un week-end en couple.\n\nLe Macan est un SUV sportif de 4,70 m environ, connu pour sa tenue de route et sa conduite précise. Il convient aux déplacements professionnels, aux séjours à deux et aux sorties sur les routes de corniche. Les versions disponibles (Macan, Macan T ou GTS) varient selon la disponibilité. Pour un mariage,",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/porsche-macan.webp",
+      "agent_name": null
+    },
+    {
+      "id": "15a5dbe3-9aac-4a0e-9569-86a273fb0c18",
+      "title": "BMW Série 3",
+      "slug": "bmw-serie-3",
+      "brand_id": "9fbcadac-bfcd-46f0-98e3-eb16498cb066",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 208.33,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Diesel",
+      "location": "Alger",
+      "description": "La BMW Série 3 diesel automatique est une berline sportive et confortable, adaptée aux déplacements d’affaires et aux longs trajets sur autoroute.\n\nLa Série 3 est une berline de 4,70 m, réputée pour son agrément de conduite. Sa version 320d diesel convient aux trajets professionnels et aux longs voyages grâce à une consommation raisonnable. Elle accueille quatre adultes confortablement ; une cinquième personne sera plus serrée à l’arrière.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/bmw-serie-3.webp",
+      "agent_name": null
+    },
+    {
+      "id": "70c70a2a-65f9-42e7-b207-36e83943fc3b",
+      "title": "BMW X1",
+      "slug": "bmw-x1",
+      "brand_id": "9fbcadac-bfcd-46f0-98e3-eb16498cb066",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 208.33,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Le BMW X1 est un SUV premium compact automatique, bien équipé et facile à vivre, pour les affaires, la ville ou les trajets en famille.\n\nLe X1 est le SUV compact de BMW. Il convient aux familles de quatre personnes, aux déplacements professionnels et aux séjours à Alger ou sur la côte. Sa position haute, sa boîte automatique et sa finition soignée en font un choix polyvalent.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/bmw-x1.webp",
+      "agent_name": null
+    },
+    {
+      "id": "be9ffbe9-529e-479b-928a-f9ba64e25fe5",
+      "title": "Mercedes Classe E",
+      "slug": "mercedes-classe-e",
+      "brand_id": "a2864e68-1c25-44b6-8953-31bc58a784f7",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 208.33,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "La Mercedes Classe E est une grande berline automatique, confortable et spacieuse, pour les déplacements d’affaires et les longs trajets à plusieurs.\n\nLa Classe E est une berline de plus de 4,90 m, très confortable sur autoroute. Elle convient aux déplacements d’affaires, aux familles et aux trajets de longue distance entre Alger, Oran ou Constantine. Son espace à l’arrière et son coffre en font aussi un bon choix pour accueillir des invités lors d’un événement.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/mercedes-classe-e.webp",
+      "agent_name": null
+    },
+    {
+      "id": "ceda4ea4-f2dc-41ea-9dec-f29362f159df",
+      "title": "BMW X3",
+      "slug": "bmw-x3",
+      "brand_id": "9fbcadac-bfcd-46f0-98e3-eb16498cb066",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 250,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Le BMW X3 est un SUV premium automatique, spacieux et équilibré, adapté aux familles, aux affaires et aux trajets sur routes variées.\n\nLe X3 est un SUV de 4,70 m environ, à mi-chemin entre le X1 et le X5. Il convient aux familles de cinq personnes, aux déplacements professionnels et aux longs trajets. La version xDrive (transmission intégrale) apporte de l’adhérence sur routes de montagne ou mouillées, selon disponibilité.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/bmw-x3.webp",
+      "agent_name": null
+    },
+    {
+      "id": "415d15a8-115c-4188-b0b8-43d910d51447",
+      "title": "Dodge Charger",
+      "slug": "dodge-charger",
+      "brand_id": "f615afb3-8ada-4656-a0b6-bb77a0d5e449",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 250,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger",
+      "description": "La Dodge Charger est une grande berline américaine à essence, puissante et imposante, pour une présence marquée en ville comme sur autoroute.\n\nLa Charger est une grande berline américaine de plus de 5 m, à moteur essence. Elle attire l’attention et convient à ceux qui veulent une voiture de caractère, pour un week-end ou un événement. Cinq personnes y prennent place avec un bon espace. Sa consommation est plus élevée que celle d’une berline diesel.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/dodge-charger.webp",
+      "agent_name": null
+    },
+    {
+      "id": "22dfd777-3555-4cc5-b061-028ded959a22",
+      "title": "Volkswagen Golf 8 R",
+      "slug": "volkswagen-golf-8-r",
+      "brand_id": "76e39a6e-4440-4ae5-8c93-8a4a93cb31aa",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 250,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 320,
+      "engine": "Essence · 320 ch · 4Motion",
+      "location": "Alger",
+      "description": "La Volkswagen Golf 8 R est une compacte sportive à essence, 320 ch et transmission intégrale, pour ceux qui veulent des performances au quotidien.\n\nLa Golf 8 R est la Golf la plus performante de la gamme : un quatre cylindres turbo de 320 ch associé à une transmission intégrale 4Motion. Elle convient aux conducteurs qui recherchent du dynamisme tout en gardant une voiture de taille compacte. Elle reste utilisable au quotidien et peut accueillir quatre ou cinq personnes.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/volkswagen-golf-8-r.webp",
+      "agent_name": null
+    },
+    {
+      "id": "f5593095-866a-4d9c-b31f-87537e5377e6",
+      "title": "BMW X4",
+      "slug": "bmw-x4",
+      "brand_id": "9fbcadac-bfcd-46f0-98e3-eb16498cb066",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 270.83,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Le BMW X4 est un SUV coupé premium automatique, à la ligne dynamique et au confort de conduite élevé, pour les affaires ou un week-end à deux.\n\nLe X4 est un SUV à toit fuyant, plus sportif que le X3. Il convient aux déplacements d’affaires, aux séjours à deux et aux trajets de grande route. La ligne de toit réduit un peu la hauteur disponible à l’arrière, ce qui convient mieux à des passagers de taille moyenne.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/bmw-x4.webp",
+      "agent_name": null
+    },
+    {
+      "id": "086796f2-1552-491e-a003-52a15fa5ce89",
+      "title": "Audi RS3",
+      "slug": "audi-rs3",
+      "brand_id": "c510b2d9-a04a-4211-8b9d-bee5f5b8924c",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 291.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 400,
+      "engine": "Essence · 400 ch · quattro",
+      "location": "Alger",
+      "description": "L’Audi RS3 est une compacte sportive à essence, 400 ch et transmission quattro, pour une conduite dynamique en toute saison.\n\nLa RS3 associe un cinq cylindres turbo de 400 ch à une transmission intégrale quattro. Elle convient aux conducteurs qui recherchent des performances dans un gabarit compact, pour un week-end ou une occasion particulière. Elle reste pratique au quotidien : cinq places et un coffre de compacte.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/audi-rs3.webp",
+      "agent_name": null
+    },
+    {
+      "id": "bba6520d-3ff8-4dd8-b6db-6f8c3a896566",
+      "title": "Dodge Challenger",
+      "slug": "dodge-challenger",
+      "brand_id": "f615afb3-8ada-4656-a0b6-bb77a0d5e449",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 291.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Essence",
+      "location": "Alger",
+      "description": "La Dodge Challenger est un coupé américain à essence, puissant et reconnaissable, pour une location de caractère à Alger ou sur autoroute.\n\nLa Challenger est un grand coupé américain à moteur essence. Elle convient à ceux qui veulent une voiture de caractère pour un week-end, une séance photo ou un événement. Sa consommation est élevée. Elle accueille jusqu’à cinq personnes, mais les passagers arrière y sont plus à l’aise sur de courts trajets.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/dodge-challenger.webp",
+      "agent_name": null
+    },
+    {
+      "id": "5291c917-898c-4b58-a91f-05606eaae76f",
+      "title": "Mercedes GLC",
+      "slug": "mercedes-glc",
+      "brand_id": "a2864e68-1c25-44b6-8953-31bc58a784f7",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 291.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "Diesel",
+      "location": "Alger",
+      "description": "Le Mercedes GLC en diesel automatique est un SUV premium confortable et spacieux, adapté aux familles, aux affaires et aux longs trajets.\n\nLe GLC est un SUV de 4,75 m environ, très confortable. Sa version GLC 300 d associe diesel et transmission intégrale, utile sur routes de montagne ou mouillées. Il convient aux familles de cinq personnes, aux déplacements d’affaires et aux grands trajets entre les villes.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/mercedes-glc.webp",
+      "agent_name": null
+    },
+    {
+      "id": "6925716d-4189-410e-a738-2cddffb86cf3",
+      "title": "Range Rover Sport",
+      "slug": "range-rover-sport",
+      "brand_id": "cc0e538d-fe56-46ce-a991-bd09bfb2dad8",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 291.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Le Range Rover Sport est un grand SUV de luxe automatique, confortable sur route comme sur piste, pour les affaires et les événements.\n\nLe Range Rover Sport est un SUV de luxe de 4,95 m, à l’aise sur autoroute comme sur pistes. Il convient aux déplacements d’affaires, aux événements et à ceux qui recherchent un véhicule imposant. Le modèle exact (P300, SVR…) dépend de la disponibilité.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/range-rover-sport.webp",
+      "agent_name": null
+    },
+    {
+      "id": "da269793-6a92-4fd8-aa5a-33266cd2af05",
+      "title": "BMW Série 5",
+      "slug": "bmw-serie-5",
+      "brand_id": "9fbcadac-bfcd-46f0-98e3-eb16498cb066",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 312.5,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "La BMW Série 5 est une grande berline premium automatique, confortable et dynamique, pour les affaires et les longs trajets.\n\nLa Série 5 est une berline de direction de près de 5 m. Elle convient aux déplacements d’affaires, aux transferts de clients et aux longs trajets sur autoroute, avec un confort élevé. Les versions 520d proposées sont des diesels économes en voyage.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/bmw-serie-5.webp",
+      "agent_name": null
+    },
+    {
+      "id": "cf69ae7d-af52-4fed-8b5e-28017ff38f8b",
+      "title": "Audi RS Q3",
+      "slug": "audi-rs-q3",
+      "brand_id": "c510b2d9-a04a-4211-8b9d-bee5f5b8924c",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 333.33,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 400,
+      "engine": "Essence · 400 ch · quattro",
+      "location": "Alger",
+      "description": "L’Audi RS Q3 est un SUV compact sportif à essence, 400 ch et transmission quattro, pour une conduite dynamique et un usage quotidien.\n\nLe RS Q3 reprend le cinq cylindres turbo de 400 ch de la RS3 dans un SUV compact, avec transmission intégrale quattro. Il convient à ceux qui veulent des performances dans un gabarit pratique. Il accueille cinq personnes et leurs bagages.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/audi-rs-q3.webp",
+      "agent_name": null
+    },
+    {
+      "id": "f81484f1-ddf3-4162-a926-13bcf4a7c3da",
+      "title": "BMW X5",
+      "slug": "bmw-x5",
+      "brand_id": "9fbcadac-bfcd-46f0-98e3-eb16498cb066",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 333.33,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Le BMW X5 est un grand SUV premium automatique, spacieux et puissant, pour les familles, les affaires et les longs trajets.\n\nLe X5 est un grand SUV de près de 5 m, à la fois confortable et dynamique. Il convient aux familles de cinq personnes avec beaucoup de bagages, aux déplacements d’affaires et aux longs trajets. La transmission intégrale xDrive rassure sur routes mouillées ou de montagne.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/bmw-x5.webp",
+      "agent_name": null
+    },
+    {
+      "id": "12ed1673-ad81-4405-b0e0-89c2b3d95023",
+      "title": "Mercedes GLS",
+      "slug": "mercedes-gls",
+      "brand_id": "a2864e68-1c25-44b6-8953-31bc58a784f7",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 416.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 7,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Le Mercedes GLS Brabus est un très grand SUV de luxe automatique à sept places, pour les groupes, les affaires et les événements.\n\nLe GLS est le plus grand SUV de Mercedes, avec sept places. Il convient aux familles nombreuses, aux groupes et aux événements où il faut transporter plusieurs passagers dans un grand confort. La version Brabus ajoute une préparation sportive et un style plus affirmé.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/mercedes-gls.webp",
+      "agent_name": null
+    }
+  ],
+  "features": [
+    {
+      "id": "86fb83e2-e4c2-44d2-9c4f-b71dcb14b304",
+      "car_id": "e76c0c64-7b4c-47a8-8dd9-a65bb2e4e133",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "75c989a2-065e-4b87-82ac-e6940984124f",
+      "car_id": "e76c0c64-7b4c-47a8-8dd9-a65bb2e4e133",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "fad52b4e-f829-4568-9935-2f1551824881",
+      "car_id": "e76c0c64-7b4c-47a8-8dd9-a65bb2e4e133",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "716ef7fe-3654-4837-b9fd-06e134a8f6e4",
+      "car_id": "e76c0c64-7b4c-47a8-8dd9-a65bb2e4e133",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "c1b606f9-5f90-4b5a-b3dc-99f344e61f4f",
+      "car_id": "e76c0c64-7b4c-47a8-8dd9-a65bb2e4e133",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "44cdec16-99a1-4854-9d9c-22489a04dccd",
+      "car_id": "e76c0c64-7b4c-47a8-8dd9-a65bb2e4e133",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "f1e5ba9a-fcd4-4455-ba42-ab0633fbc53e",
+      "car_id": "e76c0c64-7b4c-47a8-8dd9-a65bb2e4e133",
+      "feature_name": "Coffre : 352 litres, soit deux grandes valises",
+      "category": "Comfort"
+    },
+    {
+      "id": "4e32f128-67ce-4d15-a9a1-4772ba6407f8",
+      "car_id": "3605a3c1-8dbd-4529-8809-a3ba3d86f0ea",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "0dbaf9e9-9bd7-4571-bc8d-bf14c8c6c24c",
+      "car_id": "3605a3c1-8dbd-4529-8809-a3ba3d86f0ea",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "d06f1e15-e6a9-4095-9f0e-719bdd1d9658",
+      "car_id": "3605a3c1-8dbd-4529-8809-a3ba3d86f0ea",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "71bcfc43-d1c0-4aac-a936-fca13c54142c",
+      "car_id": "3605a3c1-8dbd-4529-8809-a3ba3d86f0ea",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "c8e2b157-7626-428f-bc59-0956b32e9a56",
+      "car_id": "3605a3c1-8dbd-4529-8809-a3ba3d86f0ea",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "6637c78f-79bb-463d-bf8e-fba2cb2b35c9",
+      "car_id": "3605a3c1-8dbd-4529-8809-a3ba3d86f0ea",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "e2f887fc-ba1e-443d-b733-6203c763c10a",
+      "car_id": "3605a3c1-8dbd-4529-8809-a3ba3d86f0ea",
+      "feature_name": "Coffre : 355 litres, soit deux grandes valises et des sacs",
+      "category": "Comfort"
+    },
+    {
+      "id": "5537e525-38b4-4e3e-8738-28c95596e89e",
+      "car_id": "be17afcc-f4ed-4423-83dc-98867700a89a",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "fc4ea9fd-8161-4e9b-af5c-3ee2fd4a21db",
+      "car_id": "be17afcc-f4ed-4423-83dc-98867700a89a",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "bcb84398-43e8-4da0-a158-07d9d728a566",
+      "car_id": "be17afcc-f4ed-4423-83dc-98867700a89a",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "69169739-e181-4fd0-9b06-5d52c4b8cec1",
+      "car_id": "be17afcc-f4ed-4423-83dc-98867700a89a",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "0ec61ab4-7905-45b7-b3d8-ea757570f9d4",
+      "car_id": "be17afcc-f4ed-4423-83dc-98867700a89a",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "0993404a-931e-4f0e-ba4e-0f75b29edf04",
+      "car_id": "be17afcc-f4ed-4423-83dc-98867700a89a",
+      "feature_name": "Coffre : 310 litres, soit de quoi loger deux valises moyennes et des sacs",
+      "category": "Comfort"
+    },
+    {
+      "id": "86cd9926-c2f5-481a-8a3f-7372dec9e976",
+      "car_id": "8722cd4b-d3df-41f8-9dc7-c53ecd652e55",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "77b46745-1ed4-4ee5-9716-a37e08d1b245",
+      "car_id": "8722cd4b-d3df-41f8-9dc7-c53ecd652e55",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "cafcbd12-c76f-4fe9-a3b8-5b1b955f195c",
+      "car_id": "8722cd4b-d3df-41f8-9dc7-c53ecd652e55",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "75200cf7-e2c0-4149-bef5-0a445b2a512e",
+      "car_id": "8722cd4b-d3df-41f8-9dc7-c53ecd652e55",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "f342bc69-ccb8-4beb-998f-0f4c9595cab8",
+      "car_id": "8722cd4b-d3df-41f8-9dc7-c53ecd652e55",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "252548c7-7eca-4536-bce9-5b46d3c4efc8",
+      "car_id": "8722cd4b-d3df-41f8-9dc7-c53ecd652e55",
+      "feature_name": "Coffre : 400 litres, un volume très correct pour un SUV compact",
+      "category": "Comfort"
+    },
+    {
+      "id": "6fdc0e04-d2ff-4995-8657-59d4428c5b78",
+      "car_id": "3a8b6da5-b70e-4a9f-86c3-a1593713273b",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "267e0276-4c97-4e08-b069-335ec6a173a9",
+      "car_id": "3a8b6da5-b70e-4a9f-86c3-a1593713273b",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "3b4044fd-6fdd-4058-a9e8-c7edd70f7e28",
+      "car_id": "3a8b6da5-b70e-4a9f-86c3-a1593713273b",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "9c26c468-9848-43e6-bc44-b04569ddd17d",
+      "car_id": "3a8b6da5-b70e-4a9f-86c3-a1593713273b",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "eac726b6-6e81-4071-807e-10e199a35538",
+      "car_id": "3a8b6da5-b70e-4a9f-86c3-a1593713273b",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "f576841b-0182-42e4-aebf-94b64ce15774",
+      "car_id": "3a8b6da5-b70e-4a9f-86c3-a1593713273b",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "904d3c91-9fa0-4913-83fb-22a0458b1183",
+      "car_id": "3a8b6da5-b70e-4a9f-86c3-a1593713273b",
+      "feature_name": "Coffre : 351 litres, soit deux valises moyennes et des sacs",
+      "category": "Comfort"
+    },
+    {
+      "id": "bb549167-1f82-4142-a6dc-c7cfe5dc10ec",
+      "car_id": "c89dfba3-9de4-433e-8f7e-1870f5dffcf9",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "1f63cb04-6b23-4fb0-8b4e-500f292ae71b",
+      "car_id": "c89dfba3-9de4-433e-8f7e-1870f5dffcf9",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "35cbfa09-9f5d-4fc9-8c44-3cc2c6634238",
+      "car_id": "c89dfba3-9de4-433e-8f7e-1870f5dffcf9",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "96e802a5-7c44-47e9-a71d-f2ea46c51be5",
+      "car_id": "c89dfba3-9de4-433e-8f7e-1870f5dffcf9",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "9b9e9032-3d29-44c9-b6cf-96be420edb6d",
+      "car_id": "c89dfba3-9de4-433e-8f7e-1870f5dffcf9",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "28d693b6-bc92-4582-8142-3968ee8a6b90",
+      "car_id": "c89dfba3-9de4-433e-8f7e-1870f5dffcf9",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "259ab055-d077-45f0-ba61-662ee1b68fd2",
+      "car_id": "c89dfba3-9de4-433e-8f7e-1870f5dffcf9",
+      "feature_name": "Coffre : de quoi loger les bagages de quatre personnes pour un week-end ; le volume exact varie selon la version remise",
+      "category": "Comfort"
+    },
+    {
+      "id": "9c57d8af-aa77-4d4a-a16b-dcf84896d9ee",
+      "car_id": "f9337803-0415-4eb4-8bf4-d12ca01b376c",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "b58cd1d3-c774-4080-8d58-1c704061c44c",
+      "car_id": "f9337803-0415-4eb4-8bf4-d12ca01b376c",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "b3b2aa9b-e34f-4108-a072-66bc5750c96f",
+      "car_id": "f9337803-0415-4eb4-8bf4-d12ca01b376c",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "5711b066-5bfb-4d47-b85a-6e73a90ad417",
+      "car_id": "f9337803-0415-4eb4-8bf4-d12ca01b376c",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "078b109f-a1b0-4409-89fc-898a4dabb3af",
+      "car_id": "f9337803-0415-4eb4-8bf4-d12ca01b376c",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "19abfafe-c4b3-4932-8f7f-789c76deb84c",
+      "car_id": "f9337803-0415-4eb4-8bf4-d12ca01b376c",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "40a0da72-57c4-4638-9edd-065b50b4c45e",
+      "car_id": "f9337803-0415-4eb4-8bf4-d12ca01b376c",
+      "feature_name": "Coffre : environ 265 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "eabc6bd0-3530-44d2-9dfc-c9561212d1b7",
+      "car_id": "4295a05b-7af5-4b74-9f05-15524c8aeed2",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "dcb9fb6f-d857-47bf-b3cd-fc6949289c84",
+      "car_id": "4295a05b-7af5-4b74-9f05-15524c8aeed2",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "2b15b5b7-f9bf-4937-a493-95fe235e6f90",
+      "car_id": "4295a05b-7af5-4b74-9f05-15524c8aeed2",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "547bba75-5d74-4908-9034-aba5a99714bd",
+      "car_id": "4295a05b-7af5-4b74-9f05-15524c8aeed2",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "38f239c1-ae44-4c92-af2b-b0cad22fd4a4",
+      "car_id": "4295a05b-7af5-4b74-9f05-15524c8aeed2",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "a5229f79-3bef-4bc0-a8ea-338a718f6ef3",
+      "car_id": "4295a05b-7af5-4b74-9f05-15524c8aeed2",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "3c177a31-9bc0-433b-a5f5-88c8175d7997",
+      "car_id": "4295a05b-7af5-4b74-9f05-15524c8aeed2",
+      "feature_name": "Coffre : environ 255 litres, et plus de 1 000 litres banquette rabattue",
+      "category": "Comfort"
+    },
+    {
+      "id": "7ca7f8e6-8fcf-42ae-92f0-5aee96049a26",
+      "car_id": "e864ea1a-0733-40b4-8684-f400f92c7d14",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "b381a05c-e47f-41ed-b4ff-0fc4842e88cc",
+      "car_id": "e864ea1a-0733-40b4-8684-f400f92c7d14",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "0c2cad92-8fff-4e65-bf74-f82c106cd628",
+      "car_id": "e864ea1a-0733-40b4-8684-f400f92c7d14",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "70adc859-6e90-4202-aa09-48e980727d03",
+      "car_id": "e864ea1a-0733-40b4-8684-f400f92c7d14",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "893dd51b-b0c4-4148-a9ad-4b25146baa43",
+      "car_id": "e864ea1a-0733-40b4-8684-f400f92c7d14",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "a9e16260-719c-4d2a-8c2b-838daae29933",
+      "car_id": "e864ea1a-0733-40b4-8684-f400f92c7d14",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "c98b9a68-a336-4876-971f-08abb03d28d9",
+      "car_id": "e864ea1a-0733-40b4-8684-f400f92c7d14",
+      "feature_name": "Coffre : environ 170 litres, de quoi loger quelques sacs et un petit bagage",
+      "category": "Comfort"
+    },
+    {
+      "id": "b8e1f030-c2db-43fb-b5c6-6ca1e8548375",
+      "car_id": "f10c32eb-4bc7-4397-a3d2-be8009dbb904",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "dfc17568-742d-46ed-8e64-3fc36bd16f78",
+      "car_id": "f10c32eb-4bc7-4397-a3d2-be8009dbb904",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "b896b658-6135-4cb4-af24-463aa7793555",
+      "car_id": "f10c32eb-4bc7-4397-a3d2-be8009dbb904",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "a418015f-b639-4e95-b17c-ffed2ce2c9fa",
+      "car_id": "f10c32eb-4bc7-4397-a3d2-be8009dbb904",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "9ec002bd-dc28-43b0-b081-52e991759b95",
+      "car_id": "f10c32eb-4bc7-4397-a3d2-be8009dbb904",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "15e60981-e5db-46c7-b4a3-3aea82c84195",
+      "car_id": "f10c32eb-4bc7-4397-a3d2-be8009dbb904",
+      "feature_name": "Coffre : 311 litres, un volume correct pour des bagages de week-end",
+      "category": "Comfort"
+    },
+    {
+      "id": "7e755793-58e5-4da2-8843-7f57c66d3275",
+      "car_id": "72299aa5-6aa6-4ffa-bf94-e51ee7cb1ce4",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "7c232f47-870e-43d8-9781-2ccb3e5faf7b",
+      "car_id": "72299aa5-6aa6-4ffa-bf94-e51ee7cb1ce4",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "a611559a-f9ae-4f48-91da-66a43259b5ff",
+      "car_id": "72299aa5-6aa6-4ffa-bf94-e51ee7cb1ce4",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "25182653-8bf0-4edb-9903-cf6ff4f23abf",
+      "car_id": "72299aa5-6aa6-4ffa-bf94-e51ee7cb1ce4",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "74f3e8f6-3ffb-4836-b7c3-387dec9d7ac2",
+      "car_id": "72299aa5-6aa6-4ffa-bf94-e51ee7cb1ce4",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "4436ad68-9348-442e-9143-56d9763a3637",
+      "car_id": "72299aa5-6aa6-4ffa-bf94-e51ee7cb1ce4",
+      "feature_name": "Coffre : 380 litres, un volume généreux pour une compacte",
+      "category": "Comfort"
+    },
+    {
+      "id": "61f2263e-6145-4881-bb4f-995894daa162",
+      "car_id": "039c1fd4-153d-470e-bfab-a1481a32c7d3",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "31d9408f-b739-47e6-8b40-757bfd8f26ff",
+      "car_id": "039c1fd4-153d-470e-bfab-a1481a32c7d3",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "5391fd96-ff48-4fef-b882-ede02d4fbaa5",
+      "car_id": "039c1fd4-153d-470e-bfab-a1481a32c7d3",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "806f3d71-3ed5-46d3-8c3c-ce94c48f96fe",
+      "car_id": "039c1fd4-153d-470e-bfab-a1481a32c7d3",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "7c0906c3-5d0b-48ce-9d13-8e02b4be4e49",
+      "car_id": "039c1fd4-153d-470e-bfab-a1481a32c7d3",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "a0e43d3f-8a18-4c87-91be-3be216c23ccc",
+      "car_id": "039c1fd4-153d-470e-bfab-a1481a32c7d3",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "17c11a82-6944-4dbd-a9a8-2484155328b2",
+      "car_id": "039c1fd4-153d-470e-bfab-a1481a32c7d3",
+      "feature_name": "Coffre : environ 384 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "252077a0-3d86-4338-babd-c85b5d4db5e9",
+      "car_id": "a2351e75-cbc4-4923-b006-9fb87db72bce",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "1ede8a73-c462-4b3d-b06a-31b11c56b96d",
+      "car_id": "a2351e75-cbc4-4923-b006-9fb87db72bce",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "9d9faf13-0809-49e8-a63f-1189edfef3b5",
+      "car_id": "a2351e75-cbc4-4923-b006-9fb87db72bce",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "55435ebd-f2bc-41ca-9a6c-7d513e20089a",
+      "car_id": "a2351e75-cbc4-4923-b006-9fb87db72bce",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "181eee20-532f-4835-a50e-bb90a2ef463b",
+      "car_id": "a2351e75-cbc4-4923-b006-9fb87db72bce",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "9c1a9718-8f53-40bb-bd49-963533dab6ad",
+      "car_id": "a2351e75-cbc4-4923-b006-9fb87db72bce",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "a95aedcf-4e2e-473e-a060-4a172f275569",
+      "car_id": "a2351e75-cbc4-4923-b006-9fb87db72bce",
+      "feature_name": "Coffre : de quoi loger les bagages de quatre personnes pour un week-end ; le volume exact varie selon la version remise",
+      "category": "Comfort"
+    },
+    {
+      "id": "d8c6d030-cf9e-457a-9453-d28e588ad183",
+      "car_id": "90e88d55-982c-48fb-b8ac-c348ea79398f",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "faf17b12-7e81-4538-8d6a-b5d845bbba97",
+      "car_id": "90e88d55-982c-48fb-b8ac-c348ea79398f",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "be87ec83-98d4-4fcd-a485-93bf534f14d4",
+      "car_id": "90e88d55-982c-48fb-b8ac-c348ea79398f",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "e5480bef-4afc-4629-9296-26ffe5e22822",
+      "car_id": "90e88d55-982c-48fb-b8ac-c348ea79398f",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "9d55f37d-bc2a-47f0-a996-9df8e09ca726",
+      "car_id": "90e88d55-982c-48fb-b8ac-c348ea79398f",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "2f4ae058-479e-4f3b-bdbf-13ea941da2c9",
+      "car_id": "90e88d55-982c-48fb-b8ac-c348ea79398f",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "53e24912-d75a-4c32-806b-fdf94f5fe774",
+      "car_id": "90e88d55-982c-48fb-b8ac-c348ea79398f",
+      "feature_name": "Coffre : de quoi loger les bagages de quatre personnes pour un week-end ; le volume exact varie selon la version remise",
+      "category": "Comfort"
+    },
+    {
+      "id": "b2ed29dc-d842-44d2-961f-f0b2db454700",
+      "car_id": "b1700f66-7142-424b-98d1-5e48a4c64c23",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "4a9f554f-e142-46d9-a139-4f6b004969fd",
+      "car_id": "b1700f66-7142-424b-98d1-5e48a4c64c23",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "5ec66547-d1c6-4b81-b6dd-e183d3598c31",
+      "car_id": "b1700f66-7142-424b-98d1-5e48a4c64c23",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "dec95abe-daf5-4c8e-b853-6b48b82b09be",
+      "car_id": "b1700f66-7142-424b-98d1-5e48a4c64c23",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "8045cb11-ced6-4956-9c3a-b6cfb2e516a3",
+      "car_id": "b1700f66-7142-424b-98d1-5e48a4c64c23",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "2539ef51-4102-4fd0-923e-59dd1a29cb6b",
+      "car_id": "b1700f66-7142-424b-98d1-5e48a4c64c23",
+      "feature_name": "Coffre : 505 litres jusqu’à la tablette arrière, et nettement plus banquette rabattue",
+      "category": "Comfort"
+    },
+    {
+      "id": "7bca499c-cc0a-4ce7-9e39-dd6212a36678",
+      "car_id": "697fb742-72fb-4a3f-9057-84df8bc1c118",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "1491e397-1867-4094-9031-8a44e32d95c1",
+      "car_id": "697fb742-72fb-4a3f-9057-84df8bc1c118",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "60377545-b35c-4442-a7ab-66105ab11824",
+      "car_id": "697fb742-72fb-4a3f-9057-84df8bc1c118",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "33fd7e53-fd74-49f3-a85b-2e106cc398a5",
+      "car_id": "697fb742-72fb-4a3f-9057-84df8bc1c118",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "98af7453-16d3-4788-a1fd-8d9e49b99b8e",
+      "car_id": "697fb742-72fb-4a3f-9057-84df8bc1c118",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "e66ea253-6e66-489c-979a-37a76a30c7a9",
+      "car_id": "697fb742-72fb-4a3f-9057-84df8bc1c118",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "2483e026-695b-400a-9414-5cfdca809195",
+      "car_id": "697fb742-72fb-4a3f-9057-84df8bc1c118",
+      "feature_name": "Coffre : de quoi loger les bagages de quatre personnes pour un week-end ; le volume exact varie selon la version remise",
+      "category": "Comfort"
+    },
+    {
+      "id": "6d1717a1-b062-443b-a650-16c2e99a68d1",
+      "car_id": "f6b630c7-9d0c-4b3a-9af0-7563e4b3a056",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "efd8d167-f969-4e3d-8849-d4e5dc4f523f",
+      "car_id": "f6b630c7-9d0c-4b3a-9af0-7563e4b3a056",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "a12289a0-e732-4274-9a3b-1a756f4b9c70",
+      "car_id": "f6b630c7-9d0c-4b3a-9af0-7563e4b3a056",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "1dda2558-9483-4f2a-848a-1bccf00e61f9",
+      "car_id": "f6b630c7-9d0c-4b3a-9af0-7563e4b3a056",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "b1d78fda-cb93-4313-8fc7-0b3fdd62210e",
+      "car_id": "f6b630c7-9d0c-4b3a-9af0-7563e4b3a056",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "ef51a147-945e-4f6b-bc56-a215ef7e76b4",
+      "car_id": "f6b630c7-9d0c-4b3a-9af0-7563e4b3a056",
+      "feature_name": "Coffre : plus de 700 litres, un volume de chargement très généreux",
+      "category": "Comfort"
+    },
+    {
+      "id": "765a1953-7d9c-4961-bb95-925b0fee2749",
+      "car_id": "1bd9d305-199f-4a8c-94f9-c5357accb03b",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "7f2ba90f-e843-4eef-a68a-05694a1f42f5",
+      "car_id": "1bd9d305-199f-4a8c-94f9-c5357accb03b",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "9944e4a6-7ba5-4345-9684-b3f0e6fdd9ba",
+      "car_id": "1bd9d305-199f-4a8c-94f9-c5357accb03b",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "1e5712fe-be28-4f66-9096-bfbe22f6a495",
+      "car_id": "1bd9d305-199f-4a8c-94f9-c5357accb03b",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "4c427b87-ee75-49ae-9ec8-0ca946ca7aef",
+      "car_id": "1bd9d305-199f-4a8c-94f9-c5357accb03b",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "22c01010-2ac2-49fc-a11f-5256c316e750",
+      "car_id": "1bd9d305-199f-4a8c-94f9-c5357accb03b",
+      "feature_name": "Coffre : environ 440 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "21b63200-e6a4-4511-8f2f-f24abd5f37d6",
+      "car_id": "039617d9-71f3-4cca-bb47-02f29f8f626d",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "334c95d9-404a-417c-8d7a-726907ee9219",
+      "car_id": "039617d9-71f3-4cca-bb47-02f29f8f626d",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "bd169ea5-4c82-4f3b-a6a2-9d6679455780",
+      "car_id": "039617d9-71f3-4cca-bb47-02f29f8f626d",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "338a0a9d-2e75-4c36-b28c-8b270c3febd6",
+      "car_id": "039617d9-71f3-4cca-bb47-02f29f8f626d",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "9a12e009-b734-4f90-b956-6cb77f2f6e9c",
+      "car_id": "039617d9-71f3-4cca-bb47-02f29f8f626d",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "ef5118c9-9ca4-4433-9dc7-8a160664e123",
+      "car_id": "039617d9-71f3-4cca-bb47-02f29f8f626d",
+      "feature_name": "Coffre : 543 litres environ, et plus de 1 800 litres banquette rabattue",
+      "category": "Comfort"
+    },
+    {
+      "id": "28a19eb2-1899-4160-a47c-f7e35ed3e64e",
+      "car_id": "5c28c9c6-5f05-483e-a9cc-565c6fbb38ef",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "95f92730-9ff3-4704-9091-816fb8a90eed",
+      "car_id": "5c28c9c6-5f05-483e-a9cc-565c6fbb38ef",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "0607baa5-d30f-491c-8141-46b0ada88a62",
+      "car_id": "5c28c9c6-5f05-483e-a9cc-565c6fbb38ef",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "d451c2fb-4f90-4899-8f0c-7fc9af86e751",
+      "car_id": "5c28c9c6-5f05-483e-a9cc-565c6fbb38ef",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "06c36bcf-b211-4fde-9038-4cf0deff25b3",
+      "car_id": "5c28c9c6-5f05-483e-a9cc-565c6fbb38ef",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "3e2c2dfb-e92d-47e6-9395-ccd40266bc1b",
+      "car_id": "5c28c9c6-5f05-483e-a9cc-565c6fbb38ef",
+      "feature_name": "Coffre : 400 litres, un des plus grands coffres des SUV compacts",
+      "category": "Comfort"
+    },
+    {
+      "id": "f47a5e7c-8921-4c50-936d-9ba74377ee51",
+      "car_id": "6370b5f6-b55b-48df-9f0d-cb667d137a4e",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "0d406271-685c-43c5-9678-840c1c61ccd5",
+      "car_id": "6370b5f6-b55b-48df-9f0d-cb667d137a4e",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "13573649-db88-4579-9cc6-ac101b30c248",
+      "car_id": "6370b5f6-b55b-48df-9f0d-cb667d137a4e",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "aa3d186b-5956-409c-9427-315cfc14de96",
+      "car_id": "6370b5f6-b55b-48df-9f0d-cb667d137a4e",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "fd6ec8ae-6b21-48a9-be66-f717ee2002e6",
+      "car_id": "6370b5f6-b55b-48df-9f0d-cb667d137a4e",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "30975ad4-0cc6-4230-86ee-b78a6011fd2b",
+      "car_id": "6370b5f6-b55b-48df-9f0d-cb667d137a4e",
+      "feature_name": "Coffre : 438 litres, un volume très généreux pour un SUV compact",
+      "category": "Comfort"
+    },
+    {
+      "id": "54c3e4bb-dbb0-4675-a8e4-f3a5e9c4540c",
+      "car_id": "bed12fc9-33e0-494f-b3f9-8a47ae4851a7",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "2561be69-44ec-42d1-9d6f-cce868dd6153",
+      "car_id": "bed12fc9-33e0-494f-b3f9-8a47ae4851a7",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "350dc245-7608-4a69-8dff-ba309c2fd2c2",
+      "car_id": "bed12fc9-33e0-494f-b3f9-8a47ae4851a7",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "94e19b01-4956-4e52-b0be-4bd1394c787b",
+      "car_id": "bed12fc9-33e0-494f-b3f9-8a47ae4851a7",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "ecf0530a-6144-4144-b2c0-4d4a0726de63",
+      "car_id": "bed12fc9-33e0-494f-b3f9-8a47ae4851a7",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "b0a6c8bf-6e3f-49d3-882e-1d290a4eeb94",
+      "car_id": "bed12fc9-33e0-494f-b3f9-8a47ae4851a7",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "0a62ea55-95f6-48bd-9c31-1073adfe9541",
+      "car_id": "bed12fc9-33e0-494f-b3f9-8a47ae4851a7",
+      "feature_name": "Coffre : de quoi loger les bagages de quatre personnes pour un week-end ; le volume exact varie selon la version remise",
+      "category": "Comfort"
+    },
+    {
+      "id": "67619d60-48ba-4766-a04f-dd893c218678",
+      "car_id": "51329868-0752-407a-89f0-d9fe20ff7a4f",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "f1c72669-2591-441c-83a9-7daba020be99",
+      "car_id": "51329868-0752-407a-89f0-d9fe20ff7a4f",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "a0bfac2f-9740-4e67-9d9d-b88c071a6780",
+      "car_id": "51329868-0752-407a-89f0-d9fe20ff7a4f",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "6501fd59-2a48-4d3e-be46-62902e970c8f",
+      "car_id": "51329868-0752-407a-89f0-d9fe20ff7a4f",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "bcbaf52c-33fe-42a0-aece-dee7b5a8792d",
+      "car_id": "51329868-0752-407a-89f0-d9fe20ff7a4f",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "ada161b8-d46e-42f7-8d1c-486393a07768",
+      "car_id": "51329868-0752-407a-89f0-d9fe20ff7a4f",
+      "feature_name": "Coffre : 514 litres environ, et plus de 1 600 litres banquette rabattue",
+      "category": "Comfort"
+    },
+    {
+      "id": "bf815e76-1163-4aff-b498-5ead8fd177e4",
+      "car_id": "6a23b34e-ab43-44f7-94fc-f2c6c57cd8af",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "307aa1bf-fbe9-4404-a03f-ef291e0177cf",
+      "car_id": "6a23b34e-ab43-44f7-94fc-f2c6c57cd8af",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "4aa4806c-c216-44dc-a34f-7e751ecf8ea5",
+      "car_id": "6a23b34e-ab43-44f7-94fc-f2c6c57cd8af",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "3de62f27-0b9f-4dc5-964d-88885777d8c7",
+      "car_id": "6a23b34e-ab43-44f7-94fc-f2c6c57cd8af",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "199262de-60ab-4d6c-bcc8-40c5bee6d0d6",
+      "car_id": "6a23b34e-ab43-44f7-94fc-f2c6c57cd8af",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "60388fbe-a9f8-4cbd-8145-79170387884f",
+      "car_id": "6a23b34e-ab43-44f7-94fc-f2c6c57cd8af",
+      "feature_name": "Coffre : 520 litres environ, et plus de 1 500 litres banquette rabattue",
+      "category": "Comfort"
+    },
+    {
+      "id": "62d38f02-640a-44d2-909b-80f2e94cc91e",
+      "car_id": "5b667287-5ec0-4a02-a20c-da00420baaf0",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "99c6062f-4468-453f-9a57-11c945af561e",
+      "car_id": "5b667287-5ec0-4a02-a20c-da00420baaf0",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "4228e935-d88e-4d76-a976-63a682cce30a",
+      "car_id": "5b667287-5ec0-4a02-a20c-da00420baaf0",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "3a8f29cb-8c61-4f92-80c6-ec402885cac7",
+      "car_id": "5b667287-5ec0-4a02-a20c-da00420baaf0",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "95d386c4-a048-421a-b988-82a1e2b22703",
+      "car_id": "5b667287-5ec0-4a02-a20c-da00420baaf0",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "e5fb08b3-9c65-4068-a6c0-e99e14ed1778",
+      "car_id": "5b667287-5ec0-4a02-a20c-da00420baaf0",
+      "feature_name": "Coffre : environ 350 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "08a1d780-c736-4ba2-97b3-489855356fee",
+      "car_id": "6f6c80ec-9d8a-4527-b301-6a94128d2604",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "c459f355-4d4e-48b8-a2f3-217af1f48662",
+      "car_id": "6f6c80ec-9d8a-4527-b301-6a94128d2604",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "5542028a-4895-4588-b756-80ad0c8dfab0",
+      "car_id": "6f6c80ec-9d8a-4527-b301-6a94128d2604",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "2e50e918-321b-406c-8729-8f01ca7891f1",
+      "car_id": "6f6c80ec-9d8a-4527-b301-6a94128d2604",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "3a23e06a-1d16-4c3e-9cec-5caf4b299112",
+      "car_id": "6f6c80ec-9d8a-4527-b301-6a94128d2604",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "8a5429ff-47c8-4440-bdaa-a5de4aa08457",
+      "car_id": "6f6c80ec-9d8a-4527-b301-6a94128d2604",
+      "feature_name": "Coffre : environ 335 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "de1177fb-215c-484d-8eb4-01bcdee579da",
+      "car_id": "9a1a7522-53f4-4173-949c-d41856f62d84",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "9404fedc-b1e0-4d56-9e7c-b2689191d0a5",
+      "car_id": "9a1a7522-53f4-4173-949c-d41856f62d84",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "a4cb7e18-efbe-409a-83cb-6abef690022d",
+      "car_id": "9a1a7522-53f4-4173-949c-d41856f62d84",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "68b15650-7494-4090-bfe4-675b55391efe",
+      "car_id": "9a1a7522-53f4-4173-949c-d41856f62d84",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "833e507a-7ef2-4a12-b2ab-539d597e4bc4",
+      "car_id": "9a1a7522-53f4-4173-949c-d41856f62d84",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "a9c66036-e03f-4033-ab54-1c71df63ca47",
+      "car_id": "9a1a7522-53f4-4173-949c-d41856f62d84",
+      "feature_name": "Coffre : environ 586 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "fc2ea92b-c1df-4022-9fdc-a9c656291bea",
+      "car_id": "cb14d21d-f5f4-425d-81fd-7a35be2ca8ea",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "6fdf49c4-d667-4b5e-8313-0fa37a2c04fc",
+      "car_id": "cb14d21d-f5f4-425d-81fd-7a35be2ca8ea",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "3710a7a1-2aed-4a84-9503-dbbba553709a",
+      "car_id": "cb14d21d-f5f4-425d-81fd-7a35be2ca8ea",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "697c15b3-29f5-4bfa-af2d-07978b9f25e7",
+      "car_id": "cb14d21d-f5f4-425d-81fd-7a35be2ca8ea",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "72f5601a-76cb-4676-a6e7-59293b7e6a39",
+      "car_id": "cb14d21d-f5f4-425d-81fd-7a35be2ca8ea",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "1bc7d1d5-b9c3-4de5-883f-df8e2db102bc",
+      "car_id": "cb14d21d-f5f4-425d-81fd-7a35be2ca8ea",
+      "feature_name": "Coffre : environ 385 litres, avec une banquette arrière coulissante qui permet d’arbitrer entre place pour les bagages et place pour les passagers",
+      "category": "Comfort"
+    },
+    {
+      "id": "4d4451d0-3f8d-464e-96e8-839d92bf3142",
+      "car_id": "238903ed-6737-4da4-b2f1-1e8d25c6ac82",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "a3054f76-b024-4c40-960d-4b823202cf7a",
+      "car_id": "238903ed-6737-4da4-b2f1-1e8d25c6ac82",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "493d1571-e31f-4f3e-be04-d00ed3575c89",
+      "car_id": "238903ed-6737-4da4-b2f1-1e8d25c6ac82",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "035435f9-eac9-4488-895d-22da40983736",
+      "car_id": "238903ed-6737-4da4-b2f1-1e8d25c6ac82",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "dd60f8c5-34b0-4b35-9f69-9eee9d15dd2f",
+      "car_id": "238903ed-6737-4da4-b2f1-1e8d25c6ac82",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "b0c48272-e568-4af8-a936-9f9e0aba2b52",
+      "car_id": "238903ed-6737-4da4-b2f1-1e8d25c6ac82",
+      "feature_name": "Coffre : environ 445 litres, soit un volume confortable pour quatre valises moyennes",
+      "category": "Comfort"
+    },
+    {
+      "id": "e1c8a98b-8ee3-420b-83ea-1eba257125a1",
+      "car_id": "a443555a-4427-4150-b1d4-d96792353437",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "a9bead01-5b50-44ea-b889-25587c8a128f",
+      "car_id": "a443555a-4427-4150-b1d4-d96792353437",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "8faacb30-a44b-4607-8b40-74f92adb3a3f",
+      "car_id": "a443555a-4427-4150-b1d4-d96792353437",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "aff41ccb-1bbf-4091-bcd6-13df738a2651",
+      "car_id": "a443555a-4427-4150-b1d4-d96792353437",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "54f36924-7205-473f-88c8-14c8fb90c363",
+      "car_id": "a443555a-4427-4150-b1d4-d96792353437",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "0dd5cffa-f9af-431e-b644-1032df604815",
+      "car_id": "a443555a-4427-4150-b1d4-d96792353437",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "cd34c462-f36a-48f4-8f20-bb80887587ce",
+      "car_id": "a443555a-4427-4150-b1d4-d96792353437",
+      "feature_name": "Coffre : volume généreux pour la catégorie, adapté aux valises d’une famille ; il varie selon la version et le marché, d’où l’absence de chiffre précis ici",
+      "category": "Comfort"
+    },
+    {
+      "id": "1b9bd866-66b9-47d4-8913-5bed9ee8bbe7",
+      "car_id": "6ca2a95e-332c-4363-82f5-7a5bd60e78aa",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "af1ed5db-2693-4e3d-b4d2-cbbfb5e11ba2",
+      "car_id": "6ca2a95e-332c-4363-82f5-7a5bd60e78aa",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "7c22374c-1ef0-4b66-abbd-c38f235a0d8a",
+      "car_id": "6ca2a95e-332c-4363-82f5-7a5bd60e78aa",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "8e4a4e23-779f-42da-b927-473f8529b9d1",
+      "car_id": "6ca2a95e-332c-4363-82f5-7a5bd60e78aa",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "eae3d43f-57e9-46d1-8764-5aee823eb9ac",
+      "car_id": "6ca2a95e-332c-4363-82f5-7a5bd60e78aa",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "13fba0e4-4c66-446b-808e-7530174d71a9",
+      "car_id": "6ca2a95e-332c-4363-82f5-7a5bd60e78aa",
+      "feature_name": "Coffre : environ 600 litres, soit près de quatre grandes valises",
+      "category": "Comfort"
+    },
+    {
+      "id": "3879d1d5-e8a5-4b4a-859d-7e9b0abc3cdb",
+      "car_id": "5b349811-566d-41f0-a9ee-a8e31dbe8fe1",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "1bd8bdf3-c085-406a-990c-6d65d0cd68d8",
+      "car_id": "5b349811-566d-41f0-a9ee-a8e31dbe8fe1",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "9216a803-5e6d-450e-98b1-5c454b1a0f5a",
+      "car_id": "5b349811-566d-41f0-a9ee-a8e31dbe8fe1",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "9f8ced33-a1c2-43e3-bb4a-ee072eb2eec2",
+      "car_id": "5b349811-566d-41f0-a9ee-a8e31dbe8fe1",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "dcce6ad1-efef-4686-972c-99db695924cf",
+      "car_id": "5b349811-566d-41f0-a9ee-a8e31dbe8fe1",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "1b8c2d0a-b0fe-46e6-8219-f13ef8f9550a",
+      "car_id": "5b349811-566d-41f0-a9ee-a8e31dbe8fe1",
+      "feature_name": "Coffre : environ 380 litres en version Sportback (5 portes)",
+      "category": "Comfort"
+    },
+    {
+      "id": "c2397e42-6168-4e8e-8909-db705355720c",
+      "car_id": "fdc90efe-2bd7-4947-9f3e-5cd101bd8508",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "5f352f8d-0b64-43ae-91b8-8e746f088919",
+      "car_id": "fdc90efe-2bd7-4947-9f3e-5cd101bd8508",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "7338ae87-964b-41a8-9cbd-0e35aeaffbcc",
+      "car_id": "fdc90efe-2bd7-4947-9f3e-5cd101bd8508",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "d316b765-847e-4991-b34e-bad87f415819",
+      "car_id": "fdc90efe-2bd7-4947-9f3e-5cd101bd8508",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "7e026a6e-9e39-4141-a3e7-50f554ae460a",
+      "car_id": "fdc90efe-2bd7-4947-9f3e-5cd101bd8508",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "3c71f2a2-6c96-4ae9-9adc-29060fb406db",
+      "car_id": "fdc90efe-2bd7-4947-9f3e-5cd101bd8508",
+      "feature_name": "Coffre : environ 405 litres, soit un volume correct pour deux à trois valises",
+      "category": "Comfort"
+    },
+    {
+      "id": "15a8965a-e4c3-44f1-a919-0cbfea083787",
+      "car_id": "b915940b-dfdc-4e94-b032-056ad97fd96b",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "0ec88491-f906-458d-9247-5d25ba179323",
+      "car_id": "b915940b-dfdc-4e94-b032-056ad97fd96b",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "7b230ff5-667c-4f60-beb2-d746c4af632c",
+      "car_id": "b915940b-dfdc-4e94-b032-056ad97fd96b",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "0ed82c0f-b0ec-4142-bb24-87dbb4910965",
+      "car_id": "b915940b-dfdc-4e94-b032-056ad97fd96b",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "896978dd-f96e-42a8-af42-b5c486ace2d0",
+      "car_id": "b915940b-dfdc-4e94-b032-056ad97fd96b",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "2ed265de-8a92-4aa5-9a82-3f3d8fee2924",
+      "car_id": "b915940b-dfdc-4e94-b032-056ad97fd96b",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "a1f8d2e1-79a6-42c6-a071-3dc3f618f1c9",
+      "car_id": "b915940b-dfdc-4e94-b032-056ad97fd96b",
+      "feature_name": "Coffre : volume important, qui varie selon la version et la configuration des sièges ; la forme carrée du coffre facilite le chargement",
+      "category": "Comfort"
+    },
+    {
+      "id": "7f8d9df9-f401-4422-a7a3-8255cbdb767f",
+      "car_id": "32b7c5ff-ddb8-4cc7-b8d2-a3ea994b063e",
+      "feature_name": "Motorisation Diesel",
+      "category": "Performance"
+    },
+    {
+      "id": "b832abd2-3c92-4100-b980-943535534185",
+      "car_id": "32b7c5ff-ddb8-4cc7-b8d2-a3ea994b063e",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "f9498848-ec8d-4e71-819c-7d48c83d0e53",
+      "car_id": "32b7c5ff-ddb8-4cc7-b8d2-a3ea994b063e",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "98f8b455-5891-44ae-9f78-d51c219b141b",
+      "car_id": "32b7c5ff-ddb8-4cc7-b8d2-a3ea994b063e",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "2442e4e6-67fc-4bb8-a8be-de320d38f29f",
+      "car_id": "32b7c5ff-ddb8-4cc7-b8d2-a3ea994b063e",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "fa7adad0-1560-4b1e-aaae-6427ec72aace",
+      "car_id": "32b7c5ff-ddb8-4cc7-b8d2-a3ea994b063e",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "b9b17d24-1ed1-4a66-af1e-1bf06a8cf292",
+      "car_id": "32b7c5ff-ddb8-4cc7-b8d2-a3ea994b063e",
+      "feature_name": "Coffre : le volume varie selon la carrosserie de la Série 2 ; demandez-nous la version disponible si vos bagages sont nombreux",
+      "category": "Comfort"
+    },
+    {
+      "id": "a4e96f6b-d046-4ba7-aa29-1c67c283b242",
+      "car_id": "dd8db979-8436-4429-b301-2dfe093830c3",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "a9973107-5d8f-426e-b22b-7cc5b45188eb",
+      "car_id": "dd8db979-8436-4429-b301-2dfe093830c3",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "f1c2c70c-c512-4b54-b86e-7570b3d60999",
+      "car_id": "dd8db979-8436-4429-b301-2dfe093830c3",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "3863054f-bfda-4f26-9e36-fecef749f7ee",
+      "car_id": "dd8db979-8436-4429-b301-2dfe093830c3",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "fa761c0f-22a9-4b93-9b6b-208d570fafb4",
+      "car_id": "dd8db979-8436-4429-b301-2dfe093830c3",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "05aa7b45-4681-4ca6-bb89-a3a3697c08b9",
+      "car_id": "dd8db979-8436-4429-b301-2dfe093830c3",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "5f3ae5b2-8d27-4fde-9337-55cbbe64c9f2",
+      "car_id": "dd8db979-8436-4429-b301-2dfe093830c3",
+      "feature_name": "Coffre : environ 488 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "75fa43c9-4f65-4b78-b399-60dff4063091",
+      "car_id": "15a5dbe3-9aac-4a0e-9569-86a273fb0c18",
+      "feature_name": "Motorisation Diesel",
+      "category": "Performance"
+    },
+    {
+      "id": "05d7a3fd-3246-4645-97b9-04f566542568",
+      "car_id": "15a5dbe3-9aac-4a0e-9569-86a273fb0c18",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "0446ec00-3ce1-44e9-8d24-765b6d2a9b61",
+      "car_id": "15a5dbe3-9aac-4a0e-9569-86a273fb0c18",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "5b8d0fdc-91ab-4951-95da-ef2b0c23957d",
+      "car_id": "15a5dbe3-9aac-4a0e-9569-86a273fb0c18",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "69021f29-e2e7-41b0-b7b4-2727f55834b8",
+      "car_id": "15a5dbe3-9aac-4a0e-9569-86a273fb0c18",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "94203d58-48d5-4291-aa33-20fb93ea4931",
+      "car_id": "15a5dbe3-9aac-4a0e-9569-86a273fb0c18",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "d41f38c7-696f-481c-bac5-78f5ff1f70c2",
+      "car_id": "15a5dbe3-9aac-4a0e-9569-86a273fb0c18",
+      "feature_name": "Coffre : environ 480 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "f247e5b2-6678-43f1-8233-7d5131f4f823",
+      "car_id": "70c70a2a-65f9-42e7-b207-36e83943fc3b",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "6661081e-4419-4e4a-94ba-d2ba57da28fb",
+      "car_id": "70c70a2a-65f9-42e7-b207-36e83943fc3b",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "ba604ed8-951a-4d10-aa8c-f6f1ef9f0203",
+      "car_id": "70c70a2a-65f9-42e7-b207-36e83943fc3b",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "cf2bb106-9395-428d-83e4-8af52e199abd",
+      "car_id": "70c70a2a-65f9-42e7-b207-36e83943fc3b",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "076183e9-6172-4732-8075-9d4b4686a833",
+      "car_id": "70c70a2a-65f9-42e7-b207-36e83943fc3b",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "438b9ff9-90f8-473d-bff1-92f44571861b",
+      "car_id": "70c70a2a-65f9-42e7-b207-36e83943fc3b",
+      "feature_name": "Coffre : environ 540 litres dans la génération récente",
+      "category": "Comfort"
+    },
+    {
+      "id": "ff4354f2-a066-4435-bf14-b1b71323a7b8",
+      "car_id": "be9ffbe9-529e-479b-928a-f9ba64e25fe5",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "56be27f4-6e32-43c8-b536-0a7cdd5dfcff",
+      "car_id": "be9ffbe9-529e-479b-928a-f9ba64e25fe5",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "139acf36-4079-4772-93b5-041b3defccd5",
+      "car_id": "be9ffbe9-529e-479b-928a-f9ba64e25fe5",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "3393213f-270e-4ad7-a6b4-656171be8d3e",
+      "car_id": "be9ffbe9-529e-479b-928a-f9ba64e25fe5",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "16306fb8-b741-4956-89d9-6484c4eb74f2",
+      "car_id": "be9ffbe9-529e-479b-928a-f9ba64e25fe5",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "e17d0703-1fb7-40e7-b650-061cae8ced83",
+      "car_id": "be9ffbe9-529e-479b-928a-f9ba64e25fe5",
+      "feature_name": "Coffre : environ 540 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "3dcca571-13a6-4495-a711-4da568a450ef",
+      "car_id": "ceda4ea4-f2dc-41ea-9dec-f29362f159df",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "d25c1ab9-b297-4f0d-8fcb-0ec46fb5cc42",
+      "car_id": "ceda4ea4-f2dc-41ea-9dec-f29362f159df",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "c346ebdb-a79b-4f23-9901-21a5d0639613",
+      "car_id": "ceda4ea4-f2dc-41ea-9dec-f29362f159df",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "1a42e568-2bce-424d-a1a1-8634e8881849",
+      "car_id": "ceda4ea4-f2dc-41ea-9dec-f29362f159df",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "15eb182d-4a49-4803-aeec-dda1fbe20d44",
+      "car_id": "ceda4ea4-f2dc-41ea-9dec-f29362f159df",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "b5cbad2e-d18c-4534-b765-fc7d38cc84a4",
+      "car_id": "ceda4ea4-f2dc-41ea-9dec-f29362f159df",
+      "feature_name": "Coffre : environ 550 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "07475717-0e67-486a-8cb8-84004d6246bf",
+      "car_id": "415d15a8-115c-4188-b0b8-43d910d51447",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "28327935-d0e2-49c6-a3a2-746f66ec8a7d",
+      "car_id": "415d15a8-115c-4188-b0b8-43d910d51447",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "856ca10f-443b-4e62-b308-817440ba031d",
+      "car_id": "415d15a8-115c-4188-b0b8-43d910d51447",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "1fc631a3-7186-4672-9652-eafd2aa613b7",
+      "car_id": "415d15a8-115c-4188-b0b8-43d910d51447",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "e250320c-57f2-48a0-a73b-f7ec5ef47d8a",
+      "car_id": "415d15a8-115c-4188-b0b8-43d910d51447",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "b8424c0b-14da-4c3c-ba3e-fbb1d5fa342d",
+      "car_id": "415d15a8-115c-4188-b0b8-43d910d51447",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "1ac6ad51-f8c0-4a18-ae89-8a2b70691238",
+      "car_id": "415d15a8-115c-4188-b0b8-43d910d51447",
+      "feature_name": "Coffre : environ 468 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "71c9830e-927f-420d-b2ae-a9fbc47e412e",
+      "car_id": "22dfd777-3555-4cc5-b061-028ded959a22",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "e0a17b6b-4804-44fa-a6fb-e156bd1d3633",
+      "car_id": "22dfd777-3555-4cc5-b061-028ded959a22",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "f0a51459-4885-4d4b-8f8c-f0dabd3d79c9",
+      "car_id": "22dfd777-3555-4cc5-b061-028ded959a22",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "e870fa40-5f96-40e4-9afb-4f076bcb5417",
+      "car_id": "22dfd777-3555-4cc5-b061-028ded959a22",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "ce2024ce-1591-4243-8222-5dc05363db4d",
+      "car_id": "22dfd777-3555-4cc5-b061-028ded959a22",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "56b97195-c0fa-452d-8168-9777e1435717",
+      "car_id": "22dfd777-3555-4cc5-b061-028ded959a22",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "7da13e22-fdef-45d1-864d-9d7054dccd5c",
+      "car_id": "22dfd777-3555-4cc5-b061-028ded959a22",
+      "feature_name": "Coffre : environ 380 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "786aab30-38b6-41d3-9d93-857ae017f3c4",
+      "car_id": "f5593095-866a-4d9c-b31f-87537e5377e6",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "da8623df-58b8-47fe-8400-43d06e99f31b",
+      "car_id": "f5593095-866a-4d9c-b31f-87537e5377e6",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "b526db0c-2fa8-4eab-bc32-4a640cd7ff1d",
+      "car_id": "f5593095-866a-4d9c-b31f-87537e5377e6",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "179b6385-144d-447b-8526-a9ff51f7ab65",
+      "car_id": "f5593095-866a-4d9c-b31f-87537e5377e6",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "115a04c2-0b5a-45d9-b8df-3c2da7c8d137",
+      "car_id": "f5593095-866a-4d9c-b31f-87537e5377e6",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "8d4ff051-13ef-468d-beb4-216823cd5c9a",
+      "car_id": "f5593095-866a-4d9c-b31f-87537e5377e6",
+      "feature_name": "Coffre : environ 525 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "0c8d35fa-d92f-4949-ba2f-c475aaa7049d",
+      "car_id": "086796f2-1552-491e-a003-52a15fa5ce89",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "0ec3eb6d-9562-40fd-8300-285a4199f120",
+      "car_id": "086796f2-1552-491e-a003-52a15fa5ce89",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "632ace73-fa04-43f7-b9b4-439fd9bd4163",
+      "car_id": "086796f2-1552-491e-a003-52a15fa5ce89",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "636175f3-90c7-4234-a006-68d53ae66dbc",
+      "car_id": "086796f2-1552-491e-a003-52a15fa5ce89",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "5a38674e-ac77-4492-bc49-f8a0af461d72",
+      "car_id": "086796f2-1552-491e-a003-52a15fa5ce89",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "cc9afbbc-9bcf-419d-a54e-771c53267abf",
+      "car_id": "086796f2-1552-491e-a003-52a15fa5ce89",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "e2ed4c1e-ca73-45c6-9b1c-e167af79da64",
+      "car_id": "086796f2-1552-491e-a003-52a15fa5ce89",
+      "feature_name": "Coffre : environ 380 litres en Sportback",
+      "category": "Comfort"
+    },
+    {
+      "id": "9a8ed5b4-050e-4e6b-a5c9-6e5ad5983991",
+      "car_id": "bba6520d-3ff8-4dd8-b6db-6f8c3a896566",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "d2cd22c4-3efc-43da-9354-1e909f0f8b47",
+      "car_id": "bba6520d-3ff8-4dd8-b6db-6f8c3a896566",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "924da672-485f-4842-a5c7-afbba85aaac0",
+      "car_id": "bba6520d-3ff8-4dd8-b6db-6f8c3a896566",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "4e29ab6c-4159-4fee-ad7b-6653c98a5d74",
+      "car_id": "bba6520d-3ff8-4dd8-b6db-6f8c3a896566",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "edca2cbe-22e1-4427-9915-88f463b56e52",
+      "car_id": "bba6520d-3ff8-4dd8-b6db-6f8c3a896566",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "344ae5ea-dc34-4e80-9776-507f1d842e4b",
+      "car_id": "bba6520d-3ff8-4dd8-b6db-6f8c3a896566",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "0656cc51-6d0a-4896-abde-6a416de2ea34",
+      "car_id": "bba6520d-3ff8-4dd8-b6db-6f8c3a896566",
+      "feature_name": "Coffre : environ 459 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "6c469d94-be23-4e4f-8092-ebf042b4d76c",
+      "car_id": "5291c917-898c-4b58-a91f-05606eaae76f",
+      "feature_name": "Motorisation Diesel",
+      "category": "Performance"
+    },
+    {
+      "id": "1cf41731-3604-4d70-9cf2-baa7f120d562",
+      "car_id": "5291c917-898c-4b58-a91f-05606eaae76f",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "b918b719-5f33-49ce-9a24-7e4957abf7c5",
+      "car_id": "5291c917-898c-4b58-a91f-05606eaae76f",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "5cdbfa8b-3ce5-410d-baba-38e07194c545",
+      "car_id": "5291c917-898c-4b58-a91f-05606eaae76f",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "c2340a4b-690a-4b7a-a56f-1cdc5cdcfa38",
+      "car_id": "5291c917-898c-4b58-a91f-05606eaae76f",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "21ae1c8f-2ad9-40a2-b5ce-633b76d7ac7e",
+      "car_id": "5291c917-898c-4b58-a91f-05606eaae76f",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "fa4e218d-1e0d-4742-a3fc-4648752bf38d",
+      "car_id": "5291c917-898c-4b58-a91f-05606eaae76f",
+      "feature_name": "Coffre : environ 600 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "d4987e6a-3941-4526-8b3b-5520aec6840e",
+      "car_id": "6925716d-4189-410e-a738-2cddffb86cf3",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "e54def92-b54d-4b3b-8b15-7fafd86359eb",
+      "car_id": "6925716d-4189-410e-a738-2cddffb86cf3",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "c3f0d8c6-68c6-46e9-afdd-3d8f40caf36a",
+      "car_id": "6925716d-4189-410e-a738-2cddffb86cf3",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "96d49964-c8e9-4e46-a550-615dab81db66",
+      "car_id": "6925716d-4189-410e-a738-2cddffb86cf3",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "4169bf0d-a585-469d-97b0-80c8caec3cf7",
+      "car_id": "6925716d-4189-410e-a738-2cddffb86cf3",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "f62efdb2-483f-499c-9f2b-04f6fe04d8f8",
+      "car_id": "6925716d-4189-410e-a738-2cddffb86cf3",
+      "feature_name": "Coffre : environ 647 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "0de9c30c-d5a8-445b-a19a-c4ea9e75f935",
+      "car_id": "da269793-6a92-4fd8-aa5a-33266cd2af05",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "ae5fea0f-c6f1-48c9-97d1-45ea8a2efb88",
+      "car_id": "da269793-6a92-4fd8-aa5a-33266cd2af05",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "af39aaf9-e309-4a3c-8845-3da115562296",
+      "car_id": "da269793-6a92-4fd8-aa5a-33266cd2af05",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "17e9d37a-d710-454e-b212-3b872025f899",
+      "car_id": "da269793-6a92-4fd8-aa5a-33266cd2af05",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "6862a1e8-ae75-466f-8744-9da2e4404078",
+      "car_id": "da269793-6a92-4fd8-aa5a-33266cd2af05",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "f112050c-e5e3-4ee7-80e6-52f480343d7a",
+      "car_id": "da269793-6a92-4fd8-aa5a-33266cd2af05",
+      "feature_name": "Coffre : environ 520 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "15e87276-09cd-4a01-a106-8961739ebc37",
+      "car_id": "cf69ae7d-af52-4fed-8b5e-28017ff38f8b",
+      "feature_name": "Motorisation Essence",
+      "category": "Performance"
+    },
+    {
+      "id": "fd744716-c5fd-4afe-bfae-6c1d2b572425",
+      "car_id": "cf69ae7d-af52-4fed-8b5e-28017ff38f8b",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "a28c88a5-dcc8-4fea-b83c-bb973e79b8e7",
+      "car_id": "cf69ae7d-af52-4fed-8b5e-28017ff38f8b",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "bb42c1db-41cd-44d6-81ee-7d49cfdc83ef",
+      "car_id": "cf69ae7d-af52-4fed-8b5e-28017ff38f8b",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "b55240a6-cfbf-4e84-9a24-bd7d0b95285e",
+      "car_id": "cf69ae7d-af52-4fed-8b5e-28017ff38f8b",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "6f935936-9625-4b1d-9595-1d36323bd63a",
+      "car_id": "cf69ae7d-af52-4fed-8b5e-28017ff38f8b",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "5e4dff4c-a75a-4018-af5a-e3771fbde876",
+      "car_id": "cf69ae7d-af52-4fed-8b5e-28017ff38f8b",
+      "feature_name": "Coffre : environ 530 litres en SUV, moins en version Sportback",
+      "category": "Comfort"
+    },
+    {
+      "id": "b64754e5-1fdc-4466-aa06-9fd7fc8d60aa",
+      "car_id": "f81484f1-ddf3-4162-a926-13bcf4a7c3da",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "94298066-9071-47b3-9897-3c6345adf375",
+      "car_id": "f81484f1-ddf3-4162-a926-13bcf4a7c3da",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "c7b6fddf-cc3a-471b-a80d-86c71093b982",
+      "car_id": "f81484f1-ddf3-4162-a926-13bcf4a7c3da",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "df905e7c-d5f3-4f6d-b414-5c84808b6833",
+      "car_id": "f81484f1-ddf3-4162-a926-13bcf4a7c3da",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "517398dc-b105-44b1-a62f-87664fef6807",
+      "car_id": "f81484f1-ddf3-4162-a926-13bcf4a7c3da",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "2380c0fa-789a-4c83-a4bb-431fa6d06e4e",
+      "car_id": "f81484f1-ddf3-4162-a926-13bcf4a7c3da",
+      "feature_name": "Coffre : environ 650 litres",
+      "category": "Comfort"
+    },
+    {
+      "id": "a58170c5-81b2-4948-b35f-b52a5af3262d",
+      "car_id": "12ed1673-ad81-4405-b0e0-89c2b3d95023",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "6ff50932-d6fd-4d6d-a8a2-c692b6d9d242",
+      "car_id": "12ed1673-ad81-4405-b0e0-89c2b3d95023",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "f2484d2e-1ff7-404c-a20b-c5f5d63a239e",
+      "car_id": "12ed1673-ad81-4405-b0e0-89c2b3d95023",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "1f695964-719d-492a-9155-a40743ad5fec",
+      "car_id": "12ed1673-ad81-4405-b0e0-89c2b3d95023",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "f007f16f-cdde-4754-a648-a1ebcf882c52",
+      "car_id": "12ed1673-ad81-4405-b0e0-89c2b3d95023",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "06e886a1-1a40-4bd5-a074-2706a7f6972d",
+      "car_id": "12ed1673-ad81-4405-b0e0-89c2b3d95023",
+      "feature_name": "Coffre : environ 890 litres en configuration cinq places, environ 355 litres avec les sept places utilisées",
+      "category": "Comfort"
+    }
+  ]
+}

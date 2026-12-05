@@ -48,30 +48,29 @@ export const Footer: React.FC = () => {
   ];
 
   return (
-    <footer className="bg-[#050505] text-white pt-20 pb-10 border-t border-[rgba(212,175,55,0.2)] relative overflow-hidden">
+    <footer className="bg-[#050505] text-white pt-14 sm:pt-20 pb-12 border-t border-[rgba(212,175,55,0.2)] relative overflow-hidden">
       {/* Background Radial Glow */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-[#D4AF37]/5 blur-[120px] pointer-events-none" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] sm:w-[800px] h-[300px] bg-[#D4AF37]/5 blur-[120px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-16 border-b border-white/10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 pb-12 sm:pb-16 border-b border-white/10">
           {/* Brand Info & Socials */}
-          <div className="lg:col-span-2 space-y-6">
-            <Link href="/" className="flex items-center group">
+          <div className="sm:col-span-2 space-y-5">
+            <Link href="/" className="inline-flex items-center group">
               <Image
                 src="/images/logo.webp"
-                alt="Karluxe Logo"
+                alt="KarLuxe Logo"
                 width={600}
                 height={475}
                 loading="lazy"
-                className="w-36 h-auto object-contain group-hover:scale-105 transition-transform drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]"
+                className="w-28 sm:w-36 h-auto object-contain group-hover:scale-105 transition-transform drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]"
               />
             </Link>
 
             <p className="text-sm text-[#B6B6B6] leading-relaxed max-w-sm">
-              La référence en Algérie pour la location de supercars d'exception, berlines de prestige et véhicules avec chauffeur privé VIP.
+              La référence en Algérie pour la location de voitures récentes, SUV et berlines de prestige avec remise aéroport ou livraison VIP.
             </p>
 
-            {/* Social Icons with Facebook, Instagram, TikTok, WhatsApp, Email */}
             <div className="flex items-center gap-3">
               {socialLinks.map((social) => (
                 <a
@@ -81,7 +80,7 @@ export const Footer: React.FC = () => {
                   rel="noopener noreferrer"
                   aria-label={social.label}
                   title={social.label}
-                  className={`w-10 h-10 rounded-full glass-panel flex items-center justify-center text-[#B6B6B6] transition-all transform hover:scale-110 shadow-sm ${social.hoverClass}`}
+                  className={`w-11 h-11 rounded-full glass-panel flex items-center justify-center text-[#B6B6B6] transition-all transform hover:scale-110 shadow-sm ${social.hoverClass}`}
                 >
                   {social.icon}
                 </a>
@@ -90,49 +89,49 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Quick Links */}
-          <div className="space-y-4">
-            <h4 className="text-sm font-bold uppercase tracking-widest font-heading text-[#D4AF37]">
+          <div className="space-y-3.5">
+            <h4 className="text-xs sm:text-sm font-bold uppercase tracking-widest font-heading text-[#D4AF37]">
               Navigation
             </h4>
-            <ul className="space-y-2.5 text-sm text-[#B6B6B6]">
+            <ul className="space-y-1 text-sm text-[#B6B6B6]">
               <li>
-                <Link href="/fleet" className="hover:text-white transition-colors">
-                  Flotte Supercars
+                <Link href="/fleet" className="inline-block py-1.5 hover:text-white transition-colors">
+                  Toute la Flotte
                 </Link>
               </li>
               <li>
-                <Link href="/#services" className="hover:text-white transition-colors">
-                  Services VIP & Chauffeur
+                <Link href="/#services" className="inline-block py-1.5 hover:text-white transition-colors">
+                  Services VIP &amp; Chauffeur
                 </Link>
               </li>
               <li>
-                <Link href="/booking" className="hover:text-white transition-colors">
+                <Link href="/booking" className="inline-block py-1.5 hover:text-white transition-colors">
                   Réservation Directe
                 </Link>
               </li>
               <li>
-                <Link href="/admin" className="hover:text-white transition-colors">
-                  Portail Exécutif
+                <Link href="/contact" className="inline-block py-1.5 hover:text-white transition-colors">
+                  Nous Contacter
                 </Link>
               </li>
             </ul>
           </div>
 
           {/* Contact Direct */}
-          <div className="space-y-4">
-            <h4 className="text-sm font-bold uppercase tracking-widest font-heading text-[#D4AF37]">
+          <div className="space-y-3.5">
+            <h4 className="text-xs sm:text-sm font-bold uppercase tracking-widest font-heading text-[#D4AF37]">
               Conciergerie VIP
             </h4>
-            <ul className="space-y-3 text-xs text-[#B6B6B6]">
+            <ul className="space-y-3 text-xs sm:text-sm text-[#B6B6B6]">
               <li className="flex items-start gap-2.5">
                 <Phone className="w-4 h-4 text-[#D4AF37] shrink-0 mt-0.5" />
                 <div>
-                  <span className="block text-white font-semibold">Téléphone & WhatsApp</span>
+                  <span className="block text-white font-semibold">Téléphone &amp; WhatsApp</span>
                   <a
                     href="https://wa.me/213778612190"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-[#25D366] transition-colors font-mono"
+                    className="inline-block py-0.5 hover:text-[#25D366] transition-colors font-mono"
                   >
                     +213 (0) 778 61 21 90
                   </a>
@@ -140,11 +139,11 @@ export const Footer: React.FC = () => {
               </li>
               <li className="flex items-start gap-2.5">
                 <Mail className="w-4 h-4 text-[#D4AF37] shrink-0 mt-0.5" />
-                <div>
+                <div className="min-w-0">
                   <span className="block text-white font-semibold">Email Service VIP</span>
                   <a
                     href="mailto:contact@karluxlocation.com"
-                    className="hover:text-[#D4AF37] transition-colors"
+                    className="inline-block py-0.5 hover:text-[#D4AF37] transition-colors break-all"
                   >
                     contact@karluxlocation.com
                   </a>
@@ -153,8 +152,8 @@ export const Footer: React.FC = () => {
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#D4AF37] shrink-0 mt-0.5" />
                 <div>
-                  <span className="block text-white font-semibold">Alger, Algérie</span>
-                  <span>Livraison VIP Aéroport & Hôtels</span>
+                  <span className="block text-white font-semibold">Alger &amp; Grandes Villes</span>
+                  <span>Livraison Aéroport &amp; Hôtels</span>
                 </div>
               </li>
             </ul>
@@ -162,18 +161,18 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#B6B6B6]">
+        <div className="pt-6 sm:pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#B6B6B6] text-center sm:text-left">
           <p>© 2026 KarLuxe Mobility. Tous droits réservés.</p>
-          <div className="flex items-center gap-6">
-            <a href="#" className="hover:text-white transition-colors">
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-x-5 gap-y-2">
+            <Link href="/contact" className="hover:text-white transition-colors">
               Politique de Confidentialité
-            </a>
-            <a href="#" className="hover:text-white transition-colors">
+            </Link>
+            <Link href="/contact" className="hover:text-white transition-colors">
               Conditions Générales
-            </a>
-            <a href="#" className="hover:text-white transition-colors">
-              Assurance Tout-Risque
-            </a>
+            </Link>
+            <Link href="/contact" className="hover:text-white transition-colors">
+              Assurance &amp; Assistance
+            </Link>
           </div>
         </div>
       </div>
