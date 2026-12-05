@@ -33,7 +33,6 @@
     background-color: var(--background);
     color: var(--text-white);
     font-family: var(--font-sans);
-    scroll-behavior: smooth;
   }
 
   h1, h2, h3, h4, h5, h6, .font-heading {
@@ -41,8 +40,18 @@
     letter-spacing: -0.025em;
   }
 
+  /* iOS Safari donne aux champs date une largeur propre qui dépasse le conteneur : on la neutralise. */
   input[type="date"] {
     color-scheme: dark;
+    -webkit-appearance: none;
+    appearance: none;
+    display: block;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  input[type="date"]::-webkit-date-and-time-value {
+    text-align: left;
   }
 }
 

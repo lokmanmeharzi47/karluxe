@@ -16,6 +16,17 @@ interface PageProps {
 
 export const revalidate = 60;
 
+/**
+ * Toutes les fiches sont générées au build (puis rafraîchies toutes les 60 s) :
+ * le clic depuis la flotte affiche une page déjà prête au lieu d'attendre Supabase.
+ * Une voiture ajoutée après le build est générée à la première visite.
+ */
+export async function generateStaticParams() {
+  const supabase = createStaticClient();
+  const { data } = await supabase.from('cars').select('slug').neq('is_available', false);
+  return (data ?? []).filter((c) => c.slug).map((c) => ({ slug: c.slug as string }));
+}
+
 const getCar = cache(async (slug: string) => {
   const supabase = createStaticClient();
   const { data } = await supabase
@@ -76,7 +87,7 @@ export default async function VehicleDetailPage({ params }: PageProps) {
   const displayCategory = categoryLabelsFr[rawCategoryName] || rawCategoryName;
 
   return (
-    <div className="bg-[#0a0a0a] min-h-screen text-white pt-20 sm:pt-28 pb-28 lg:pb-24 selection:bg-[#D4AF37] selection:text-black">
+    <div className="bg-[#0a0a0a] min-h-screen text-white pt-20 sm:pt-28 pb-16 lg:pb-24 selection:bg-[#D4AF37] selection:text-black">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
         {/* Breadcrumbs */}
         <nav

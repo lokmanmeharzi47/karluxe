@@ -1,7 +1,6 @@
 'use client';
 
-import React, { useState, useRef, useEffect } from 'react';
-import Link from 'next/link';
+import React, { useState } from 'react';
 import { CarWithDetails } from '@/types';
 import { LuxuryButton } from '@/components/ui/LuxuryButton';
 import { Calendar, ArrowRight, Check } from 'lucide-react';
@@ -61,23 +60,8 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
 
   const [pickupDate, setPickupDate] = useState<string>(initialPickup);
   const [dropoffDate, setDropoffDate] = useState<string>(initialDropoff);
-  const [isCardVisible, setIsCardVisible] = useState<boolean>(false);
-  const cardRef = useRef<HTMLDivElement>(null);
 
   const { formatPrice } = useCurrencyStore();
-
-  useEffect(() => {
-    const node = cardRef.current;
-    if (!node || typeof IntersectionObserver === 'undefined') return;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        setIsCardVisible(entries[0]?.isIntersecting ?? false);
-      },
-      { threshold: 0.25 }
-    );
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, []);
 
   const handlePickupChange = (newPickup: string) => {
     const sanitized = (newPickup || '').trim();
@@ -118,7 +102,6 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
     <>
       <div
         id="booking-card"
-        ref={cardRef}
         className="rounded-2xl border border-white/[0.08] bg-[#111111] p-5 sm:p-6 space-y-6 lg:sticky lg:top-24 scroll-mt-20"
       >
         {/* Price Header */}
@@ -248,32 +231,6 @@ export const StickyBookingCard: React.FC<StickyBookingCardProps> = ({ car }) => 
         </LuxuryButton>
       </div>
 
-      {/* Mobile Sticky Bottom Bar (inspired by Karroussa's .kr-book-bar, auto-hides when inline card is visible) */}
-      <div
-        className={`lg:hidden fixed bottom-0 left-0 right-0 z-40 border-t border-white/[0.08] bg-[#0a0a0a]/95 backdrop-blur-md px-5 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] transition-transform duration-300 ${
-          isCardVisible ? 'translate-y-[120%] pointer-events-none' : 'translate-y-0'
-        }`}
-      >
-        <div className="max-w-xl mx-auto flex items-center justify-between gap-3">
-          <div className="min-w-0">
-            <div className="flex items-baseline gap-1">
-              <span className="text-lg font-semibold text-white whitespace-nowrap" suppressHydrationWarning>
-                {formatPrice(car.daily_rate)}
-              </span>
-              <span className="text-sm text-white/50">/ jour</span>
-            </div>
-            <span className="text-[13px] text-white/50 block truncate">Rien à payer en ligne</span>
-          </div>
-
-          <Link
-            href={bookingHref}
-            className="shrink-0 inline-flex items-center justify-center gap-1.5 min-h-[48px] px-6 rounded-full bg-[#D4AF37] text-[#0a0a0a] text-[15px] font-semibold active:scale-[0.97] transition-transform"
-          >
-            <span>Réserver</span>
-            <ArrowRight className="w-4 h-4 shrink-0" />
-          </Link>
-        </div>
-      </div>
     </>
   );
 };

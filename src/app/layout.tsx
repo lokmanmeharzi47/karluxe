@@ -56,6 +56,8 @@ export default function RootLayout({
       lang="fr"
       suppressHydrationWarning
       className={`${geist.variable} dark scroll-smooth`}
+      // Next coupe le défilement fluide pendant les changements de page (sinon la page « glisse » vers le haut).
+      data-scroll-behavior="smooth"
     >
       <head>
         {/* Marks that scripting is available before first paint, which gates the
