@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "sync:fleet": "node scripts/sync-karroussa-fleet.mjs"
+    "sync:fleet": "node scripts/sync-karroussa-fleet.mjs",
+    "sync:luxury": "node scripts/sync-luxury-fleet.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.4.0",

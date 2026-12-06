@@ -1,0 +1,318 @@
+{
+  "generatedAt": "2026-12-06",
+  "cars": [
+    {
+      "id": "b4c7a9d2-1f3e-4b8a-9c6d-2e5f8a1b3c4d",
+      "title": "Audi A3 Kit RS3",
+      "slug": "audi-a3-kit-rs3",
+      "brand_id": "c510b2d9-a04a-4211-8b9d-bee5f5b8924c",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 125,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Audi A3 équipée d'un kit esthétique RS3, en boîte automatique.\n\nIl s'agit d'une Audi A3 avec habillage extérieur sportif RS3 (et non d'une véritable Audi RS3). Elle associe la polyvalence et le format compact de l'A3 à une présentation plus affirmée, pour la ville, les séjours professionnels ou les trajets en couple.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/audi-a3-kit-rs3.webp",
+      "agent_name": null
+    },
+    {
+      "id": "d8e2f5a1-3c4b-4d9e-8f7a-6b1c2d3e4f5a",
+      "title": "Audi RS Q3 Grise",
+      "slug": "audi-rs-q3-grise",
+      "brand_id": "c510b2d9-a04a-4211-8b9d-bee5f5b8924c",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 416.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Audi RS Q3 en coloris gris, boîte automatique.\n\nSUV compact sportif de la gamme Prestige, proposé en offre distincte au tarif de 100 000 DA par jour. Confortable pour cinq passagers, avec remise à l'aéroport ou en ville.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/audi-rs-q3-grise.webp",
+      "agent_name": null
+    },
+    {
+      "id": "e9f3a6b2-4d5c-4e0f-9a8b-7c2d3e4f5a6b",
+      "title": "Renault Clio 5 Alpine",
+      "slug": "renault-clio-5-alpine",
+      "brand_id": "8e0fbd3c-749d-41a4-91d4-400a9a9a1153",
+      "category_id": "98db7220-5bbb-4a2f-963d-5aee9aa1eb31",
+      "year": 0,
+      "daily_rate": 62.5,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Renault Clio 5 en finition Alpine, boîte automatique.\n\nCitadine polyvalente à la présentation sportive et soignée, maniable en ville et agréable sur les trajets entre wilayas.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/renault-clio-5-alpine.webp",
+      "agent_name": null
+    },
+    {
+      "id": "f0a4b7c3-5e6d-4f1a-8b9c-8d3e4f5a6b7c",
+      "title": "Porsche Macan GTS",
+      "slug": "porsche-macan-gts",
+      "brand_id": "11111111-1111-1111-1111-111111111111",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 250,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Porsche Macan en version GTS, boîte automatique.\n\nSUV sportif de prestige alliant dynamisme, confort et polyvalence pour les déplacements professionnels, les événements et les trajets sur route.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/porsche-macan-gts.webp",
+      "agent_name": null
+    },
+    {
+      "id": "a1b5c8d4-6f7e-4a2b-9c0d-9e4f5a6b7c8d",
+      "title": "Range Rover Sport SVR",
+      "slug": "range-rover-sport-svr",
+      "brand_id": "cc0e538d-fe56-46ce-a991-bd09bfb2dad8",
+      "category_id": "e35f973c-08e4-44ab-b44c-ac7d863b62fa",
+      "year": 0,
+      "daily_rate": 291.67,
+      "weekly_rate": null,
+      "security_deposit": 0,
+      "transmission": "Automatic",
+      "fuel_type": "Gasoline",
+      "seats": 5,
+      "acceleration": "N/A",
+      "top_speed": "N/A",
+      "horsepower": 0,
+      "engine": "N/A",
+      "location": "Alger",
+      "description": "Range Rover Sport en version SVR, boîte automatique.\n\nGrand SUV de prestige au tempérament sportif, proposé en offre distincte du Range Rover Sport standard pour vos événements, déplacements d'affaires et trajets sur route.",
+      "is_featured": false,
+      "is_available": true,
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/range-rover-sport-svr.webp",
+      "agent_name": null
+    }
+  ],
+  "features": [
+    {
+      "id": "10000001-0001-4000-8000-000000000001",
+      "car_id": "b4c7a9d2-1f3e-4b8a-9c6d-2e5f8a1b3c4d",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "10000001-0001-4000-8000-000000000002",
+      "car_id": "b4c7a9d2-1f3e-4b8a-9c6d-2e5f8a1b3c4d",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "10000001-0001-4000-8000-000000000003",
+      "car_id": "b4c7a9d2-1f3e-4b8a-9c6d-2e5f8a1b3c4d",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "10000001-0001-4000-8000-000000000004",
+      "car_id": "b4c7a9d2-1f3e-4b8a-9c6d-2e5f8a1b3c4d",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "10000001-0001-4000-8000-000000000005",
+      "car_id": "b4c7a9d2-1f3e-4b8a-9c6d-2e5f8a1b3c4d",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "10000002-0002-4000-8000-000000000001",
+      "car_id": "d8e2f5a1-3c4b-4d9e-8f7a-6b1c2d3e4f5a",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "10000002-0002-4000-8000-000000000002",
+      "car_id": "d8e2f5a1-3c4b-4d9e-8f7a-6b1c2d3e4f5a",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "10000002-0002-4000-8000-000000000003",
+      "car_id": "d8e2f5a1-3c4b-4d9e-8f7a-6b1c2d3e4f5a",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "10000002-0002-4000-8000-000000000004",
+      "car_id": "d8e2f5a1-3c4b-4d9e-8f7a-6b1c2d3e4f5a",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "10000002-0002-4000-8000-000000000005",
+      "car_id": "d8e2f5a1-3c4b-4d9e-8f7a-6b1c2d3e4f5a",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "10000003-0003-4000-8000-000000000001",
+      "car_id": "e9f3a6b2-4d5c-4e0f-9a8b-7c2d3e4f5a6b",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "10000003-0003-4000-8000-000000000002",
+      "car_id": "e9f3a6b2-4d5c-4e0f-9a8b-7c2d3e4f5a6b",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "10000003-0003-4000-8000-000000000003",
+      "car_id": "e9f3a6b2-4d5c-4e0f-9a8b-7c2d3e4f5a6b",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "10000003-0003-4000-8000-000000000004",
+      "car_id": "e9f3a6b2-4d5c-4e0f-9a8b-7c2d3e4f5a6b",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "10000003-0003-4000-8000-000000000005",
+      "car_id": "e9f3a6b2-4d5c-4e0f-9a8b-7c2d3e4f5a6b",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "10000004-0004-4000-8000-000000000001",
+      "car_id": "f0a4b7c3-5e6d-4f1a-8b9c-8d3e4f5a6b7c",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "10000004-0004-4000-8000-000000000002",
+      "car_id": "f0a4b7c3-5e6d-4f1a-8b9c-8d3e4f5a6b7c",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "10000004-0004-4000-8000-000000000003",
+      "car_id": "f0a4b7c3-5e6d-4f1a-8b9c-8d3e4f5a6b7c",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "10000004-0004-4000-8000-000000000004",
+      "car_id": "f0a4b7c3-5e6d-4f1a-8b9c-8d3e4f5a6b7c",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "10000004-0004-4000-8000-000000000005",
+      "car_id": "f0a4b7c3-5e6d-4f1a-8b9c-8d3e4f5a6b7c",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    },
+    {
+      "id": "10000005-0005-4000-8000-000000000001",
+      "car_id": "a1b5c8d4-6f7e-4a2b-9c0d-9e4f5a6b7c8d",
+      "feature_name": "Climatisation",
+      "category": "Comfort"
+    },
+    {
+      "id": "10000005-0005-4000-8000-000000000002",
+      "car_id": "a1b5c8d4-6f7e-4a2b-9c0d-9e4f5a6b7c8d",
+      "feature_name": "Assurance de base",
+      "category": "Service"
+    },
+    {
+      "id": "10000005-0005-4000-8000-000000000003",
+      "car_id": "a1b5c8d4-6f7e-4a2b-9c0d-9e4f5a6b7c8d",
+      "feature_name": "Kilométrage illimité dès 3 jours",
+      "category": "Service"
+    },
+    {
+      "id": "10000005-0005-4000-8000-000000000004",
+      "car_id": "a1b5c8d4-6f7e-4a2b-9c0d-9e4f5a6b7c8d",
+      "feature_name": "Remise à l’aéroport ou en agence",
+      "category": "Service"
+    },
+    {
+      "id": "10000005-0005-4000-8000-000000000005",
+      "car_id": "a1b5c8d4-6f7e-4a2b-9c0d-9e4f5a6b7c8d",
+      "feature_name": "Support 7j/7 pendant la location",
+      "category": "Service"
+    }
+  ],
+  "imageReplacements": [
+    {
+      "slug": "audi-rs-q3",
+      "file": "audi-rs-q3.webp",
+      "featured_image": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/audi-rs-q3.webp?v=2"
+    }
+  ],
+  "alternativeImages": [
+    {
+      "id": "c2d6e9f5-7a8b-4c3d-8e1f-0a5b6c7d8e9f",
+      "car_id": "7cf35514-f705-44ea-bb45-6104538f28c8",
+      "car_slug": "citroen-c4-7885",
+      "file": "citroen-c4-alt.webp",
+      "url": "https://sspqegfafhdzcxaggbei.supabase.co/storage/v1/object/public/vehicle-images/fleet/citroen-c4-alt.webp",
+      "display_order": 1,
+      "is_primary": false
+    }
+  ],
+  "pendingReview": [
+    {
+      "id": 15,
+      "intitule_source": "GOLF 8 gtd",
+      "prix_DA": 30000,
+      "image": "15-golf-8-finition-a-confirmer-3m.png",
+      "reason": "Annoncée GTD, mais la photo montre des éléments R-Line (emblème R et bouclier). Finition à confirmer."
+    },
+    {
+      "id": 18,
+      "intitule_source": "MERCEDES MAYBACH",
+      "prix_DA": 80000,
+      "image": "18-mercedes-modele-a-confirmer-8m.png",
+      "reason": "Intitulé Maybach incohérent avec la photo (SUV Mercedes avec calandre AMG). Modèle exact à confirmer."
+    },
+    {
+      "id": 56,
+      "intitule_source": "mercedes-benz gle 300d",
+      "prix_DA": 80000,
+      "image": "56-gle-300d-variante-a-confirmer-8m.png",
+      "reason": "Motorisation 300d annoncée, non présente dans les données du projet (la fiche GLE existante indique engine N/A), photo avec calandre AMG."
+    }
+  ]
+}

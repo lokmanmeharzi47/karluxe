@@ -3,6 +3,7 @@
 // Formes : boutons en pilule, images et blocs en 16px (rounded-2xl). Un seul accent : l'or (#D4AF37), en aplat.
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -74,8 +75,6 @@ export default async function HomePage() {
 
   const featured = (cars as unknown as Car[]) ?? [];
   const total = allCars?.length ?? 0;
-  // Photo du hero : une vraie voiture de la flotte (l'Urus si elle est là).
-  const heroCar = featured.find((c) => /urus/i.test(c.title)) ?? featured[0];
   const countBy = (id: string) => (allCars ?? []).filter((c) => c.category_id === id).length;
   // Prestige d'abord : c'est la tuile large de la grille.
   const isLux = (c: Category) => (c.name === 'LUXURY CARS' ? 1 : 0);
@@ -86,67 +85,57 @@ export default async function HomePage() {
 
   return (
     <div className="bg-[#0a0a0a] text-[#ededed]">
-      {/* ── Hero : texte + vraie photo d'une voiture de la flotte (empilé sur mobile, côte à côte sur desktop) ── */}
-      <section className="max-w-7xl mx-auto px-5 sm:px-8 pt-24 sm:pt-28 lg:pt-24 pb-12 lg:pb-20 lg:min-h-[100dvh] lg:flex lg:items-center">
-        <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          <div className="lg:col-span-5">
-            <p className="animate-fade-up text-[13px] font-medium text-[#D4AF37]">Location de voitures en Algérie</p>
-            <h1
-              className="animate-fade-up mt-3 text-[42px] sm:text-6xl lg:text-[68px] font-semibold tracking-[-0.035em] leading-[1.02] text-white"
-              style={{ animationDelay: '80ms' }}
-            >
-              Pilotez l&apos;<span className="text-[#D4AF37]">extraordinaire</span>.
-            </h1>
-            <p
-              className="animate-fade-up mt-4 sm:mt-5 text-base sm:text-lg leading-relaxed text-white/65 max-w-[40ch]"
-              style={{ animationDelay: '160ms' }}
-            >
-              {total}{' '}véhicules récents, de la citadine automatique à la supercar. Livrés à l&apos;aéroport ou en
-              ville, partout en Algérie.
-            </p>
-            <div className="animate-fade-up mt-7 flex gap-3" style={{ animationDelay: '240ms' }}>
-              <Link
-                href="/fleet"
-                className="group flex-1 sm:flex-none inline-flex items-center justify-center gap-2 min-h-[52px] px-6 sm:px-7 rounded-full bg-[#D4AF37] text-[#0a0a0a] text-[15px] font-semibold whitespace-nowrap transition-[transform,background-color] duration-200 hover:bg-[#e2bf4a] active:scale-[0.98]"
-              >
-                Voir les voitures
-                <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5" />
-              </Link>
-              <a
-                href={WHATSAPP}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center min-h-[52px] px-6 sm:px-7 rounded-full border border-white/20 text-[15px] font-medium text-white whitespace-nowrap transition-colors duration-200 hover:border-white/40 active:scale-[0.98]"
-              >
-                WhatsApp
-              </a>
-            </div>
-          </div>
+      {/* ── Hero : texte centré sur image de fond (style épuré actuel) ── */}
+      <section className="relative min-h-[78dvh] sm:min-h-[84dvh] lg:min-h-[90dvh] flex items-center justify-center overflow-hidden bg-[#0a0a0a] pt-24 pb-16 sm:pt-28 sm:pb-20">
+        <div className="absolute inset-0 z-0" aria-hidden="true">
+          <Image
+            src="/hero-bg.webp"
+            alt=""
+            fill
+            priority
+            fetchPriority="high"
+            sizes="100vw"
+            quality={75}
+            className="object-cover object-center opacity-70"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0a0a0a]/85 via-[#0a0a0a]/50 to-[#0a0a0a]" />
+        </div>
 
-          {heroCar?.featured_image && (
+        <div className="relative z-10 w-full max-w-4xl mx-auto px-5 sm:px-8 text-center">
+          <p className="animate-fade-up text-[13px] font-medium text-[#D4AF37]">Location de voitures en Algérie</p>
+          <h1
+            className="animate-fade-up mt-3 text-[42px] sm:text-6xl lg:text-[72px] font-semibold tracking-[-0.035em] leading-[1.02] text-white"
+            style={{ animationDelay: '80ms' }}
+          >
+            Pilotez l&apos;<span className="text-[#D4AF37]">extraordinaire</span>.
+          </h1>
+          <p
+            className="animate-fade-up mt-5 text-base sm:text-lg leading-relaxed text-white/75 max-w-[46ch] mx-auto"
+            style={{ animationDelay: '160ms' }}
+          >
+            {total}{' '}véhicules récents, de la citadine automatique à la supercar. Livrés à l&apos;aéroport ou en ville,
+            partout en Algérie.
+          </p>
+          <div
+            className="animate-fade-up mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 max-w-sm sm:max-w-none mx-auto"
+            style={{ animationDelay: '240ms' }}
+          >
             <Link
-              href={`/fleet/${heroCar.slug}`}
-              className="animate-fade-up group lg:col-span-7 block"
-              style={{ animationDelay: '200ms' }}
+              href="/fleet"
+              className="group inline-flex items-center justify-center gap-2 min-h-[52px] px-7 rounded-full bg-[#D4AF37] text-[#0a0a0a] text-[15px] font-semibold whitespace-nowrap transition-[transform,background-color] duration-200 hover:bg-[#e2bf4a] active:scale-[0.98]"
             >
-              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#141414]">
-                <CarImage
-                  src={heroCar.featured_image}
-                  alt={heroCar.title}
-                  fill
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 58vw"
-                  className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.02]"
-                />
-              </div>
-              <p className="mt-3 flex items-baseline justify-between gap-4 text-sm">
-                <span className="text-white/80">{heroCar.title}</span>
-                <span className="text-white/45">
-                  <Price stored={heroCar.daily_rate} /> / jour
-                </span>
-              </p>
+              Voir les voitures
+              <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5" />
             </Link>
-          )}
+            <a
+              href={WHATSAPP}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center min-h-[52px] px-7 rounded-full border border-white/25 bg-[#0a0a0a]/55 text-[15px] font-medium text-white whitespace-nowrap transition-colors duration-200 hover:border-white/45 active:scale-[0.98]"
+            >
+              WhatsApp
+            </a>
+          </div>
         </div>
       </section>
 
@@ -189,7 +178,7 @@ export default async function HomePage() {
 
         <div className="max-w-7xl mx-auto lg:px-8">
           <ul className="flex lg:grid lg:grid-cols-4 gap-3 sm:gap-5 overflow-x-auto lg:overflow-visible snap-x snap-mandatory scroll-px-5 px-5 lg:px-0 pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-            {featured.filter((c) => c.id !== heroCar?.id).map((car) => (
+            {featured.map((car) => (
               <li key={car.id} className="snap-start shrink-0 w-[78%] sm:w-[44%] lg:w-auto">
                 <Link href={`/fleet/${car.slug}`} className="group block">
                   <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#141414]">
